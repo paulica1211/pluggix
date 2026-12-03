@@ -1,0 +1,3294 @@
+{
+ "subject": "sva",
+ "level": "gy25_level_3",
+ "skill": "reading",
+ "schemaVersion": "reading_v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "Vems röster saknas när ett tidningsarkiv blir sökbart?",
+   "blocks": [
+    {
+     "textId": "T001",
+     "blockId": "Block_1",
+     "title": "Vems röster saknas när ett tidningsarkiv blir sökbart?",
+     "instructions": "Läs artikeln och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Sakprosa / Fördjupande artikel",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Vems röster saknas när ett tidningsarkiv blir sökbart?\" (originaltext för SVA 3). Bakgrundskällor: Kungliga biblioteket (KB), Svenska tidningar & Om innehållet i Svenska tidningar; Svenska Akademiens ordlista (SAOL, 1874–); Rösträtt för kvinnor nr 22, 1913 (GUPEA).",
+     "content": "När ett äldre tidningsarkiv läggs ut i en sökbar databas känns det ofta som att det förflutna plötsligt ligger öppet och fullständigt framför oss. Man skriver in ett sökord, trycker på knappen och får upp träfflista efter träfflista från sekelskiftet eller mellankrigstiden. Men om träffarna på ett visst ämne blir få – eller nästan uteblir helt – vore det förhastat att dra slutsatsen att frågan inte existerade eller inte väckte engagemang då. Ett lågt antal träffar i ett digitaliserat tidningsarkiv kan lika gärna spegla vad som faktiskt hamnade i spalterna som vad som saknas i själva arkivet eller döljs bakom ett annat språkbruk. Att förstå skillnaden mellan vad som aldrig skrevs, vad som inte har digitaliserats och vad som missas på grund av stavning eller otydlig maskintolkning är avgörande för varje historisk läsning av äldre press. Det gäller oavsett om man undersöker politiska reformer, lokala arbetskonflikter eller vardagliga sedvänjor från en annan tidsepok.\n\nFör att tolka en sådan sökning på ett nyanserat sätt behöver man skilja mellan tre nivåer: vad som har digitaliserats, vad sökfunktionen hittar och hur läsaren kan ta del av sidorna. Kungliga biblioteket (KB) har i tjänsten Svenska tidningar samlat miljontals sidor ur svensk presshistoria, men det betyder inte att allt material är digitaliserat eller fritt läsbart på distans. Enligt KB omfattar det digitaliserade materialet hela KB:s samling av svenska dagstidningar fram till och med 1906 samt material från 2014 och framåt, medan perioden däremellan – mellan 1907 och 2013 – bara ingår i ett mindre urval, och en stor del av äldre press finns i stället på mikrofilm eller i pappersmagasin. Även när en tidning har skannats sker själva fritextsökningen i text som tagits fram genom optisk teckenigenkänning (OCR) av äldre tryckta sidor. Slitet papper, ojämn trycksvärta, frakturstil eller tätt satta spalter kan leda till feltolkade tecken, vilket gör att ett ord ibland inte känns igen trots att artikeln finns i systemet. När det gäller åtkomst kan den som sitter hemma söka och läsa tidningar som är äldre än hundra år direkt på skärmen. Även för skyddat material kan den som söker hemifrån se om ett sökord förekommer och hur ofta. För att läsa hela den skyddade sidan behöver läsaren besöka KB eller ett anslutet bibliotek. Därför är det inte distansåtkomsten som gör att träffar uteblir ur sökresultatet, utan urvalet av digitaliserade årgångar, OCR-kvaliteten och vilka sökord man använder.\n\nEtt arkivperspektiv visar därför att få träffar kan bero på luckor i digitaliseringen eller en tidnings lokala och redaktionella inriktning. En liten lokal tidning eller en tidskrift som inte ingår i fulltextsökningen ger inga träffar i sökfältet även om frågan diskuterades flitigt där, och det som enbart finns på mikrofilm eller i pappersmagasin kräver att man söker upp materialet fysiskt i stället för att lita på en träfflista på skärmen. På samma sätt kunde grupper med mindre inflytande i det offentliga samtalet ha färre egna debattinlägg tryckta än etablerade institutioner och inflytelserika skribenter. Även redaktionella prioriteringar, utrymmesbrist och vilka korrespondenter en tidning hade i olika delar av landet spelade roll för vilka nyheter som nådde fram till redaktionen och trycktes. En lokal tidning på landsbygden bevakade dessutom andra frågor än en storstadstidning i huvudstaden, och utgivningstakt och partipolitisk linje påverkade hur utförligt en fråga följdes över tid.\n\nSamtidigt spelar ett språkligt perspektiv in. Historiska tidningstexter använder ord, stavningar och uttryck som inte alltid motsvarar dagens språkbruk, vilket märks i hur Svenska Akademiens ordlista (SAOL) sedan sin första upplaga 1874 löpande har lagt till nyare ord och mönstrat ut äldre. En nutida läsare som söker med en modern term riskerar därför att missa äldre notiser och artiklar som beskrev samma företeelse med andra ord, äldre stavning eller sammansättningar som i dag känns främmande. Dessutom kunde bokstäver och sammansättningar se annorlunda ut i äldre tryck, vilket gör att man lätt förbiser relevanta texter om man stannar vid en enda nutida ordform.\n\nEtt tydligt exempel på hur både arkivförhållanden och språklig förändring påverkar vad man hittar rör rösträttsfrågan för kvinnor, där reformen i Nya Zeeland år 1893 uppmärksammades i svensk press, bland annat i tidskriften Rösträtt för kvinnor (nr 22, 1913). Här är det viktigt att hålla isär årtalen: själva reformen i Nya Zeeland genomfördes 1893, medan numret av Rösträtt för kvinnor som omtalar den utkom tjugo år senare, 1913. En svensk källa från 1913 ger alltså inte en ögonblicksbild från 1893, utan visar hur reformen i efterhand användes som erfarenhet och argument i den pågående svenska rösträttsdebatten tjugo år senare. Eftersom tidskrifter som Rösträtt för kvinnor inte ingår i dagstidningssamlingen fram till och med 1906 utan hör till ett annat digitalt material, kan en läsare som enbart söker bland tidiga dagstidningar missa hur utländska reformer återkom i senare opinionsbildning. Samtidigt kan en läsare som bara söker på en nutida fras eller förbiser att dåtidens texter använde äldre begrepp och formuleringar kring rösträtt och valrätt få en skev bild av hur frågan skildrades. Dessutom kan samma historiska händelse ha omtalats med olika tonfall i olika tidningar, beroende på om skribenten bevakade utrikespolitik, allmän samhällsdebatt eller lokala föreningsnyheter.\n\nDetta märks särskilt när elever och studenter använder digitala arkiv för att undersöka hur ett samhällsproblem eller en reform diskuterades förr. En ytlig sökning med bara ett sökord kan ge en handfull träffar och locka till slutsatsen att frågan var marginell. En mer källkritisk läsning kontrollerar i stället vilka årgångar och tidningar som faktiskt ingår i urvalet, testar olika historiska stavningar och synonymer samt granskar om träffen kommer från en kort utrikesnotis, en ledare, en insändare eller en annons. För en elev eller skribent som granskar en äldre tidningssida räcker det därför inte att bara räkna antalet träffar i en sökmotor. Man behöver också se vilken avdelning en notis hör till, vilka källor som åberopas och hur språket användes av olika röster i tiden.\n\nFå träffar i ett sökbart tidningsarkiv är därför sällan ett bevis på att ett ämne saknade betydelse. Snarare är det en uppmaning att pröva alternativa ord, kontrollera vilka årgångar och titlar som faktiskt ingår och fråga vems röster som syns i det bevarade materialet. Sökverktyget gör det snabbt att hitta spår som annars hade tagit lång tid att leta upp, men slutsatserna håller först när träffarna vägs mot arkivets urval, tekniska gränser och historiska språkbruk. En låg träffsiffra på skärmen säger i sig ingenting om hur angelägen en fråga var för människor som levde då, utan visar bara vad som har bevarats, gjorts sökbart och formulerats på ett sätt som fångas upp av sökningen.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_THREE_LEVELS",
+       "prompt": "Vilka tre nivåer behöver läsaren skilja mellan för att tolka en sökning i ett äldre tidningsarkiv enligt inledningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Vad som har digitaliserats, vad sökfunktionen hittar och hur läsaren kan ta del av sidorna"
+        },
+        {
+         "id": "b",
+         "text": "Vilket tryckeri som gav ut tidningen, hur stor upplagan var och vilket pris lösnumret kostade"
+        },
+        {
+         "id": "c",
+         "text": "Vilken politisk linje redaktionen drev, hur många sidor numret hade och när posten delades ut"
+        },
+        {
+         "id": "d",
+         "text": "Hur många sökord frågan innehåller, hur snabbt databasen svarar och vilken webbläsare som används"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_THREE_LEVELS",
+       "prompt": "Vilken förkortning i inledningen betecknar den optiska teckenigenkänning som tar fram sökbar text ur skannade sidor? Fyll i med ett ord från texten: (1p)\nTexten tas fram genom optisk teckenigenkänning, förkortat _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "OCR"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_KB_ACCESS",
+       "prompt": "Vad gäller för en person som söker hemifrån i upphovsrättsskyddat material enligt inledningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Sökaren kan se om ett ord förekommer och hur ofta, men måste besöka ett bibliotek för att läsa sidan"
+        },
+        {
+         "id": "b",
+         "text": "Sökaren kan läsa hela sidan fritt på skärmen, men databasen visar inte hur många gånger ordet förekommer"
+        },
+        {
+         "id": "c",
+         "text": "Sökaren måste besöka Kungliga biblioteket redan för att kunna se om sökordet över huvud taget finns i materialet"
+        },
+        {
+         "id": "d",
+         "text": "Sökaren kan ladda ner hela årgången i fulltext, men bara om tidningen är yngre än femtio år"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "B_KB_ACCESS",
+       "prompt": "Fram till och med vilket årtal omfattar KB:s digitaliserade material hela KB:s samling av svenska dagstidningar enligt inledningen? Fyll i med ett årtal från texten: (1p)\nHela KB:s samling omfattas fram till och med _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "1906"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Varför är det enligt inledningen fel att skylla uteblivna träffar i sökresultatet på själva distansåtkomsten? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Eftersom träfflistan styrs av urvalet av digitaliserade årgångar, teckenigenkänningens kvalitet och valet av sökord"
+        },
+        {
+         "id": "b",
+         "text": "Eftersom alla svenska dagstidningar från varje årtionde redan är digitaliserade och sökbara i sin helhet hemifrån"
+        },
+        {
+         "id": "c",
+         "text": "Eftersom upphovsrättsreglerna hindrar sökmotorn från att räkna ordträffar i tidningar som är yngre än hundra år"
+        },
+        {
+         "id": "d",
+         "text": "Eftersom frakturstil och ojämn trycksvärta bara påverkar pappersmagasin och aldrig digitala sökningar i databasen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_ARCHIVE_BIAS",
+       "prompt": "Hur kan en tidnings egna förutsättningar påverka vilka röster som bevaras i spalterna enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Geografisk räckvidd, utgivningstakt och redaktionella val styrde vilka frågor och skribenter som fick utrymme"
+        },
+        {
+         "id": "b",
+         "text": "Landsortstidningar och storstadstidningar bevakade i regel exakt samma debatter och tog in lika många insändare"
+        },
+        {
+         "id": "c",
+         "text": "Grupper med svagare ställning i offentligheten fick oftast större utrymme i ledarspalterna än etablerade institutioner"
+        },
+        {
+         "id": "d",
+         "text": "Tidningens utgivningstakt avgjorde enbart hur många korrespondenter som anställdes och inte hur utförligt ämnen följdes"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_ARCHIVE_BIAS",
+       "prompt": "I vilken fysisk form finns mycket äldre press bevarad vid sidan av pappersmagasin när den inte ingår i fulltextsökningen? Fyll i med ett ord från texten: (1p)\nMaterialet finns ofta bevarat på _________________ eller i pappersmagasin.",
+       "points": 1,
+       "acceptedAnswers": [
+        "mikrofilm"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_LANGUAGE_SHIFT",
+       "prompt": "Vilken slutsats drar skribenten med hjälp av Svenska Akademiens ordlista (SAOL) i mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Ordförrådet förändras över tid, så nutida sökord kan missa äldre texter som använde andra begrepp"
+        },
+        {
+         "id": "b",
+         "text": "Svenska Akademiens ordlista har behållit exakt samma ord och stavningsformer oförändrade sedan 1800-talet"
+        },
+        {
+         "id": "c",
+         "text": "Äldre tidningstexter undvek sammansatta ord och fackuttryck för att vara lättare att söka i för framtida läsare"
+        },
+        {
+         "id": "d",
+         "text": "Moderniseringar i språket påverkar enbart skönlitteratur och sällan hur politiska reformer benämns i pressen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "D_LANGUAGE_SHIFT",
+       "prompt": "Vilket år utkom den första upplagan av Svenska Akademiens ordlista enligt mittdelen? Fyll i med ett årtal från texten: (1p)\nDen första upplagan kom ut _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "1874"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_SUFFRAGE_CASE",
+       "prompt": "Vad visar exemplet med Nya Zeelands reform 1893 och tidskriften Rösträtt för kvinnor från 1913 enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En senare svensk källa visar hur en utländsk reform användes som argument i debatten snarare än att vara en samtida nyhetsrapport"
+        },
+        {
+         "id": "b",
+         "text": "Tidskriften Rösträtt för kvinnor utkom samma höst som reformen i Nya Zeeland röstades igenom och rapporterade direkt"
+        },
+        {
+         "id": "c",
+         "text": "Utländska rösträttsreformer omtalades aldrig i svensk opinionsbildning förrän långt efter att reformen genomförts i Sverige"
+        },
+        {
+         "id": "d",
+         "text": "Tidskrifter från 1913 ingår i samma fullständiga digitala bestånd som de svenska dagstidningarna från sent 1800-tal"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_SUFFRAGE_CASE",
+       "prompt": "Varför kan en läsare som bara söker i KB:s tidiga dagstidningssamling missa artikeln i Rösträtt för kvinnor (nr 22, 1913)? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Tidskriften utkom 1913 och hör till ett annat digitalt material än de tidiga dagstidningarna"
+        },
+        {
+         "id": "b",
+         "text": "Nya Zeeland införde sin rösträttsreform först tjugo år efter att tidskriften hade lagts ner"
+        },
+        {
+         "id": "c",
+         "text": "Tidskriften trycktes enbart med frakturstil och går därför inte att läsa i någon digital databas"
+        },
+        {
+         "id": "d",
+         "text": "KB:s tidiga dagstidningssamling omfattar bara lokala landsortstidningar och inga rikstäckande publikationer"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_CRITICAL_METHOD",
+       "prompt": "Vilka tre kontroller bör en källkritisk läsare göra i stället för att nöja sig med en handfull sökträffar enligt slutdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Kontrollera vilka årgångar och tidningar som ingår, pröva historiska stavningar och granska texttypen"
+        },
+        {
+         "id": "b",
+         "text": "Räkna antalet träffar per år, begränsa sökningen till ett enda nyckelord och enbart läsa korta utrikesnotiser"
+        },
+        {
+         "id": "c",
+         "text": "Utesluta alla insändare och ledare ur sökningen och bara jämföra rubriker från samma tidningsutgivare"
+        },
+        {
+         "id": "d",
+         "text": "Byta till en modernare term, hoppa över äldre årgångar och anta att få träffar visar ett svalt intresse"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_CRITICAL_METHOD",
+       "prompt": "Vilken typ av text nämns i slutdelen vid sidan av utrikesnotis, ledare och insändare som en möjlig träff i söklistan? Fyll i med ett ord från texten: (1p)\nTräffen kan komma från en kort utrikesnotis, en ledare, en insändare eller en _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "annons"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FINAL_TAKEAWAY",
+       "prompt": "Vad säger en låg träffsiffra på skärmen i grunden om det förflutna enligt artikelns sista mening? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Vad som har bevarats, gjorts sökbart och fångats av sökningen, inte hur angelägen frågan var då"
+        },
+        {
+         "id": "b",
+         "text": "Att frågan saknade folkligt engagemang och bara diskuterades inom en liten krets av sakkunniga"
+        },
+        {
+         "id": "c",
+         "text": "Att tidningarna under perioden medvetet undvek att rapportera om sociala konflikter och reformer"
+        },
+        {
+         "id": "d",
+         "text": "Att digitala tidningsarkiv ger en missvisande bild och därför bör ersättas av enbart tryckta översiktsverk"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FINAL_TAKEAWAY",
+       "prompt": "Hur ser författaren på värdet av sökbara tidningsarkiv i slutet av artikeln? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De är ett ovärderligt redskap för att hitta spår, men slutsatserna kräver hänsyn till urval, teknik och språk"
+        },
+        {
+         "id": "b",
+         "text": "De ger tillförlitliga svar redan vid en första sökning så länge man använder dagens vanligaste standardtermer"
+        },
+        {
+         "id": "c",
+         "text": "De har sitt största värde när man vill bevisa att en historisk debatt inte förekom under en viss tidsperiod"
+        },
+        {
+         "id": "d",
+         "text": "De ersätter behovet av att granska vilken tidningsavdelning eller källtyp som en enskild träff kommer ifrån"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad är artikelns huvudsakliga syfte som helhet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att visa varför låga träfftal i tidningsarkiv måste tolkas utifrån både arkivvillkor och språkförändring"
+        },
+        {
+         "id": "b",
+         "text": "Att visa att brister i den optiska teckenigenkänningen gör det omöjligt att lita på sökningar i äldre press"
+        },
+        {
+         "id": "c",
+         "text": "Att argumentera för att nutida läsare bör ersätta äldre stavningsvarianter med moderna termer vid källstudier"
+        },
+        {
+         "id": "d",
+         "text": "Att kartlägga hur den svenska rösträttsrörelsen använde utländska tidskrifter som förebild under 1890-talet"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T002",
+     "blockId": "Block_2",
+     "title": "Obekanta ord i långa artiklar – slå upp direkt eller läsa vidare? (Text A & Text B)",
+     "instructions": "Läs båda texterna (Text A och Text B) och besvara frågorna. Flera frågor kräver att du jämför perspektiven i de två texterna.",
+     "textType": "Sakprosa / Parvis argumenterande texter",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Text A: När ett nyckelord bär hela argumentet\" & \"Text B: När nästa stycke ger mening – och när det inte räcker\" (originaltexter för SVA 3).",
+     "content": "Text A: När ett nyckelord bär hela argumentet\n\nNär en elev möter flera obekanta ord i en lång artikel uppstår en praktisk fråga: när hjälper det att slå upp ett ord direkt, och när är det bättre att läsa vidare? Svaret beror på om ett enstaka nyckelord bär upp hela argumentet.\n\nTänk dig en artikel om hur kommuner planerar klimatanpassning i kustnära områden, där skribenten skriver att vissa åtgärder riskerar att skapa undanträngningseffekter för låginkomsttagare. En ordbok kan förklara vad begreppet innebär i samhällsplanering – att åtgärden kan pressa undan grupper med lägre betalningsförmåga när markvärden och hyror stiger – men det är i artikelns exempel som eleven måste utläsa vad som står på spel: hur motståndet mot en klimatåtgärd kan handla om social fördelning och boendekostnader snarare än om att man avvisar klimatmålet i sig.\n\nDetsamma gäller ord som styr hur en jämförelse ska förstås, till exempel om ett förslag beskrivs som kompenserande eller fakultativt. Där ger ett uppslag den begreppsliga definitionen, medan eleven måste koppla den till textens sammanhang för att avgöra om en regel är frivillig eller tvingande, eller om en insats ska väga upp en nackdel.\n\nEtt snabbt uppslag är därför mest hjälpsamt när ett enda nyckelord avgör huvudpoängen eller riktningen i ett resonemang, så att läsningen inte bygger vidare på en felaktig gissning. I en debattartikel om skolans resursfördelning skriver författaren till exempel att ett nytt bidragssystem riskerar att bli segregationsdrivande om det införs utan motkrav. Ordboken förklarar att ordet syftar på något som ökar åtskillnaden mellan olika befolkningsgrupper. I artikelns exempel framgår sedan vilka som berörs och varför: skolor i redan resursstarka områden kan locka till sig fler behöriga lärare och studievana elever, medan skolor i mer utsatta stadsdelar får svårare att behålla personal och erbjuda likvärdigt stöd. Utan att slå upp nyckelordet direkt kan eleven missa att själva kärnan i kritiken handlar om växande skillnader mellan skolor.\n\nText B: När nästa stycke ger mening – och när det inte räcker\n\nNär en elev möter obekanta ord i en lång artikel kan det vara klokare att läsa vidare än att avbryta läsningen direkt. I många texter ger nästa stycke ordet mening, medan täta avbrott gör att läsaren tappar tråden.\n\nAnta att en artikel om stadsutveckling inleder med att en ny gata ska fungera som en buffert mellan en tung trafikled och ett bostadskvarter. Redan i meningen anas en dämpande funktion, men det är först i nästa stycke – där skribenten beskriver hur bullret från lastbilarna fångas upp av en bred plantering och en låg vall innan ljudet når gårdarna – som betydelsen blir konkret. Genom att läsa vidare ser eleven hur ordet fungerar i sammanhanget utan att tappa fart och hur de fysiska åtgärderna förklarar vad termen innebär i praktiken.\n\nSärskilt i längre resonemang där flera led byggs upp efter varandra stör täta uppslag koncentrationen. Man växlar mellan flikar, tappar bort var man befann sig i tankegången och måste arbeta sig tillbaka in i texten, vilket tar energi från själva analysen av hur argumenten hänger samman.\n\nSammanhanget räcker dock inte alltid. Om ordet saknar tydliga ledtrådar i de följande styckena, eller om texten använder ett fackord med en snäv juridisk, medicinsk eller teknisk definition som inte förklaras i brödtexten, är det bättre att stanna upp och slå upp det än att stanna kvar i osäkerhet. När sammanhanget lämnar betydelsen öppen eller tvetydig blir ett uppslag nödvändigt för att inte bygga vidare på en gissning. På samma sätt blir det tydligt att lässtrategin behöver anpassas efter vad som faktiskt står i texten i stället för att följa en stel regel.\n\nDet betyder inte att eleven ska blunda för ord som förblir oklara efter ett par stycken. Men när ett ord får en konkret innebörd genom efterföljande exempel och kontraster i texten tjänar läsaren på att följa tankegången vidare först och slå upp det som återstår när sammanhanget är genomläst.\n\nPå samma sätt blir läsningen mer samlad när eleven låter texten bygga upp sitt sammanhang innan ett uppslag bryter flödet.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_TEXT_A_THESIS",
+       "prompt": "När är det enligt Text A klokast att slå upp ett obekant ord direkt i en lång artikel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "När ett enstaka nyckelord bär upp hela argumentet och en felaktig gissning kan snedvrida tankegången"
+        },
+        {
+         "id": "b",
+         "text": "Varje gång ett ord känns ovanligt eller bildligt, även om nästa stycke förklarar innebörden i detalj"
+        },
+        {
+         "id": "c",
+         "text": "Först när man har läst färdigt hela artikeln och upptäckt att man har missförstått skribentens slutsats"
+        },
+        {
+         "id": "d",
+         "text": "Bara när ordet förekommer i rubriken eller inledningen och saknar anknytning till artikelns konkreta exempel"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_TEXT_A_THESIS",
+       "prompt": "Vilket sammansatt nyckelord i Text A:s första exempel beskriver risken att låginkomsttagare pressas undan när markvärden och hyror stiger? Fyll i med ett ord från texten: (1p)\nVissa åtgärder riskerar att skapa _________________ för låginkomsttagare.",
+       "points": 1,
+       "acceptedAnswers": [
+        "undanträngningseffekter"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_TEXT_A_EXAMPLES",
+       "prompt": "Vad måste eleven själv utläsa ur artikelns exempel om klimatanpassning i Text A, utöver vad ordboken förklarar? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att motståndet mot en åtgärd kan handla om social fördelning och boendekostnader snarare än klimatmålet"
+        },
+        {
+         "id": "b",
+         "text": "Att kommuner i kustnära områden saknar ekonomiska resurser för att genomföra några klimatåtgärder alls"
+        },
+        {
+         "id": "c",
+         "text": "Att låginkomsttagare i regel motsätter sig alla former av samhällsplanering oavsett hur kostnaderna fördelas"
+        },
+        {
+         "id": "d",
+         "text": "Att en ordboksdefinition räcker för att förstå hela den politiska konflikten utan att läsa artikelns exempel"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_TEXT_A_EXAMPLES",
+       "prompt": "Vilket nyckelord i Text A:s exempel om skolans resursfördelning beskriver ett bidragssystem som ökar åtskillnaden mellan grupper? Fyll i med ett ord från texten: (1p)\nSystemet riskerar att bli _________________ om det införs utan motkrav.",
+       "points": 1,
+       "acceptedAnswers": [
+        "segregationsdrivande"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad riskerar en elev att missa i Text A:s exempel om skolans resursfördelning om nyckelordet inte slås upp direkt? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att kärnan i kritiken handlar om växande skillnader mellan skolor i resursstarka och utsatta områden"
+        },
+        {
+         "id": "b",
+         "text": "Att det nya bidragssystemet enbart riktar sig till skolor som redan har god tillgång till behöriga lärare"
+        },
+        {
+         "id": "c",
+         "text": "Att debattartikeln förespråkar att alla riktade bidrag till utsatta stadsdelar bör avskaffas utan motkrav"
+        },
+        {
+         "id": "d",
+         "text": "Att skolor i resursstarka områden får svårare att behålla sin personal när bidragssystemet genomförs"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_TEXT_B_STRATEGY",
+       "prompt": "Vad rekommenderar Text B i första hand när en elev möter obekanta ord i en lång artikel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att läsa vidare och låta nästa stycke ge ordet mening i stället för att bryta läsningen direkt"
+        },
+        {
+         "id": "b",
+         "text": "Att slå upp varje nytt begrepp i samma stund det dyker upp för att slippa gissa innebörden"
+        },
+        {
+         "id": "c",
+         "text": "Att hoppa över stycken med obekanta termer och bara fokusera på artikelns inledning och slut"
+        },
+        {
+         "id": "d",
+         "text": "Att stanna upp vid varje ny mening och sammanfatta den skriftligt innan man läser vidare"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_TEXT_B_STRATEGY",
+       "prompt": "Vilket nyckelord i Text B:s exempel om stadsutveckling betecknar den dämpande gatan mellan en trafikled och ett bostadskvarter? Fyll i med ett ord från texten: (1p)\nDen nya gatan ska fungera som en _________________ mellan trafikleden och bostadskvarteret.",
+       "points": 1,
+       "acceptedAnswers": [
+        "buffert"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_TEXT_B_CLUES",
+       "prompt": "Hur klarnar innebörden av den nya gatans dämpande funktion i nästa stycke av exemplet i Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Texten beskriver hur bullret från lastbilar fångas upp av grönska och en låg vall innan ljudet når gårdarna"
+        },
+        {
+         "id": "b",
+         "text": "Skribenten avbryter exemplet och ger en formell ordboksdefinition av hur stadsplanering regleras i lag"
+        },
+        {
+         "id": "c",
+         "text": "Nästa stycke visar att trafikleden flyttas bort från bostadskvarteret så att ingen dämpning längre behövs"
+        },
+        {
+         "id": "d",
+         "text": "Läsaren får veta att den nya gatan främst byggs för att öka biltrafiken genom de intilliggande gårdarna"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_TEXT_B_CLUES",
+       "prompt": "Vad händer enligt Text B när en elev avbryter läsningen gång på gång för att slå upp nya ord? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det blir svårare att följa tankegången, och analysen blir lidande"
+        },
+        {
+         "id": "b",
+         "text": "Läsaren behåller överblicken lättare eftersom varje uppslag fungerar som en naturlig paus i resonemanget"
+        },
+        {
+         "id": "c",
+         "text": "De följande styckena blir överflödiga eftersom alla begrepp redan är fullständigt förklarade i ordboken"
+        },
+        {
+         "id": "d",
+         "text": "Man läser texten snabbare när man växlar mellan flikar än när man försöker följa sammanhanget i ett sträck"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_TEXT_B_PROGRESSION",
+       "prompt": "Vilken fysisk anläggning nämns i Text B vid sidan av en låg vall som något som fångar upp bullret från lastbilarna? Fyll i med ett ord från texten: (1p)\nBullret fångas upp av en bred _________________ och en låg vall.",
+       "points": 1,
+       "acceptedAnswers": [
+        "plantering"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_TEXT_B_PROGRESSION",
+       "prompt": "Varför är det enligt Text B särskilt viktigt att behålla läsrytmen i längre artiklar? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Eftersom flera delargument byggs upp efter varandra och läsaren behöver hålla ihop sammanhanget"
+        },
+        {
+         "id": "b",
+         "text": "Eftersom längre artiklar sällan innehåller några ledtrådar mellan styckena när ett nytt ord införs"
+        },
+        {
+         "id": "c",
+         "text": "Eftersom det är omöjligt att hitta tillbaka till rätt stycke i en digital text om man byter flik en gång"
+        },
+        {
+         "id": "d",
+         "text": "Eftersom författarens huvudtes alltid står dold i de stycken som saknar konkreta exempel och situationer"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_TEXT_B_LIMITS",
+       "prompt": "När räcker sammanhanget inte längre till enligt slutdelen av Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "När ordet saknar ledtrådar i följande stycken eller har en snäv fackdefinition som inte förklaras i texten"
+        },
+        {
+         "id": "b",
+         "text": "När artikeln tar upp ett samhällsproblem där flera olika åsikter och argument ställs mot varandra"
+        },
+        {
+         "id": "c",
+         "text": "När ett begrepp först antyds i en mening och sedan förklaras konkret genom ett exempel i nästa stycke"
+        },
+        {
+         "id": "d",
+         "text": "När eleven märker att ett uppslag skulle bryta läsrytmen mitt i en längre och sammanhängande tankegång"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_TEXT_B_LIMITS",
+       "prompt": "Vilket tillstånd nämns i slutdelen av Text B som alternativet till att stanna upp och slå upp ett dunkelt fackord? Fyll i med ett ord från texten: (1p)\nDet är bättre att slå upp ordet än att stanna kvar i _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "osäkerhet"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_CROSS_TEXT_COMP",
+       "prompt": "En elev läser en debattartikel där ordet 'proportionalitetsprincipen' avgör om ett lagförslag är godtagbart. Eleven har läst vidare, men sammanhanget ger inga ledtrådar. Hur skulle båda skribenterna (Text A och Text B) bedöma situationen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Båda skulle anse att eleven bör slå upp ordet, eftersom det bär poängen och inte klarnar av sammanhanget"
+        },
+        {
+         "id": "b",
+         "text": "Båda skulle råda eleven att läsa vidare utan uppslag för att inte splittra koncentrationen i onödan"
+        },
+        {
+         "id": "c",
+         "text": "Text A skulle avråda från uppslag i juridiska texter, medan Text B skulle kräva att man slår upp alla ord direkt"
+        },
+        {
+         "id": "d",
+         "text": "Båda skulle mena att ordet går att gissa sig till utifrån artikelns allmänna tonfall utan någon ordbok"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_CROSS_TEXT_COMP",
+       "prompt": "Var ligger den främsta skillnaden i tyngdpunkt mellan Text A och Text B när det gäller hur en elev bör hantera obekanta ord? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Text A varnar för att misstolka argumentet utan direkt uppslag, medan Text B varnar för att avbrott bryter flytet"
+        },
+        {
+         "id": "b",
+         "text": "Text A anser att sammanhanget aldrig ger ledtrådar, medan Text B anser att ordböcker helt bör undvikas"
+        },
+        {
+         "id": "c",
+         "text": "Text A beskriver hur man läser korta nyhetsnotiser, medan Text B enbart handlar om skönlitterära berättelser"
+        },
+        {
+         "id": "d",
+         "text": "Text A förespråkar att man slår upp vartenda ovanligt ord, medan Text B råder läsaren att hoppa över svåra stycken"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken gemensam slutsats om lässtrategier framträder när man väger samman Text A och Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Läsaren bör anpassa valet mellan uppslag och vidare läsning efter ordets roll och sammanhangets stöd"
+        },
+        {
+         "id": "b",
+         "text": "En van läsare avgör alltid ordets betydelse genom att slå upp det direkt innan nästa mening påbörjas"
+        },
+        {
+         "id": "c",
+         "text": "Obekanta fackord i en argumenterande artikel har sällan någon avgörande betydelse för själva huvudtesen"
+        },
+        {
+         "id": "d",
+         "text": "Den effektivaste lässtrategin är att följa samma fasta regel oavsett hur texten är uppbyggd och skriven"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T003",
+     "blockId": "Block_3",
+     "title": "Nyckeln på hallbyrån",
+     "instructions": "Läs novellen och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Skönlitteratur / Realistisk novell",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Nyckeln på hallbyrån\" (originalnovell för SVA 3).",
+     "content": "Det regnade i sidled mot fönsterrutorna när Henrik klev in i hallen med en pappkasse under vardera armen. Luften i huset luktade instängt av gammal tapet och torr ved, trots att det bara hade gått tre veckor sedan deras pappa flyttade till serviceboendet. På den smala byrån innanför dörren låg en mässingsnyckel bredvid ett postkvitto och en hopvikt räkning.\n\n\"Du kom sent\", sade Astrid utan att lyfta blicken från listan hon skrev på vid köksbordet. Hon hade redan tejpat igen tre flyttlådor och ställt dem prydligt mot väggen.\n\n\"Tåget stod stilla utanför Hallsberg\", sade Henrik och ställde ner kassen med böcker. \"Dessutom var jag tvungen att åka förbi källarförrådet och hämta domkraften innan jag körde hit. Jag tänkte att vi kanske behöver den om vi ska flytta det tunga skåpet i gästrummet.\"\n\nAstrid lade ifrån sig pennan och lutade sig bakåt på stolen. \"Vi ska inte flytta skåpet i gästrummet. Vi ska rensa ut det som ska skänkas eller slängas, och det som ska sparas ställer vi i källaren tills vi vet hur stor lägenhet du får.\"\n\n\"Min lägenhet?\" Henrik drog av sig den fuktiga jackan och hängde den över stolryggen. \"Det var väl inte bestämt att jag skulle ta över allt porslin och bokhyllorna redan den här helgen. Jag trodde vi skulle gå igenom det tillsammans i lugn och ro.\"\n\n\"I lugn och ro\", upprepade Astrid lågmält. \"När har det någonsin funnits tid i lugn och ro? Någon måste ju se till att huset blir tömt innan mäklaren kommer på tisdag. Pappa klarar inte att ha kvar allt det här, och det gör inte du heller.\"\n\nHenrik gick fram till fönstret och tittade ut över den våta gräsmattan. \"Har du skrivit på förmedlingsavtalet?\"\n\n\"Jag har pratat med mäklaren\", sade Astrid och tittade ner i pappret. \"Hon tyckte att vi borde börja sortera redan nu så att det inte blir panik i vår. Du vet ju hur det blir när saker skjuts upp.\"\n\n\"Jag vet hur det blir när du tar kommandot och kallar det för ordning\", sade Henrik, men rösten var trött snarare än skarp. Han ställde ifrån sig kassen på köksbänken och torkade av stänken från jackärmen med en kökshandduk. Under alla år sedan de växte upp var det hon som hade ringt hantverkare, bokat tider och dragit det tyngsta lasset när något behövde ordnas snabbt, medan han hade haft en tendens att vänta tills läget blev akut. Ändå kände han hur det stack till i bröstet över att stå inför ett färdigt upplägg han inte själv hade varit med om att forma.\n\nUnder resten av förmiddagen arbetade de i varsin del av huset och växlade bara några ord när de möttes. I köket låg pappans läsglasögon kvar på fönsterbrädan bredvid en kopp med kallnat te, och på vardagsrumsbordet stod kaffekopparna från frukosten kvar. Henrik bar ner en bunt tidskrifter och gamla kartonger från övervåningen medan Astrid märkte upp kartonger med tejp och svarta spritpennor. Varje gång de passerade varandra i den trånga trappan rörde de vid samma praktiska frågor: vem som skulle ta matsalsbordet, vem som skulle behålla kaffeservisen med guldkant och vad som skulle göras med pappas fiskeutrustning. Ingen av dem nämnde hur det kändes att se pappas mörkblå ytterrock hänga kvar på galgen i tamburen eller att höra tystnaden i rummen som plötsligt saknade hans steg.\n\nPå bänken vid fönstret låg ett par gamla trädgårdshandskar med torkad jord på fingertopparna. Henrik hade inte sett dem sedan förra hösten då han hjälpte pappan att bära in vedkubbarna före frosten.\n\n\"Det har varit tyst här sedan han flyttade\", sade Henrik och drog fingret längs kanten på bänken.\n\n\"Ja\", sade Astrid utan att se upp från kartongen framför sig. \"Det blir fort tomt i ett så här stort hus när det bara är en person som går i rummen.\"\n\nHon vek in en flik i kartongen och tryckte fast tejpen med tummen. Rullen rasslade till i hållaren.\n\n\"Jag tänkte först att vi skulle hinna bli klara före lunch\", sade hon och lade ifrån sig tejprullen. \"Det var därför jag satte igång direkt på morgonen.\"\n\nHenrik sade ingenting på ett par sekunder. Han lutade sig mot köksbänken och såg ut mot den grå himlen över grannens tak. Regnet hade börjat lätta till ett finare duggregn, men vattnet dröjde sig kvar i rännorna.\n\n\"Jag trodde att det var bestämt att vi skulle vänta tills efter jul\", sade han lågmält.\n\n\"Mäklaren sade att det är bättre att börja i tid än att stå med allt kvar när våren kommer\", sade Astrid. \"Men jag har inte skrivit på något.\"\n\nHon drog ut stolen vid köksbordet och satte sig ner en kort stund. På bordet låg den gulmarkerade listan från i morse, ett block med anteckningar och en halvfull kopp kaffe som kallnat.\n\n\"Det kändes som att du redan hade räknat ut hela planen innan jag ens hann kliva av tåget\", sade Henrik.\n\n\"Kanske\", sade Astrid och gnuggade pannan med ena handen. \"När jag blir stressad brukar jag vilja ha ordning på pappren först. Det är så jag brukar hantera det.\"\n\nDet var först när de kom in i hallen igen som mässingsnyckeln hamnade i centrum av samtalet.\n\nVid lunchtid tog Henrik upp mässingsnyckeln från hallbyrån och rullade den mellan tummen och pekfingret.\n\n\"Jag trodde först att det var pappas gamla källarnyckel\", sade han. \"Den såg likadan ut när vi var små.\"\n\n\"Vad står det på brickan?\" frågade Astrid.\n\nHenrik stannade upp med nyckeln i handen och gick fram till det låga fönstret i hallen. På den lilla metallbrickan som satt fast i nyckelringen stod numret 408 ingraverad.\n\n\"Det här är inte nyckeln till källarförrådet\", sade han långsamt. \"Källardörren har haft hänglås i fem år efter att låskistan kärvade. Och 408 är numret på postboxen nere vid infarten till serviceboendet, där han hämtar sin egen post när han går ut på gården.\"\n\nHon reste sig från köksstolen och kom fram till byrån i hallen. Hon tog nyckeln, lade den ifrån sig på postkvittot och drog upp den översta lådan så att den knarrade. Längst bak, under ett par hopvikta kartor och en gammal nyckelknippa, låg ett kuvert med pappas handstil på framsidan.\n\n\"Pappa lade nyckeln i en skål på fönsterbrädan på boendet i torsdags när jag var där, och sade att den hörde till postboxen\", sade Astrid tyst. \"Jag lade den på byrån här när jag kom hem i torsdags kväll. Kuvertet gav han mig i handen i går när jag hälsade på med frukt, och jag stoppade ner det i byrålådan i går kväll medan jag plockade undan posten. Jag tänkte inte på att säga något om det i morse.\"\n\nHenrik tittade på kuvertet, sedan på postkvittot och därefter på mässingsnyckeln som låg kvar på byrån. Han mindes hur han tidigare under förmiddagen hade sagt att han trodde de skulle gå igenom allt tillsammans i lugn och ro.\n\n\"Vad står det i kuvertet?\" frågade Henrik.\n\nAstrid tvekade ett ögonblick innan hon lade handen på kanten. \"Det är en lista över vad han själv vill ha kvar på sitt rum på boendet, och några rader om att han inte vill att vi bråkar om prylarna.\"\n\nDe stod tysta ett slag medan regnet fortsatte slå mot rutan och klockan på köksbänken tickade hörbart i det halvtomma rummet. På väggen ovanför skänken hängde den gamla väggalmanackan fortfarande uppslagen på oktober, med en liten ring runt datumet då de hade besökt pappa tillsammans senast. Ingen av dem hade öppnat fönstret, men spänningen mellan dem hade lättat så pass att samtalet inte längre kändes som en försvarslinje.\n\n\"Vi tar det som står på listan först\", sade Henrik och lade nyckeln bredvid räkningen på byrån. \"Sedan tar vi resten i den takt vi orkar.\"\n\nAstrid nickade lätt, tog upp spritpennan igen och började skriva en ny etikett.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_ARRIVAL_TENSION",
+       "prompt": "Varför hade Henrik åkt förbi källarförrådet innan han kom fram till huset i berättelsens inledning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "För att hämta en domkraft ifall de skulle behöva flytta det tunga skåpet i gästrummet"
+        },
+        {
+         "id": "b",
+         "text": "För att lämna tillbaka en nyckel som pappan hade glömt där innan flytten till boendet"
+        },
+        {
+         "id": "c",
+         "text": "För att hämta de tre flyttlådor som Astrid redan hade tejpat igen och ställt mot väggen"
+        },
+        {
+         "id": "d",
+         "text": "För att kontrollera om låskistan på källardörren fortfarande gick att öppna utan hänglås"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_ARRIVAL_TENSION",
+       "prompt": "Vilket föremål i hallen uppmärksammas redan i första stycket bredvid ett postkvitto och en hopvikt räkning? Fyll i med ett ord från texten: (1p)\nPå den smala byrån innanför dörren låg en _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "mässingsnyckel"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_SIBLING_CONFLICT",
+       "prompt": "Varför är Henrik och Astrid oense när de talas vid i köket i början av novellen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De har olika syn på hur snabbt huset ska tömmas och Henrik upplever att Astrid driver på ensam"
+        },
+        {
+         "id": "b",
+         "text": "Astrid vill behålla huset osålt över vintern medan Henrik vill tömma det före tisdagens visning"
+        },
+        {
+         "id": "c",
+         "text": "Henrik vägrar att ta emot några möbler eller böcker medan Astrid vill att han ska ta över allt"
+        },
+        {
+         "id": "d",
+         "text": "De är oense om huruvida pappan borde flytta tillbaka hem från serviceboendet redan i höst"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_SIBLING_CONFLICT",
+       "prompt": "Vilken yrkesperson nämner Astrid i inledningen att hon redan har pratat med inför tömningen av huset? Fyll i med ett ord från texten: (1p)\nHon säger att huset måste tömmas innan _________________ kommer på tisdag.",
+       "points": 1,
+       "acceptedAnswers": [
+        "mäklaren"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Hur beskriver inledningen det invanda mönstret mellan syskonen sedan uppväxten? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Astrid brukade ta initiativ och ordna praktiska saker snabbt, medan Henrik väntade tills det blev akut"
+        },
+        {
+         "id": "b",
+         "text": "Henrik brukade sköta all kontakt med hantverkare medan Astrid helst sköt upp praktiska beslut"
+        },
+        {
+         "id": "c",
+         "text": "Syskonen brukade alltid fatta alla beslut gemensamt i lugn och ro innan något praktiskt påbörjades"
+        },
+        {
+         "id": "d",
+         "text": "Astrid brukade avvakta med planeringen tills Henrik hade bestämt hur uppgifterna skulle fördelas"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_MORNING_WORK",
+       "prompt": "Hur skildras syskonens arbete under resten av förmiddagen i novellens mittdel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De håller sig till praktiska frågor och säger först ingenting om hur tomt huset känns"
+        },
+        {
+         "id": "b",
+         "text": "De sätter sig ner i vardagsrummet för att tillsammans gå igenom pappans gamla böcker och kläder"
+        },
+        {
+         "id": "c",
+         "text": "De grälar högljutt i trappan om vem som ska behålla kaffeservisen med guldkant och matsalsbordet"
+        },
+        {
+         "id": "d",
+         "text": "De avbryter rensningen för att gemensamt planera vad som ska hända med huset efter julhelgen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_MORNING_WORK",
+       "prompt": "Vilket plagg tillhörande pappan hänger kvar på galgen i tamburen i mittdelen? Fyll i med ett ord från texten: (1p)\nDet hänger kvar en mörkblå _________________ på galgen i tamburen.",
+       "points": 1,
+       "acceptedAnswers": [
+        "ytterrock"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_KITCHEN_EXCHANGE",
+       "prompt": "Hur förklarar Astrid i mittdelen varför hon satte igång så tidigt på morgonen och började skriva listor? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon ville hinna bli klar före lunch och brukar vilja ha ordning på pappren först när hon blir stressad"
+        },
+        {
+         "id": "b",
+         "text": "Hon hade lovat fastighetsförmedlaren att hela huset skulle vara helt tömt redan vid lunchtid"
+        },
+        {
+         "id": "c",
+         "text": "Hon trodde att Henrik skulle komma fram tidigt på morgonen och ville att han skulle slippa bära kartonger"
+        },
+        {
+         "id": "d",
+         "text": "Hon ville hinna sortera bort pappans fiskeutrustning och böcker innan Henrik hann se vad som fanns kvar"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_KITCHEN_EXCHANGE",
+       "prompt": "Vilken skillnad framkommer i mittdelen mellan det Henrik befarar och det Astrid faktiskt har gjort inför försäljningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Henrik tror att planen redan är spikad, medan Astrid bara har pratat med fastighetsförmedlaren och inte skrivit på något"
+        },
+        {
+         "id": "b",
+         "text": "Henrik befarar att huset redan är sålt, medan Astrid förklarar att hon inte ens har tagit kontakt med någon förmedlare"
+        },
+        {
+         "id": "c",
+         "text": "Henrik tror att de ska vänta till våren, medan Astrid redan har skrivit under ett avtal om visning nästa vecka"
+        },
+        {
+         "id": "d",
+         "text": "Henrik utgår från att pappan har godkänt försäljningen, medan Astrid erkänner att hon har dolt sina planer för pappan"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_UNSPOKEN_FEELINGS",
+       "prompt": "Vilket föremål med torkad jord på fingertopparna ser Henrik på bänken vid fönstret i köket? Fyll i med ett ord från texten: (1p)\nPå bänken låg ett par gamla _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "trädgårdshandskar"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_UNSPOKEN_FEELINGS",
+       "prompt": "Vilken känsla hos Henrik kommer fram i repliken om att Astrid redan hade räknat ut hela planen innan han hann kliva av tåget? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En känsla av att ha blivit ställd utanför besluten kring deras gemensamma barndomshem"
+        },
+        {
+         "id": "b",
+         "text": "En lättnad över att han slipper ta ställning till hur huset ska tömmas under helgen"
+        },
+        {
+         "id": "c",
+         "text": "En besvikelse över att Astrid inte hade väntat med att äta frukost tills hans tåg kom fram"
+        },
+        {
+         "id": "d",
+         "text": "En oro för att arbetet i huset ska ta hela vintern om de inte skyndar på rensningen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_KEY_REVELATION",
+       "prompt": "Vad visar sig nyckeln på hallbyrån egentligen höra till när Henrik granskar metallbrickan vid fönstret? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Pappans postbox nere vid infarten till serviceboendet, inte det gamla källarförrådet"
+        },
+        {
+         "id": "b",
+         "text": "Ytterdörren till barndomshemmet som snickaren bytte lås på för fem år sedan"
+        },
+        {
+         "id": "c",
+         "text": "Hänglåset som sitter på dörren ner till matkällaren och förrådet i huset"
+        },
+        {
+         "id": "d",
+         "text": "Skrivbordslådan där pappan brukade förvara sina gamla räkningar och kartor"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "number_answer",
+       "part": "end",
+       "exclusionGroup": "F_KEY_REVELATION",
+       "prompt": "Vilket nummer står ingraverat på den lilla metallbrickan som sitter fast i nyckelringen? Fyll i med numret från texten: (1p)\nPå metallbrickan stod numret _________________ ingraverat.",
+       "points": 1,
+       "acceptedAnswers": [
+        "408"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_REINTERPRETATION",
+       "prompt": "Vad leder upptäckten av kuvertet i byrålådan till i berättelsens slut? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Henrik inser att pappan själv har uttryckt sina önskemål, så syskonen kan utgå från hans lista först"
+        },
+        {
+         "id": "b",
+         "text": "Henrik inser att Astrid hela tiden har haft rätt i att huset måste tömmas helt före tisdag"
+        },
+        {
+         "id": "c",
+         "text": "Astrid inser att pappan vill flytta tillbaka till huset och avbryter därför hela sorteringen"
+        },
+        {
+         "id": "d",
+         "text": "Syskonen förstår att kuvertet innehåller nyckeln till källarförrådet och går genast ner dit"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_REINTERPRETATION",
+       "prompt": "Vad innehåller kuvertet med pappans handstil som Astrid tar fram ur byrålådan? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En lista över vad han vill ha kvar på sitt rum och rader om att han inte vill att de bråkar"
+        },
+        {
+         "id": "b",
+         "text": "Ett undertecknat uppdrag till fastighetsförmedlaren och instruktioner om hur huset ska säljas"
+        },
+        {
+         "id": "c",
+         "text": "En förteckning över vilka möbler Henrik ska ta över och vilka kartonger som ska slängas"
+        },
+        {
+         "id": "d",
+         "text": "En räkning från elbolaget och en karta över var extranycklarna till källaren förvaras"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken effekt får det att novellen slutar med att Astrid börjar skriva en ny etikett? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den vardagliga handlingen visar att syskonen har börjat omsätta sitt gemensamma beslut i praktiken."
+        },
+        {
+         "id": "b",
+         "text": "Det visar att Astrid återtar kontrollen över sorteringen och ignorerar listan som låg i kuvertet."
+        },
+        {
+         "id": "c",
+         "text": "Det understryker att syskonen väljer att skjuta upp hela arbetet tills efter julhelgen."
+        },
+        {
+         "id": "d",
+         "text": "Det antyder att Henrik kommer att ta över resten av flyttlådorna på egen hand under eftermiddagen."
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testId": "P002",
+   "title": "När texten måste hinna före applåden",
+   "blocks": [
+    {
+     "textId": "T001",
+     "blockId": "Block_1",
+     "title": "När texten måste hinna före applåden",
+     "instructions": "Läs artikeln och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Sakprosa / Kulturjournalistisk artikel",
+     "sourceCitation": "Pluggix Textarkiv. Originalartikel. Dramaten, Tillgänglighet (display, app och kod): https://www.dramaten.se/Infor-besoket/Tillganglighet • Backa Teater, Textning (texttolkens arbete under föreställningen): https://stadsteatern.goteborg.se/backa-teater/om-oss/tillganglig-teater/textning/ • Svensk Medietext, Teatertextning: https://medietext.se/tillganglighet/teatertextning/",
+     "content": "Mitt under en replik tystnar skådespelaren på scenen för en bråkdels sekund. Ovanför scenen eller på en liten lässkärm i publikens hand väntar nästa textrad. Om orden dyker upp för tidigt hinner publiken läsa poängen innan skådespelaren levererar den, och den komiska eller dramatiska tajmingen punkteras innan den ens nått fram. Om texten i stället släpar efter sitter delar av publiken fortfarande och läser när nästa replik eller reaktion redan har startat på scenen. I levande teater handlar textning därför inte bara om att återge vad som sägs – det handlar om sekunder, blickrörelser och vem som avgör när texten visas.\n\nPå Dramaten kan den som vill följa en textad föreställning låna en display av publikvärdarna. Den som hellre använder sin egen telefon eller surfplatta kan följa texten i en app. Till den behövs en aktiveringskod som gäller för den aktuella föreställningen. Koden ger besökaren tillgång till texten. Vem bestämmer då när nästa rad ska visas? På Backa Teater i Göteborg följer en texttolk föreställningen och matar fram replikerna under spelets gång. Skärmen i åskådarens hand och handen som styr när orden kommer fyller alltså två skilda uppgifter.\n\nFör en publik som följer pjäsen med hjälp av textning uppstår en fråga om vart blicken ska riktas. Ögonen behöver växla mellan skådespelarnas ansiktsuttryck, kroppsspråk och scenbild å ena sidan och den skrivna texten å andra sidan. Om textraden kommer upp precis när en skådespelare drar ett medvetet andetag före en slutkläm hinner läsaren uppfatta vändningen i förväg, medan en fördröjd textrad tvingar läsaren att välja mellan att läsa färdigt eller se nästa reaktion på scenen. Även i en salong där publiken sitter tätt tillsammans smittar rytmen lätt av sig: ett skratt som bryter ut en sekund för tidigt eller för sent kan påverka hur resten av rummet uppfattar repliken.\n\nI en förinspelad film kan en textare finjustera tidskoder i lugn och ro och flytta en undertext fram eller tillbaka med tiondelars precision. På en teaterscen finns inget färdigklippt tidsschema som skådespelarna måste följa slaviskt. En replik kan bli längre en kväll för att publiken skrattar eller reagerar oväntat, och en paus kan sträckas ut av en skådespelare som vill låta tystnaden verka i salongen. Operatören som synkar textningen under föreställningen måste därför läsa av rummets rytm i realtid och avgöra när varje rad ska matas fram. Det kräver både förtrogenhet med pjäsens dramaturgi och snabb uppmärksamhet på det som sker i ögonblicket, eftersom en liten tvekan vid frammatningen kan förskjuta hela sekvensen.\n\nDetta visar varför en textning kan vara språkligt korrekt och ändå förändra publikens upplevelse. Ordvalet kan vara träffsäkert och grammatiskt invändningsfritt, men om raden visas för tidigt förlorar repliken sin överraskningseffekt, och om den visas för sent riskerar åskådaren att missa hur en motspelare reagerar. Dessutom kan en lång textrad som är svår att överblicka med en snabb blick stjäla uppmärksamhet från själva skådespelet, även om varje enskilt ord är rätt översatt eller återgivet. När raderna dessutom är uppdelade på ett sätt som tvingar åskådaren att läsa om en hel mening blir belastningen ännu större.\n\nSamtidigt finns det tydliga begränsningar i vad en textning kan förmedla oavsett hur väl den är tajmad. En textrad fångar sällan hela den språkliga nyansrikedomen i en röst som växlar från ironi till allvar, eller alla samtidiga röster när flera personer pratar i mun på varandra. Dessutom kan tekniska förutsättningar, siktlinjer i salongen eller skillnader i hur snabbt enskilda åskådare läser påverka hur upplevelsen landar hos olika personer i publiken. En person som är van vid snabb skärmläsning hinner uppfatta en kort replik på ett ögonblick, medan en annan åskådare behöver längre tid för att växla mellan scenen och texten.\n\nÄven i samspelet mellan olika publikgrupper i samma salong uppstår ett särskilt spänningsfält. Den som enbart lyssnar på replikerna utan textning kan reagera på en betoning i rösten, medan den som följer texten kan ha uppfattat poängen redan ett ögonblick tidigare eller senare beroende på hur textraden matas fram. Det gör att samma scen kan få olika tidsmässig rytm för olika åskådare i samma rum.\n\nNär man följer en föreställning genom textningen blir det tydligt att textning i teatern inte är en passiv kopia av manuset. Det är en egen förmedlande process där språklig formulering, radlängd och tajming samverkar med det som händer på scenen i just det ögonblicket. Därför behöver textningen också anpassas efter pjäsens tempo snarare än att behandlas som en stel löpande remsa.\n\nDen praktiska frågan för den som arbetar med teatertextning är därför sällan bara om orden är rätt stavade eller begripliga var för sig. Frågan är hur orden landar i tiden – om de ger publiken möjlighet att följa med i berättelsen utan att förekomma skådespelaren eller hamna på efterkälken när applåden bryter ut eller nästa replik börjar. I en komedi kan en enda för tidig textrad ta udden av ett skämt, medan en sen rad i ett drama kan göra att en känslomässig reaktion känns avhuggen.\n\nI slutändan handlar det om en balansgång mellan tillgänglighet och scenisk närvaro. När tajmingen fungerar stödjer texten förståelsen utan att skymma samspelet på scenen, medan minsta otakt omedelbart märks i hur scenen tas emot i salongen. För den som studerar språk i bruk blir teatertextningen därmed ett tydligt exempel på hur mening skapas i samspelet mellan ord, röst och tid.\n\nFör en åskådare som lånar en display eller använder en mobilapp i mörkret spelar även placeringen och läsbarheten roll. Om texten kräver att man sänker blicken djupt eller letar efter en rad som byter plats blir växlingen mer krävande än om texten kan följas med små, naturliga blickrörelser.\n\nTänk dig till sist en scen där en gäst ber att få låna telefonen. Värden svarar ja, men först efter att ha sett på telefonen, på dörren och till sist på gästen. I manuset står ett enda kort ord. Den som förbereder textningen kan redan vid repetitionen se att ordet behöver en egen rad. Hur länge åskådaren ska få undra över svaret avgörs däremot den kväll då scenen spelas. När texten dyker upp i rätt ögonblick har också den som följer den hunnit se värdens blick mot dörren. Det lilla ordet betyder nu något annat än ett självklart ja.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_TIMING_DILEMMA",
+       "prompt": "Vad händer enligt inledningen om en textrad i teatern visas för tidigt i förhållande till repliken på scenen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Publiken kan hinna läsa skämtet innan skådespelaren får leverera det."
+        },
+        {
+         "id": "b",
+         "text": "Publiken får längre tid att följa upptakten till skämtet."
+        },
+        {
+         "id": "c",
+         "text": "Skådespelaren får mer tid på sig att säga nästa replik."
+        },
+        {
+         "id": "d",
+         "text": "Betoningen blir tydligare när meningen redan är läst."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_TIMING_DILEMMA",
+       "prompt": "Vilken typ av skärm i publikens hand nämns i första stycket vid sidan av en display ovanför scenen? Fyll i med ett ord från texten: (1p)\nDet kan vara en display ovanför scenen eller en liten _________________ i publikens hand.",
+       "points": 1,
+       "acceptedAnswers": [
+        "lässkärm"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_DRAMATEN_SYSTEM",
+       "prompt": "Vilken skillnad illustrerar exemplen från Dramaten och Backa Teater? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det ena gäller hur publiken får tillgång till texten, det andra när en rad visas."
+        },
+        {
+         "id": "b",
+         "text": "Det ena gäller vem som bearbetar manuset, det andra vem som väljer språk."
+        },
+        {
+         "id": "c",
+         "text": "Det ena gäller textning på repetition, det andra textning inför publik."
+        },
+        {
+         "id": "d",
+         "text": "Det ena gäller hur teatern lånar ut utrustning, det andra hur besökaren styr takten i sin egen telefon."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_DRAMATEN_SYSTEM",
+       "prompt": "Vilket sammansatt ord använder artikeln om det som besökaren behöver för att få tillgång till textningen i appen? Skriv ett ord från inledningen. (1p)",
+       "points": 1,
+       "acceptedAnswers": [
+        "aktiveringskod"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilket dubbelt arbete uppstår enligt inledningen för en åskådare som följer pjäsen med textning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att läsa raden och samtidigt hinna se vad skådespelaren gör."
+        },
+        {
+         "id": "b",
+         "text": "Att känna igen rösten och samtidigt avgöra vem som skrev repliken."
+        },
+        {
+         "id": "c",
+         "text": "Att avgöra om pjäsen bäst kan följas med hörseln eller synen."
+        },
+        {
+         "id": "d",
+         "text": "Att först läsa scenen i sin helhet och sedan känna igen detaljerna när den spelas."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_LIVE_SYNC",
+       "prompt": "Varför skiljer sig livesynkning av teatertextning från att lägga undertext på en färdig film enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En inspelning har fasta tidpunkter. På scenen kan samma replik dröja olika länge från kväll till kväll."
+        },
+        {
+         "id": "b",
+         "text": "En inspelning har färre talare, så där räcker det att följa vem som har ordet."
+        },
+        {
+         "id": "c",
+         "text": "På scenen bestäms ordens lydelse först när publiken hör dem för första gången."
+        },
+        {
+         "id": "d",
+         "text": "På film följer texten tittarens läshastighet. På scenen väljs hastigheten vid repetitionen."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_LIVE_SYNC",
+       "prompt": "Vilket ord i första stycket av mittdelen betecknar den som synkar textningen under föreställningen? Fyll i med ett ord från texten: (1p)\n_________________ som synkar textningen måste läsa av rummets rytm i realtid.",
+       "points": 1,
+       "acceptedAnswers": [
+        "Operatören"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_ACCURACY_VS_TIMING",
+       "prompt": "Varför kan en textning som är språkligt korrekt ändå förändra publikens upplevelse av en scen enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En svårläst rad kan hålla kvar blicken så länge att åskådaren missar en reaktion."
+        },
+        {
+         "id": "b",
+         "text": "Ordvalet i texten kan ändra skådespelarens betoning."
+        },
+        {
+         "id": "c",
+         "text": "En korrekt formulerad rad kan få rollfiguren att framstå som flerspråkig."
+        },
+        {
+         "id": "d",
+         "text": "En fullständig mening kan röja vad nästa scen handlar om även när den visas i rätt ögonblick."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_ACCURACY_VS_TIMING",
+       "prompt": "Vilket ord i första stycket av mittdelen betecknar det avbrott som en skådespelare kan sträcka ut för att låta tystnaden verka i salongen? Fyll i med ett ord från texten: (1p)\nEn _________________ kan sträckas ut av en skådespelare som vill låta tystnaden verka.",
+       "points": 1,
+       "acceptedAnswers": [
+        "paus"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_CAPTION_LIMITS",
+       "prompt": "Vilken begränsning hos textning lyfts fram i mittdelen oavsett hur väl den är tajmad? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Tonfall och överlappande röster är svåra att fånga i skrift."
+        },
+        {
+         "id": "b",
+         "text": "En kort rad måste visa vem som talar innan den kan återge vad som sägs."
+        },
+        {
+         "id": "c",
+         "text": "När flera personer talar behöver deras repliker visas i den ordning de står i manuset, även vid avvikelser."
+        },
+        {
+         "id": "d",
+         "text": "Samma replik måste formuleras olika beroende på var i salongen skärmen finns."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_CAPTION_LIMITS",
+       "prompt": "Hur kan en och samma scen få olika tidsmässig rytm för olika åskådare i samma salong enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En åskådare läser poängen medan en annan väntar på det avgörande ordet i repliken."
+        },
+        {
+         "id": "b",
+         "text": "Orden når de främsta raderna i en annan ordning än de når platserna längre bak."
+        },
+        {
+         "id": "c",
+         "text": "Den som följer texten väljer själv när nästa replik ska komma upp på skärmen."
+        },
+        {
+         "id": "d",
+         "text": "Den som lyssnar får höra vissa repliker en extra gång när textningen släpar efter."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_CRAFT_IN_TIME",
+       "prompt": "Hur bör textningen förhålla sig till pjäsens tempo och det som händer på scenen enligt slutdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den bör följa det tempo som uppstår i scenen den kvällen."
+        },
+        {
+         "id": "b",
+         "text": "Den bör hålla repetitionens tempo även på premiären."
+        },
+        {
+         "id": "c",
+         "text": "Den bör ge publiken samma lästid för varje rad genom hela föreställningen."
+        },
+        {
+         "id": "d",
+         "text": "Den bör ligga ett replikskifte före så att åskådaren hinner se vem som svarar."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_CRAFT_IN_TIME",
+       "prompt": "Vilken genre nämns i slutdelen som ett exempel där en enda för tidig textrad lätt tar udden av ett skämt? Fyll i med ett ord från texten: (1p)\nI en _________________ kan en enda för tidig textrad ta udden av ett skämt.",
+       "points": 1,
+       "acceptedAnswers": [
+        "komedi"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_STAGE_PRESENCE",
+       "prompt": "Vad kan förberedas och vad behöver avgöras i stunden i exemplet där gästen ber att få låna telefonen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Svaret kan få en egen rad i förväg. När raden visas beror på hur värden spelar scenen."
+        },
+        {
+         "id": "b",
+         "text": "Värdens blickar kan tidsbestämmas vid repetitionen. Svarets ordalydelse väljs under föreställningen."
+        },
+        {
+         "id": "c",
+         "text": "Svaret kan läggas ihop med frågan i förväg. Gästen avgör sedan genom sin blick när båda ska visas."
+        },
+        {
+         "id": "d",
+         "text": "Radens längd kan avgöras i förväg. Den visas sedan så snart gästen har talat färdigt."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_STAGE_PRESENCE",
+       "prompt": "Vilken betydelse har placeringen och läsbarheten för den som använder display eller mobilapp i mörkret enligt slutdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En kort blickförflyttning gör det lättare att snabbt återvända till scenen."
+        },
+        {
+         "id": "b",
+         "text": "En högt placerad skärm gör även riktigt långa rader lättlästa."
+        },
+        {
+         "id": "c",
+         "text": "Med skärmen längre från scenen blir det lättare att skilja talarna åt."
+        },
+        {
+         "id": "d",
+         "text": "En skärm nära knät hjälper åskådaren att samtidigt hålla skådespelarnas ansikten i blickfältet."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Varför är teatertextning ett intressant studieobjekt för den som vill förstå hur mening skapas enligt avslutningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Samma ord kan få olika verkan beroende på när vi läser dem och vad vi då ser och hör."
+        },
+        {
+         "id": "b",
+         "text": "Det går att avgöra vad en replik betyder genom att jämföra dess längd med skådespelarens taltempo."
+        },
+        {
+         "id": "c",
+         "text": "Skillnader mellan två föreställningar beror främst på att textaren väljer olika ord för samma replik."
+        },
+        {
+         "id": "d",
+         "text": "Textningen visar vilka gester som kan strykas när publiken redan känner till pjäsen."
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T002",
+     "blockId": "Block_2",
+     "title": "Vad är ett tomt torg värt? (Text A: Insändare & Text B: Kommunalt beslutsunderlag)",
+     "instructions": "Torget och de två dokumenten är fiktiva. Läs både insändaren och beslutsunderlaget innan du besvarar jämförelsefrågorna.",
+     "textType": "Sakprosa / Parvis sakprosa (insändare & beslutsunderlag)",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Vad är ett tomt torg värt?\" — Text A (insändare från närliggande handlare) & Text B (utdrag ur kommunalt beslutsunderlag) (originaltexter för SVA 3; torget, insändaren och det kommunala underlaget är fiktiva exempel).",
+     "content": "Text A: Fasta bodar ger liv åt torget och kvarterets butiker (Insändare)\n\nSom handlare med butik precis intill torget ser jag med egna ögon vad som händer när det rör sig människor där. På torgdagar stannar många kvar på torget även efter att bussen har gått, och flera butiker i kvarteret öppnar tidigare för att ta emot morgonkunderna som handlar bröd, frukt och blommor innan jobbet. Då känns platsen levande, trygg och välkomnande, och det märks att torget faktiskt fungerar som en mötesplats i stadsdelen. När grannbutikerna har tända fönster och folk stannar till för att småprata skapas en helt annan stämning än när gatorna runt omkring ligger tysta.\n\nKommunens förslag om att uppföra fasta marknadsbodar på torget bredvid skolan och busshållplatsen borde därför välkomnas. I dag står stora delar av ytan tom under långa stunder, och en tom yta lockar varken flanörer eller kunder. Med fasta bodar på plats slipper försäljare bygga upp och riva allt från grunden varje gång, vilket gör det lättare att skapa kontinuitet och dra fler besökare till hela handelsstråket. För många mindre aktörer är det en avgörande skillnad om de kan lämna utrustning på plats eller måste lasta in och ut i trånga gränder före gryningen.\n\nVisst kan det finnas frågor om hur bodarna ska skötas och hur ytan fördelas när det inte är marknad. Men att låta torget ligga oanvänt stora delar av dagen gynnar ingen. Fasta bodar skulle ge torget en tydligare funktion och stärka underlaget för oss som driver verksamhet runt platsen.\n\nMitt eget skyltfönster vetter mot hållplatsen. Jag ser när människor dröjer kvar där, men hörnet närmast skolan ligger bakom huset. Dit går jag med tomkartongerna efter stängning, när skoldagen sedan länge är slut. Vilken väg en åttaåring tar över torget på morgonen får ni alltså fråga någon annan om. Vad jag däremot kan berätta om är fredagen när blomsterhandlaren tog ledigt. Två kunder kom in till mig och frågade efter henne. Båda hade klivit av bussen en hållplats tidigare för att köpa något på vägen hem. Ingen av dem hade gjort sig det besväret för att titta på en tom bod. Ska förslaget fungera behöver kommunen alltså också tala med dem som faktiskt ska öppna luckorna en mörk novembermorgon. Själv skulle jag gärna dela förråd med en granne om vi får plats för både hennes hinkar och mina leveranser.\n\nText B: Torgets användning över dygnet (Utdrag ur kommunalt beslutsunderlag)\n\nFör att bedöma förslaget om fasta marknadsbodar på torget intill skolan och busshållplatsen har förvaltningen följt hur platsen används under en vanlig vardag. Klockan 07.45 korsar många föräldrar torget diagonalt tillsammans med sina barn på väg mot skolan, samtidigt som pendlare rör sig mot busshållplatsen. På den kortaste vägen över torget möts alltså två strömmar av fotgängare.\n\nMitt på dagen ger ett fotografi taget vid lunchtid intryck av att torget är helt öde. Bilden fångar dock bara ett ögonblick när skolbarnen är inomhus och de flesta resenärer befinner sig på arbete eller studier, vilket gör att enstaka stillbilder lätt ger en skev bild av hur ofta platsen passeras.\n\nFörvaltningen använde två sätt att dokumentera gångvägarna. På en karta markerade observatörerna var människor kom in på torget och var de lämnade det. Den som genade förbi brunnen blev ett streck på kartan, precis som den som följde fasaden. Kartan visar därför var en passage behövs. Den visar däremot inte om personen hade hunnit till bussen även med en omväg. Fotografiet togs från trappan till biblioteket. Därifrån syns större delen av stenläggningen, men den som väntar under hållplatsens tak står utanför bild. I det fortsatta arbetet bör bilden därför förses med både klockslag och en markering av kamerans placering.\n\nEftermiddagen bjuder på en helt annan bild. Klockan 15.20 fylls torget under cirka 8 minuter när två bussar anländer kort efter varandra och elever samt hemvändande rör sig genom ytan mot hållplats och utfartsvägar. Under de minuterna blir det tydligt att rörelsen är koncentrerad till bestämda tider snarare än jämnt utspridd över hela eftermiddagen.\n\nUppgifterna visar att torgets belastning varierar kraftigt över dygnet och främst är knuten till korta perioder under den observerade dagen. Ett fotografi taget vid lunchtid kan därför inte ensamt ligga till grund för slutsatsen att ytan saknar funktion, samtidigt som morgon- och eftermiddagsflödena måste vägas in innan fasta installationer placeras ut.\n\nSamtidigt säger underlaget i sig inte hur en fast bod skulle påverka handel, trygghet eller siktlinjer på torget, utan visar framför allt hur rörelsemönstren fördelar sig över dagen. Därför behöver beslutsfattare kombinera dygnsflödena med konkreta bedömningar av framkomlighet, skolväg och handelsnytta.\n\nSom ett första steg föreslås att bodarnas hörn markeras på marken under en skoldag. Då kan man se vilka gångvägar som skulle skära rakt igenom en planerad bod. En sådan markering har samtidigt en begränsning. Ett kritstreck är lätt att kliva över och skymmer heller inte sikten mellan ett barn och en cyklist. För att bedöma den frågan behöver man prova en modell i verklig höjd. Handlarnas intresse för att hyra plats under vintern får undersökas separat.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_SHOPKEEPER_CLAIM",
+       "prompt": "Vilken egen iakttagelse från torgdagar lyfter butiksägaren fram i början av Text A? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Folk dröjer kvar efter bussen, och flera butiker öppnar tidigare."
+        },
+        {
+         "id": "b",
+         "text": "Folk handlar först när de kommer hem från arbetet."
+        },
+        {
+         "id": "c",
+         "text": "Fler väntar under tak när handlarna börjar packa ihop."
+        },
+        {
+         "id": "d",
+         "text": "Butikerna får färre kunder de morgnar då det finns stånd ute."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_SHOPKEEPER_CLAIM",
+       "prompt": "Vilket ord i Text A betecknar den sammanhängande och återkommande verksamhet som underlättas av fasta bodar? Fyll i med ett ord från texten: (1p)\nFasta bodar gör det lättare att skapa _________________ och dra fler besökare.",
+       "points": 1,
+       "acceptedAnswers": [
+        "kontinuitet"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_SHOPKEEPER_LIMIT",
+       "prompt": "Vilken praktisk fördel med fasta marknadsbodar för försäljare lyfter Text A fram? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De kan lämna utrustningen kvar mellan försäljningstillfällena."
+        },
+        {
+         "id": "b",
+         "text": "De kan låna butikernas förråd innan bodarna står klara."
+        },
+        {
+         "id": "c",
+         "text": "De kan ta emot leveranser vid hållplatsen under rusningen."
+        },
+        {
+         "id": "d",
+         "text": "De kan räkna med att samma försäljare alltid har öppet i boden bredvid."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_SHOPKEEPER_LIMIT",
+       "prompt": "Vilken begränsning i en enskild butiksägares perspektiv synliggörs i slutet av Text A? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Från butiken syns hållplatsen, men en del av skolvägen ligger utom synhåll."
+        },
+        {
+         "id": "b",
+         "text": "Butiken har liten kontakt med kunder som reser med buss."
+        },
+        {
+         "id": "c",
+         "text": "Butiksägaren ser morgontrafiken på vardagar men besöker själv torget enbart på marknadsfria dagar."
+        },
+        {
+         "id": "d",
+         "text": "Från butiken syns hela torget, men det går inte att avgöra vilka som handlar där."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q005",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken vara nämns tillsammans med bröd och frukt när handlaren beskriver morgonkundernas inköp? Skriv ett ord från Text A. (1p)",
+       "points": 1,
+       "acceptedAnswers": [
+        "blommor"
+       ]
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_MORNING_FLOW",
+       "prompt": "Vad sker på torget klockan 07.45 enligt det kommunala underlaget i Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Barn och vuxna på väg till skolan möter strömmen av pendlare mot bussen."
+        },
+        {
+         "id": "b",
+         "text": "Elever på väg från skolan möter två grupper som nyss stigit av bussen."
+        },
+        {
+         "id": "c",
+         "text": "Försäljare lastar av på den yta där pendlarna väntar."
+        },
+        {
+         "id": "d",
+         "text": "Barnen följer husväggarna till skolan för att slippa korsa vägen till hållplatsen."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_MORNING_FLOW",
+       "prompt": "Hur korsar många föräldrar torget tillsammans med sina barn klockan 07.45 enligt Text B? Fyll i med ett ord från texten: (1p)\nKlockan 07.45 korsar många föräldrar torget _________________ tillsammans med sina barn.",
+       "points": 1,
+       "acceptedAnswers": [
+        "diagonalt"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_LUNCH_PHOTO",
+       "prompt": "Varför är en stillbild tagen vid lunchtid missvisande om den används som enda underlag om torgets användning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den visar en lugn stund och lämnar dessutom en del av hållplatsen utanför bild."
+        },
+        {
+         "id": "b",
+         "text": "Den visar en lugn stund strax innan morgonens första pendlare hunnit fram till hållplatsen."
+        },
+        {
+         "id": "c",
+         "text": "Den visar hur torget ser ut från biblioteket den dag då skolan har stängt."
+        },
+        {
+         "id": "d",
+         "text": "Den visar var människor går men saknar uppgift om hur lång tid deras promenad tar."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_LUNCH_PHOTO",
+       "prompt": "Vad kan förvaltningen utläsa av strecken på kartan i Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Vilka vägar människor faktiskt tog över torget."
+        },
+        {
+         "id": "b",
+         "text": "Hur lång tid var och en hade förlorat på en omväg."
+        },
+        {
+         "id": "c",
+         "text": "Vilka som genade för att hinna med sin buss."
+        },
+        {
+         "id": "d",
+         "text": "Hur många av dem som följde fasaden som också gick in i en butik."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_TIMING_PATTERN",
+       "prompt": "Vilken typ av stillbild nämns i Text B som exempel på något som kan ge ett skevt intryck av torget? Fyll i med ett ord från texten: (1p)\nEtt _________________ taget vid lunchtid ger intryck av att torget är helt öde.",
+       "points": 1,
+       "acceptedAnswers": [
+        "fotografi"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_TIMING_PATTERN",
+       "prompt": "Varför vill förvaltningen ange var kameran stod? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Läsaren behöver kunna bedöma vilken del av platsen som syns."
+        },
+        {
+         "id": "b",
+         "text": "Man behöver avståndet från trappan till skolan."
+        },
+        {
+         "id": "c",
+         "text": "Bodarna behöver synas från biblioteket."
+        },
+        {
+         "id": "d",
+         "text": "Läsaren ska kunna avgöra om kameran stod kvar under eftermiddagens observation."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "number_answer",
+       "part": "end",
+       "exclusionGroup": "F_AFTERNOON_PEAK",
+       "prompt": "Ungefär hur många minuter varar tillströmningen när två bussar anländer klockan 15.20? Svara med en siffra. (1p)",
+       "points": 1,
+       "acceptedAnswers": [
+        "8"
+       ]
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_AFTERNOON_PEAK",
+       "prompt": "Vad framhåller slutdelen av Text B att beslutsunderlaget i sig inte besvarar? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hur handel och trygghet skulle påverkas om bodarna byggdes."
+        },
+        {
+         "id": "b",
+         "text": "Om det finns någon tidpunkt när fotgängare på väg åt olika håll möts."
+        },
+        {
+         "id": "c",
+         "text": "Om en del av torgytan står tom när de flesta skolbarn är inomhus."
+        },
+        {
+         "id": "d",
+         "text": "Hur gångvägarna över torget såg ut under den dag som förvaltningen följde."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_EVIDENCE_FIT",
+       "prompt": "Varför föreslås en modell i verklig höjd som komplement till markeringen på marken? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den kan visa om en bod skymmer sikten mellan dem som passerar."
+        },
+        {
+         "id": "b",
+         "text": "Den visar vad handlarna kan betala i vinterhyra."
+        },
+        {
+         "id": "c",
+         "text": "Den ger en uppskattning av kundunderlaget på en marknadsdag."
+        },
+        {
+         "id": "d",
+         "text": "Den visar hur länge resenärer kan tänka sig att vänta."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_EVIDENCE_FIT",
+       "prompt": "Vad räcker handlarens iakttagelser på marknadsdagar i Text A för att visa – och vad räcker de inte för att avgöra om fasta bodar året runt? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De visar att marknaden lockar besökare. Hur fasta bodar påverkar skolvägen återstår att undersöka."
+        },
+        {
+         "id": "b",
+         "text": "De visar att besökarna vill ha fasta bodar. Vilka varor som lockar kunder återstår att undersöka."
+        },
+        {
+         "id": "c",
+         "text": "De visar när skolvägen är mest belastad. Hur torget används på marknadsdagar återstår att undersöka."
+        },
+        {
+         "id": "d",
+         "text": "De visar att bodarna skulle bära sina kostnader på sommaren. Bara vinterhyran återstår att undersöka."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad är den viktigaste lärdomen av att läsa insändaren och beslutsunderlaget tillsammans? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Insändaren visar varför kunder söker sig dit. Underlaget visar hur samma yta behövs också av dem som bara passerar."
+        },
+        {
+         "id": "b",
+         "text": "Insändaren visar hur torget fungerar på vintern. Underlaget prövar om mönstret håller under resten av året."
+        },
+        {
+         "id": "c",
+         "text": "Insändaren förklarar varför pendlare väljer vissa gångvägar. Underlaget mäter hur ofta de handlar på vägen."
+        },
+        {
+         "id": "d",
+         "text": "Insändaren föreslår en plats för varje bod. Underlaget visar vilken av dessa platser som ger störst intäkter."
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T003",
+     "blockId": "Block_3",
+     "title": "Allt som skulle till Borås",
+     "instructions": "Läs novellen och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Skönlitteratur / Humoristisk realistisk novell",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Allt som skulle till Borås\" (originalnovell för SVA 3).",
+     "content": "Det hade knappt gått fem minuter sedan bussen rullade ut från terminalen när fru Lindqvist i säte 4C reste sig med en auktoritet som om hon hade skrivit både tidtabellen och trafikavtalet själv. Utanför rutorna låg den grå novembermorgonen blöt och dimmig, och inne i kupén luktade det svagt av våta yllekoftor och kaffe ur termos. Jag satt på fönsterplatsen på rad sex och tittade ut över motorvägen, fullt inställd på att få sitta i fred tills vi närmade oss första stoppet. Jag hade klivit på i sista sekund med en halvdrucken kaffemugg i handen och hoppades att ingen skulle ställa frågor som krävde mer än en nick.\n\n”Ursäkta, ni som har väskor i bagageutrymmet!” ropade fru Lindqvist med en röst som skar rakt genom radiomusiken från förarhytten. Hon höll upp en blå plastmapp som ett slags befälstavla. ”Jag har pratat med chauffören och vi har gjort en logisk indelning: väskor som ska av vid första stoppet längst fram vid luckan, och allt som ska hela vägen till Borås längst bak. Så slipper vi stå och rota i mörkret.”\n\nJag lutade pannan mot rutan och kände hur en välbekant irritation växte fram. Det finns få saker som prövar tålamodet på en bussresa som en medresenär som utser sig själv till oombedd ordningsminister. Ändå lät hon förvånansvärt övertygande när hon vände sig mot raderna bakom mig och frågade om någon hade packat ner bräckliga saker eller saknade namnlapp. Redan när hon började räkna upp hur smidigt det skulle bli när vi kom fram till första hållplatsen märkte jag att flera av de andra passagerarna började leta efter sina egna väskor i minnet.\n\n”Det står en röd resväska där nere utan synlig lapp på handtaget”, sade hon och pekade bestämt mot mitten av gången. ”Vem är det som har ställt en omärkt röd väska där? Om den ska till Borås ligger den fel, och om den ska av tidigare blir det rörigt.”\n\nNär jag klev på hade jag sneglat in genom lastluckan. Jag mindes en röd resväska vid hjulhuset men hade inte sett någon märkning. En man i grå stickad tröja längre bak lutade sig fram. ”Den där röda såg jag när vi lastade – det är nog hon med den stora ryggsäcken som stod vid pelaren.” Kvinnan som hade stått vid pelaren skakade genast på huvudet och menade att hon bara hade en svart kabinväska. Inom trettio sekunder hade tre olika passagerare tvärsäkert pekat ut varsin annan resenär som ägare till den röda väskan, medan fru Lindqvist antecknade något i sitt block med en min som antydde att oordning i bagageutrymmet var ett personligt karaktärsfel.\n\nJag tyckte ärligt talat att hon gjorde en stor sak av en bagatell och såg det som ett bevis på att hon älskade att ta kommandot över andra. Visst kunde det vara opraktiskt om en väska hamnade fel, men det var ju chaufförens jobb att hålla ordning på lasten, inte en passagerares som knappt hunnit sätta sig innan hon började dirigera halva bussen. Jag lutade mig tillbaka i sätet och tänkte att det var typiskt för människor som älskar att ha synpunkter på andras rutiner och vill göra sig oumbärliga redan under den första kvarten.\n\nNär bussen stannade till vid ett trafikljus tio minuter in på färden reste jag mig för att sträcka på benen och ta fram min vattenflaska ur fickan på jackan som låg på hatthyllan. Jag hade packat i all hast hemma på morgonen medan telefonen ringde och nycklarna var borta, och jag hade varit glad bara jag hann med bussen. När jag sträckte mig upp mot hyllan gled min egen mörka ryggsäck till och jag kände efter remmen som jag hade bundit fast en liten papperslapp i. Det kändes skönt att åtminstone den biten hade blivit gjord innan jag klev på.\n\nFingrarna mötte bara en tom bit snöre.\n\nJag stelnade till med handen i luften. I morse, när jag hade bråttom ut genom halldörren med min röda resväska i ena handen och ryggsäcken i den andra, hade jag skrivit en adresslapp med min egen spretiga handstil i förbifarten på köksbänken. I stressen hade jag tänkt sätta adresslappen på ryggsäcken. Nu mindes jag hur jag i stället hade fäst den på resväskan och vikt in den under handtaget när jag lastade in väskan. Det tomma snöret på ryggsäcken hade suttit där sedan min förra resa. Eftersom lappen låg helt dold på undersidan av greppet syntes den inte vid en snabb blick in i lastutrymmet.\n\nJag satte mig långsamt ner igen. I bakhuvudet ekade fru Lindqvists röst från de första minuterna av resan, då jag hade beskrivit henne som en självutnämnd ordningsminister som gjorde höna av en fjäder. Plötsligt kändes det inte alls lika självklart att hon hade haft fel i sak när hon påpekade att märkningen var omöjlig att se utifrån.\n\nFramme vid gången stod hon fortfarande med sin blå mapp i handen och frågade om någon kunde bekräfta vem som hade packat den röda väskan, medan regnet fortsatte slå mot sidorutan i det grå ljuset. Alla tittade runt i kupén, och ingen ville kännas vid den. Mannen i den grå tröjan tittade ner i sin tidning som om han plötsligt blivit djupt intresserad av en notis om väglaget.\n\nNu när jag visste att lappen med min egen handstil satt inklämd på undersidan av handtaget på den röda väskan kändes situationen plötsligt helt annorlunda. Om jag räckte upp handen och sade att det var min väska skulle jag samtidigt erkänna att jag hade varit den som skapat förvirringen genom att knyta fast lappen på fel väska och vika in den så att ingen kunde se den. Det var en sak att sitta tyst och tycka att fru Lindqvist var överdrivet nitisk; det var en helt annan sak att stå upp framför halva bussen med sin egen snedskrivna lapp i bevis. Ändå kände jag att det skulle bli ännu pinsammare om chauffören stannade vid första hållplatsen och lyfte ut väskan i onödan eftersom ingen hade sagt till.\n\n”Det är ju alltid så här när folk inte märker sitt bagage ordentligt”, sade fru Lindqvist och vände blad i blocket. ”Man tror att det löser sig av sig självt, och så står man där när bussen stannar.”\n\nMannen i den grå tröjan nickade instämmande, trots att han alldeles nyss hade gissat fel på vem som ägde väskan. Jag tittade ner på min vattenflaska och valde mina ord med omsorg när jag lutade mig fram.\n\n”Jag tror att den där röda väskan faktiskt tillhör mig”, sade jag och försökte låta så avslappnad som möjligt. ”Jag satte en lapp under handtaget i morse när jag hade bråttom, så den syns inte direkt utifrån. Den ska med hela vägen till slutstationen.”\n\nFru Lindqvist stannade upp med pennan i luften och tittade på mig över glasögonbågarna med en blandning av förvåning och tyst triumf. ”Under handtaget? Varför i all världen sätter man en lapp under handtaget?”\n\n”Det blev lite snabbt i morse”, sade jag och kände hur kinderna hettade till. ”Men då vet vi ju var den ska ligga när chauffören öppnar vid första stoppet.”\n\nHon funderade ett kort ögonblick, gjorde ett prydligt streck i sitt block och satte sig ner på 4C med en nöjd liten nick. När vi rullade vidare satt jag tyst på fönsterplatsen, drog jackan tätare kring axlarna och undrade hur många andra som i hemlighet hade gömt sina egna misstag bakom en säker min när någon annan tog smällen för röran. På skärmen ovanför framdörren blinkade namnet på nästa hållplats till, men jag lät vattenflaskan ligga kvar i knät och väntade på att vi skulle komma fram.\n\nUnder de första minuterna hade jag varit helt säker på att felet låg hos chauffören som lastat väskorna slarvigt eller hos fru Lindqvist som älskade att ställa frågor framför hela kupén. Det kändes bekvämt att se hennes iver som en ren översittartendens, eftersom jag då slapp ta ställning till om mitt eget bagage verkligen var uppmärkt på ett rimligt sätt. När jag nu kände på det tomma snöret på min ryggsäck insåg jag hur snabbt den bilden hade fått sprickor.\n\nÄndå ville jag inte ge fru Lindqvist ett fullständigt erkännande av min egen morgonpanik. Genom att lägga tonvikten på att jag hade satt lappen under handtaget när jag hade bråttom – och sedan styra samtalet vidare till hur väskan skulle placeras längst bak – försökte jag göra ett slarvigt misstag till en praktisk detalj som redan var löst. Att hon nickade nöjt och gjorde sitt streck i blocket visade att hon fick sin ordning på pappret, även om vägen dit hade börjat i min egen glömska på köksbänken.\n\nVid första stoppet klev jag av för att flytta väskan. Under handtaget stack ett hörn av lappen fram. Där var B:et som såg ut som en åtta och resten av Borås hopträngt på slutet. Fru Lindqvist höll upp luckan medan jag sköt in väskan längst bak. Hon hade kunnat säga en hel del om min handstil. I stället frågade hon om jag fick plats med fingrarna. Det fick jag. Jag drog ut lappen från handtaget och lät den hänga fritt. På väg tillbaka till rad sex gick jag förbi mannen med tidningen. ”Löste det sig?” frågade han. ”Ja”, sade jag. Den gången lyckades jag låta bli att tillägga att det egentligen hade varit löst hela tiden.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_BUS_ORGANISER",
+       "prompt": "Hur organiserar fru Lindqvist bagaget i början av bussresan enligt inledningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Bagage som ska av först läggs vid luckan. Det som ska till Borås får ligga längst in."
+        },
+        {
+         "id": "b",
+         "text": "Det tyngsta bagaget får ligga längst in, oavsett var ägaren tänker stiga av."
+        },
+        {
+         "id": "c",
+         "text": "Den som ska till Borås lastar sist för att lättare kunna känna igen sitt bagage."
+        },
+        {
+         "id": "d",
+         "text": "Passagerarna lastar i den ordning de stiger på och byter plats på väskorna vid första stoppet."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_BUS_ORGANISER",
+       "prompt": "Vilket föremål håller fru Lindqvist upp i inledningen som ett slags befälstavla när hon talar till passagerarna? Fyll i med ett ord från texten: (1p)\nHon höll upp en blå _________________ som ett slags befälstavla.",
+       "points": 1,
+       "acceptedAnswers": [
+        "plastmapp"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_RED_SUITCASE",
+       "prompt": "Vad händer när fru Lindqvist frågar vems den omärkta resväskan är i inledningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Flera pekar ut andra, men ingen tar på sig ägarskapet."
+        },
+        {
+         "id": "b",
+         "text": "Ägaren träder fram så snart någon pekar ut henne."
+        },
+        {
+         "id": "c",
+         "text": "Flera känner igen väskan och enas om vem ägaren är."
+        },
+        {
+         "id": "d",
+         "text": "Mannen i den grå tröjan anmäler den som sin men blir motsagd av kvinnan vid gången."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_RED_SUITCASE",
+       "prompt": "Vilken färg har den omtalade resväskan utan synlig lapp som fru Lindqvist tar upp i inledningen? Fyll i med ett ord från texten: (1p)\nDet står en _________________ resväska där nere utan synlig lapp på handtaget.",
+       "points": 1,
+       "acceptedAnswers": [
+        "röd"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Hur förhåller sig berättaren till fru Lindqvist under de första minuterna av resan? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Berättaren retar sig på att hon så självklart tar befälet."
+        },
+        {
+         "id": "b",
+         "text": "Berättaren uppskattar ordningen men vill slippa hjälpa till."
+        },
+        {
+         "id": "c",
+         "text": "Berättaren ser henne som chaufförens företrädare och undrar vilka regler som gäller."
+        },
+        {
+         "id": "d",
+         "text": "Berättaren delar hennes oro men tycker att hon började leta efter ägaren för sent."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_NARRATOR_MISREAD",
+       "prompt": "Varför nämner berättaren den ringande telefonen och de försvunna nycklarna? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Detaljerna ger en förklaring till varför minnet av packningen är osäkert."
+        },
+        {
+         "id": "b",
+         "text": "De förklarar varför ryggsäcken blev kvar hemma."
+        },
+        {
+         "id": "c",
+         "text": "De får läsaren att misstänka att en medresenär bytt ut bagaget."
+        },
+        {
+         "id": "d",
+         "text": "De visar hur fru Lindqvist fick veta vem som hade bråttom."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_NARRATOR_MISREAD",
+       "prompt": "Vad vill berättaren ta fram ur jackfickan när bussen stannar vid ett trafikljus? Skriv ett ord från mittdelen. (1p)",
+       "points": 1,
+       "acceptedAnswers": [
+        "vattenflaska"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_DISCOVERY_TURN",
+       "prompt": "Vilket misstag minns berättaren efter att ha känt på snöret på ryggsäcken? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Lappen som var tänkt för ryggsäcken hade fästs på resväskan."
+        },
+        {
+         "id": "b",
+         "text": "Lappen hade rätt adress men blev kvar hemma."
+        },
+        {
+         "id": "c",
+         "text": "Berättaren hade tagit någon annans ryggsäck från hyllan."
+        },
+        {
+         "id": "d",
+         "text": "Berättaren hade angett första hållplatsen på lappen trots att resan gick vidare."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_DISCOVERY_TURN",
+       "prompt": "Varför kunde ingen se lappen på resväskan vid en snabb titt in i bagageutrymmet enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den låg invikt på undersidan av handtaget."
+        },
+        {
+         "id": "b",
+         "text": "Den hade glidit ner mellan två väskor när chauffören stängde luckan."
+        },
+        {
+         "id": "c",
+         "text": "Den hängde mot hjulhuset så att texten bara kunde läsas från gången."
+        },
+        {
+         "id": "d",
+         "text": "Den var fastknuten på insidan av väskans lock och syntes först när det öppnades."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_MORNING_HASTE",
+       "prompt": "Vilken plats i hemmet nämner berättaren som den yta där adresslappen skrevs i förbifarten på morgonen? Fyll i med ett ord från texten: (1p)\nBerättaren hade skrivit en adresslapp i förbifarten på _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "köksbänken"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_MORNING_HASTE",
+       "prompt": "Hur förändras berättarens hållning till fru Lindqvists påpekande när upptäckten väl är gjord i mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det som nyss lät som onödigt tjat framstår nu som en rimlig invändning."
+        },
+        {
+         "id": "b",
+         "text": "Fru Lindqvist tycks hela tiden ha vetat vem som ägde väskan."
+        },
+        {
+         "id": "c",
+         "text": "Berättaren håller fast vid att chauffören redan har löst frågan och att samtalet är onödigt."
+        },
+        {
+         "id": "d",
+         "text": "Det som nyss lät som en enkel fråga uppfattas nu som ett försök att få någon avvisad."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_EVASIVE_REPLY",
+       "prompt": "Hur formulerar berättaren sitt erkännande av väskan när det väl kommer till kritan i slutet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Berättaren säger ”jag tror” och för snart över samtalet på var väskan ska ligga."
+        },
+        {
+         "id": "b",
+         "text": "Berättaren redogör steg för steg för morgonens händelser."
+        },
+        {
+         "id": "c",
+         "text": "Berättaren ber mannen med tidningen bekräfta vems väskan är."
+        },
+        {
+         "id": "d",
+         "text": "Berättaren väntar tills chauffören har stannat och berättar först då vem som äger väskan."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_EVASIVE_REPLY",
+       "prompt": "Vilken destination nämner berättaren i sin replik i slutet i stället för att säga ortnamnet? Fyll i med ett ord från texten: (1p)\nBerättaren säger att väskan ska med hela vägen till _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "slutstationen"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_COMIC_IRONY",
+       "prompt": "Vad gör mannens instämmande nick komisk när fru Lindqvist talar om slarv? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han håller med som om han stod över en förvirring som han nyss själv bidrog till."
+        },
+        {
+         "id": "b",
+         "text": "Han tror att fru Lindqvist fortfarande talar om hans tidning."
+        },
+        {
+         "id": "c",
+         "text": "Han vill ge intryck av att han vet var ägaren sitter."
+        },
+        {
+         "id": "d",
+         "text": "Han försöker ta åt sig äran för idén att sortera bagaget."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_COMIC_IRONY",
+       "prompt": "Vad antyder berättarens korta ”Ja” när mannen frågar om det löste sig? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Berättaren kan till sist svara utan att lägga till en ursäkt."
+        },
+        {
+         "id": "b",
+         "text": "Berättaren vill få mannen att tro att chauffören har tagit hand om saken."
+        },
+        {
+         "id": "c",
+         "text": "Berättaren har fortfarande svårt att avgöra vem som egentligen gjorde fel."
+        },
+        {
+         "id": "d",
+         "text": "Berättaren vill markera att det var onödigt av fru Lindqvist att hjälpa till."
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Hur påverkar upptäckten av den egna lappen läsarens bild av berättaren i novellen som helhet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Vi får anledning att ompröva berättarens självsäkra omdöme om en medpassagerare."
+        },
+        {
+         "id": "b",
+         "text": "Vi förstår varför berättaren ville ta över lastningen redan vid avfärden."
+        },
+        {
+         "id": "c",
+         "text": "Vi ser att berättaren ville pröva om de andra skulle gissa rätt."
+        },
+        {
+         "id": "d",
+         "text": "Vi får förklaringen till varför berättaren litade mer på mannen med tidningen än på sitt minne."
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testId": "P003",
+   "title": "Var börjar stranden?",
+   "blocks": [
+    {
+     "textId": "T001",
+     "blockId": "Block_1",
+     "title": "Var börjar stranden?",
+     "instructions": "Läs artikeln och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Sakprosa / Populärvetenskaplig artikel",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Var börjar stranden?\" (originaltext för SVA 3). Källor: Benoit B. Mandelbrot (1967), \"How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension\", Science 156:636–638 (https://doi.org/10.1126/science.156.3775.636); SCB, Det strandnära Sverige (2019 års data, https://www.scb.se/contentassets/7edbcfbb3a87470387d8c95868ecaf04/mi0812_2020a01_br_mi50sm2301.pdf); SMHI, Höjdsystem och vattenstånd (https://www.smhi.se/kunskapsbanken/oceanografi/vattenstand-i-havet/hojdsystem-och-vattenstand) samt Ny referensnivå för vattenstånd, sjökort och varningar (https://www.smhi.se/download/18.40fb3c161914b7fd0613aeb/1724235648333/RH%202000_Folder.pdf); Sjöfartsverket, Ufs / övergång till RH 2000 (https://ufs.sjofartsverket.se/pdf/2019/751SV.pdf).",
+     "content": "Lägg en karta över en flikig skärgårdskust på bordet och markera två tydliga ändpunkter: en fyr på en udde i söder och en hamnpir längre norrut. Nu ska sträckan mellan dem mätas längs själva kustlinjen. En person ställer in en passare på ett långt mätsteg – låt oss säga motsvarande tjugo kilometer på kartan – och kliver steg för steg från fyren till piren. Varje steg skär rakt över mindre vikar och hoppar förbi smala uddar. Resultatet blir en prydlig, relativt kort siffra. Nästa person mäter exakt samma ritade linje mellan samma ändpunkter, men ställer in passaren på ett mycket kortare mätsteg, motsvarande två kilometer. Med kortare steg går det att följa fler av de vikar och uddar som finns utritade på kartbladet. När stegens längder läggs ihop visar den andra mätningen en påtagligt längre kuststräcka – trots att ingen av mätarna har slarvat och trots att båda har mätt samma ritade karta.\n\nInför två olika siffror för samma kust ställer många nästan reflexmässigt frågan: vilken karta har rätt? Men just den frågan rymmer ett dolt antagande. Den utgår från att en kustlinje, precis som en rak vägstump eller en bordskant, har en enda fast och skaloberoende längd som bara väntar på att mätas tillräckligt noga. För släta geometriska former stämmer det antagandet: om man mäter omkretsen av en cirkel med allt kortare räta linjestycken närmar sig summan snabbt ett bestämt gränsvärde. På kartbladet sätter papperet och den tryckta linjens bredd till slut en gräns för hur små detaljer man kan urskilja. På en mer detaljerad karta kan det däremot synas en hel vik där översiktskartan bara visar en svag böj. Den som följer vikens kontur får då ytterligare en sträcka att räkna med.\n\nFenomenet kallas ofta kustlinjeparadoxen och uppmärksammades systematiskt av den brittiske forskaren Lewis Fry Richardson, vars empiriska mätningar av kuster och gränser senare lyftes fram av matematikern Benoit Mandelbrot i en berömd artikel i tidskriften Science år 1967. Mandelbrot visade att oregelbundna geografiska kurvor, som Storbritanniens västkust, har en sorts statistisk självlikhet: förstorar man en bit av kusten i ett mer detaljerat underlag ser konturen ungefär lika flikig ut som helheten. Det innebär att en uppgift om en kusts längd aldrig är fullständig om den inte samtidigt anger vilken skala eller steglängd mätningen bygger på.\n\nDet är därför fullt möjligt att två seriösa kartverk anger helt skilda kustlängder för samma land utan att något av dem har räknat fel. En översiktskarta i liten skala generaliserar linjen för att bli läsbar på ett bokuppslag, medan ett mer högupplöst kartunderlag – som en detaljerad fastighetskarta eller ett digitalt höjdregister – återger små inbuktningar som aldrig syns på den tryckta översiktskartan. Enligt rapporten Det strandnära Sverige från Statistiska centralbyrån (SCB) mäter Sveriges fastlandskust längs havet drygt 11 000 kilometer, medan den sammanlagda kust- och strandlinjen – när havsöar, insjöar och större vattendrag räknas in – uppgår till över 426 000 kilometer. Beräkningen bygger på uppgifter från 2019. Redan i SCB:s metodbeskrivning syns hur avgörande avgränsningarna är: smala vattendrag, i regel upp till sex meter breda, räknas inte in i den totala strandlinjen. Byter man kartskala eller ändrar vilka vattendrag som ska tas med, kan den sammanlagda längden förändras.\n\nMen frågan om hur en kust mäts är bara halva problemet. Innan man ens kan sätta passaren mot papperet måste man besvara en annan och mer grundläggande fråga: var drar man egentligen själva linjen mellan land och hav? En strand på en karta ser ut som ett skarpt svart streck, men i verkligheten rör sig vattenbrynet ständigt. Vind som pressar in vatten mot en bukt, skiftande lufttryck och årstidsvariationer får havsytan att stiga och sjunka från dag till dag. På en långgrund sandstrand kan en skillnad i vattenstånd på bara några decimeter flytta gränsen mellan vått och torrt tiotals meter inåt eller utåt, och samtidigt förvandla låga sandbankar till öar eller få dem att försvinna under ytan.\n\nFör att kartor, sjökort och samhällsplanering ska kunna tala samma språk måste myndigheter därför definiera en gemensam referensnivå. Enligt SMHI användes under lång tid årets beräknade medelvattenstånd som nollnivå längs Sveriges kust. Nackdelen med medelvattenståndet är att det förändras både geografiskt och över tid eftersom landhöjningen i norra Sverige och den globala havsnivåhöjningen drar åt olika håll. Sedan 2005 är Rikets höjdsystem 2000 (RH 2000) Sveriges nationella höjdsystem, där nollnivån i stället är fast knuten till land via en referenspunkt i Amsterdam och en stabil markering i granitberggrunden i Varberg. Den 3 juni 2019 bytte SMHI och Sjöfartsverket referensnivå för vattenståndsuppgifter i sina visningstjänster till RH 2000, och sjökorten anpassades därefter successivt till samma fasta höjdreferens.\n\nSkillnaden mellan att mäta en linje och att definiera den blir därmed central för den som läser kartor och statistik kritiskt. Steglängden och kartskalan avgör hur noggrant man följer en redan utritad kurva – alltså själva mätmetoden. Beslutet om vid vilken fysisk vattennivå stranden ska ritas in, samt vilka öar, kobbar eller smala vattendrag som ska räknas med, avgör däremot var kustlinjen över huvud taget dras från början – alltså definitionen. Ett byte av höjdsystem i sig flyttar inte en strandlinje på marken, eftersom det bara ändrar vilken nollnivå man mäter höjder emot. Däremot kan två kartor som använder exakt samma mätsteg ändå ge olika kustlängd om de utgår från olika fysiska vattennivåer – till exempel om den ena drar linjen vid lågvatten och den andra vid högvatten.\n\nI praktiken betyder detta inte att kartor är godtyckliga eller opålitliga. Tvärtom är anpassningen till syftet själva poängen. En sjöfarare som ska passera ett trångt sund behöver veta vattendjup och strandlinje i förhållande till en tydlig, oföränderlig referensnivå som går att stämma av mot aktuellt vattenstånd. En kommun som planerar strandskydd eller undersöker hur stor andel av kusten som har bebyggelse inom hundra meter behöver i sin tur en enhetlig skala över hela landet så att olika kommuner kan jämföras rättvist. En skolatlas som bara ska ge en snabb överblick över Östersjöns form skulle däremot bli oläslig om varje enskild klipphäll ritades ut.\n\nNästa gång en faktaruta slår fast att ett lands kust är ett visst antal tusen kilometer lång finns det alltså skäl att stanna upp. Siffran är inte ett absolut mått som naturen själv har ristat in i berget, utan resultatet av två mänskliga beslut: var man har valt att dra gränsen mot vattnet och hur korta steg man har tagit längs den. Först när både definitionen och skalan är kända går det att avgöra om två kartor faktiskt säger emot varandra – eller om de helt enkelt svarar på två olika frågor om samma strand.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_MEASUREMENT_STEP",
+       "prompt": "Varför ger den andra mätningen av den ritade kustlinjen i inledningen en längre sträcka än den första? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det kortare mätsteget följer fler vikar och uddar i stället för att gena rakt över dem"
+        },
+        {
+         "id": "b",
+         "text": "Den andra mätaren råkar flytta ändpunkterna så att sträckan börjar längre söderut på kartan"
+        },
+        {
+         "id": "c",
+         "text": "Den första mätaren använder en äldre karta där flera öar och hamnpirar ännu inte ritats ut"
+        },
+        {
+         "id": "d",
+         "text": "Det kortare mätsteget gör att man räknar samma raka vägsträcka två gånger mellan fyren och piren"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_MEASUREMENT_STEP",
+       "prompt": "Vilket redskap används i inledningen för att kliva steg för steg längs den ritade kustlinjen? Fyll i med ett ord från texten: (1p)\nEn person ställer in en _________________ på ett långt mätsteg.",
+       "points": 1,
+       "acceptedAnswers": [
+        "passare"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_HIDDEN_ASSUMPTION",
+       "prompt": "Vilket dolt antagande ligger enligt inledningen bakom frågan 'Vilken karta har rätt?' när två kartor anger olika kustlängd? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att en kustlinje har en enda fast och skaloberoende längd, precis som en bordskant"
+        },
+        {
+         "id": "b",
+         "text": "Att en cirkels omkrets växer i oändlighet så fort man mäter den med kortare linjestycken"
+        },
+        {
+         "id": "c",
+         "text": "Att bara kartor ritade före mitten av 1900-talet kan återge naturliga kuster på ett exakt sätt"
+        },
+        {
+         "id": "d",
+         "text": "Att en längre siffra alltid beror på att mätaren har ritat in egna vikar som saknas på kartbladet"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "B_HIDDEN_ASSUMPTION",
+       "prompt": "Vilket år publicerade matematikern Benoit Mandelbrot sin berömda artikel i tidskriften Science enligt inledningen? Svara med siffror: (1p)\nArtikeln publicerades år _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "1967"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad innebär Mandelbrots slutsats om statistisk självlikhet för hur en kustlängd måste redovisas? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att uppgiften aldrig är fullständig utan att skala eller steglängd samtidigt anges"
+        },
+        {
+         "id": "b",
+         "text": "Att oregelbundna kuster blir släta och raka så fort man förstorar en del av kartan"
+        },
+        {
+         "id": "c",
+         "text": "Att man kan räkna ut en kusts exakta gränsvärde genom att halvera mätsteget en enda gång"
+        },
+        {
+         "id": "d",
+         "text": "Att bara Storbritanniens västkust påverkas av hur små detaljer som tas med vid mätningen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_SCB_SCOPE",
+       "prompt": "Vad visar jämförelsen mellan SCB:s två siffror för Sveriges kust- och strandlinje i mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att summan skiftar kraftigt beroende på vilka öar, sjöar och vattendrag som räknas in"
+        },
+        {
+         "id": "b",
+         "text": "Att SCB har korrigerat ett tidigare räknefel där Sveriges fastlandskust råkade mätas för kort"
+        },
+        {
+         "id": "c",
+         "text": "Att vattendrag upp till sex meter står för huvuddelen av Sveriges sammanlagda kuststräcka"
+        },
+        {
+         "id": "d",
+         "text": "Att en översiktskarta i liten skala alltid ger en längre kustlinje än ett digitalt höjdregister"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_SCB_SCOPE",
+       "prompt": "Hur påverkar små förändringar i vattenståndet en långgrund sandstrand enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Gränsen mellan vått och torrt kan flytta sig tiotals meter och låga sandbankar kan bli öar"
+        },
+        {
+         "id": "b",
+         "text": "Vattenbrynet flyttar sig bara några centimeter, vilket knappt märks på detaljerade kartor"
+        },
+        {
+         "id": "c",
+         "text": "Bara branta klippkuster påverkas av vind och lufttryck medan sandstränder behåller sin linje"
+        },
+        {
+         "id": "d",
+         "text": "Årstidsvariationerna jämnar ut sig under året så att låga sandbankar alltid ligger över ytan"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_WATER_LEVEL",
+       "prompt": "Varför är årets beräknade medelvattenstånd problematiskt som långsiktig nollnivå längs Sveriges kust enligt SMHI i mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det ändras över tid och plats när landhöjning och havsnivå drar åt olika håll"
+        },
+        {
+         "id": "b",
+         "text": "Det går bara att beräkna på sandstränder och kan aldrig användas i svenska sjökort"
+        },
+        {
+         "id": "c",
+         "text": "Det är knutet till en fast markering i granit som flyttas varje gång lufttrycket stiger"
+        },
+        {
+         "id": "d",
+         "text": "Det gör att kustlinjen i norra Sverige alltid hamnar under vattenytan vid högvatten"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "D_WATER_LEVEL",
+       "prompt": "Vilket år blev Rikets höjdsystem 2000 (RH 2000) Sveriges nationella höjdsystem enligt mittdelen? Svara med siffror: (1p)\nRH 2000 har varit Sveriges nationella höjdsystem sedan _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "2005"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_RH2000_REF",
+       "prompt": "I vilken svensk stad finns den stabila markeringen i granitberggrunden som knyter RH 2000 till land? Fyll i med ett ord från texten: (1p)\nMarkeringen i granitberggrunden ligger i _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "Varberg"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_RH2000_REF",
+       "prompt": "Vad innebar förändringen den 3 juni 2019 som SMHI och Sjöfartsverket genomförde enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Vattenståndsuppgifter i visningstjänsterna bytte referensnivå till RH 2000, och sjökorten anpassades successivt"
+        },
+        {
+         "id": "b",
+         "text": "Alla svenska sjökort och landkartor ritades om samma dag så att kustlinjen blev kortare i norra Sverige"
+        },
+        {
+         "id": "c",
+         "text": "Myndigheterna övergick från en fast landknuten nollnivå till att i stället använda årets medelvattenstånd"
+        },
+        {
+         "id": "d",
+         "text": "Referenspunkten i Amsterdam ersattes av ett lokalt medelvattenstånd för att förenkla dagliga varningar"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_MEASURE_VS_DEFINE",
+       "prompt": "Vad är enligt slutdelen den grundläggande skillnaden mellan att mäta en kustlinje och att definiera den? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Skala och mätsteg styr hur kurvan mäts, medan vald fysisk vattennivå och urval avgör var linjen dras"
+        },
+        {
+         "id": "b",
+         "text": "Mätningen bestämmer vilka öar som räknas med, medan definitionen anger vilken typ av instrument som används"
+        },
+        {
+         "id": "c",
+         "text": "Definitionen används bara på översiktskartor i skolan, medan mätmetoden bara spelar roll i sjökort"
+        },
+        {
+         "id": "d",
+         "text": "Ett byte av höjdsystem flyttar själva strandlinjen, medan kortare mätsteg alltid ger oförändrad längd"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_MEASURE_VS_DEFINE",
+       "prompt": "Vilket kommunalt planeringsområde nämns i slutdelen som ett exempel där en enhetlig skala behövs över hela landet? Fyll i med ett ord från texten: (1p)\nEn kommun som planerar _________________ behöver en enhetlig skala.",
+       "points": 1,
+       "acceptedAnswers": [
+        "strandskydd"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_PURPOSE_FIT",
+       "prompt": "Varför skulle en skolatlas över Östersjön bli sämre för sitt syfte om den ritade ut varje enskild klipphäll enligt slutdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den skulle bli oläslig i stället för att ge en snabb överblick över kusten"
+        },
+        {
+         "id": "b",
+         "text": "Den skulle tvingas ange ett lägre medelvattenstånd än vad SMHI använder i sina varningar"
+        },
+        {
+         "id": "c",
+         "text": "Den skulle inte kunna jämföras med kommunernas statistik över bebyggelse inom hundra meter"
+        },
+        {
+         "id": "d",
+         "text": "Den skulle visa en kortare kuststräcka än vad en karta med grövre generalisering gör"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_PURPOSE_FIT",
+       "prompt": "Hur kan två kartor som använder exakt samma mätsteg ändå ge olika kustlängd enligt slutdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De kan dra strandlinjen vid olika fysiska vattennivåer, till exempel lågvatten jämfört med högvatten"
+        },
+        {
+         "id": "b",
+         "text": "Det räcker att en av kartorna byter höjdsystem i sin redovisning så flyttas strandlinjen på marken"
+        },
+        {
+         "id": "c",
+         "text": "Samma mätsteg ger alltid kortare sträcka på ett sjökort än på en landkarta över samma område"
+        },
+        {
+         "id": "d",
+         "text": "En skolatlas och ett sjökort får aldrig använda samma mätsteg enligt internationella kartregler"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Varför menar författaren i slutdelen att kartors olika skalor och referensnivåer inte gör dem opålitliga? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Olika syften som sjöfart, kommunal planering och skolatlas kräver skilda val"
+        },
+        {
+         "id": "b",
+         "text": "Eftersom alla seriösa kartor i Sverige numera använder exakt samma skala oavsett vem som ska läsa dem"
+        },
+        {
+         "id": "c",
+         "text": "Eftersom skillnader mellan kartor bara uppstår i äldre faktarutor och försvinner i digitala register"
+        },
+        {
+         "id": "d",
+         "text": "Eftersom en karta blir mer tillförlitlig ju längre kuststräcka den lyckas redovisa för samma land"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T002",
+     "blockId": "Block_2",
+     "title": "Samma kväll, två versioner (Text A: Privat brev & Text B: Jubileumsprogram)",
+     "instructions": "Läs båda texterna (Text A och Text B) och besvara frågorna. Flera frågor kräver att du jämför perspektiven i brevet och jubileumsprogrammet.",
+     "textType": "Sakprosa / Parvisa texter (brev & jubileumstext)",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Samma kväll, två versioner\" — Text A (privat brev från körmedlem) & Text B (utdrag ur jubileumsprogram) (originaltexter för SVA 3; kören, brevet och jubileumsprogrammet är fiktiva).",
+     "content": "Text A: Brev från en körmedlem dagen efter premiären\n\nKära Maja,\n\nÄntligen är vår allra första konsert över, och jag sitter fortfarande vid köksbordet med kaffekoppen i handen och försöker få ner pulsen. Du skulle ha sett oss i kapprummet bakom församlingshemmets scen i går kväll. Flera av oss hade kalla händer, rättade till halsdukarna och bläddrade nervöst i notpärmarna ända tills vaktmästaren kikade in och sade att bänkarna ute i salen började bli fulla. Jag kunde inte se exakt hur många som hade kommit eftersom strålkastarna bländade oss så fort vi klev upp på gradängen, men det hördes ett ordentligt sorl ända bak till vår uppsjungningshörna och någon fick bära fram extra klappstolar längs sidoväggen.\n\nSjälva programmet gick bättre än jag hade vågat hoppas, och de första sex sångerna satt stadigt. När sista tonen i den sista ordinarie sången klingade ut blev det tyst i någon sekund och sedan började publiken applådera så ihållande att vår dirigent Henrik vände sig mot oss och nickade att vi skulle ta extranumret, ”Skymning över viken”. Och här kommer det som jag fortfarande inte riktigt vet vad jag ska tro om. Vi hade knappt hunnit in i andra takten förrän tenorerna bakom mig kom in för tidigt på refrängen, en hel takt före oss andra. Det lät svajigt från min plats längst ut i altstämman, även om vi lyckades samla ihop oss och landa någorlunda rent mot slutet av sången. När vi väl kom i mål fortsatte publiken att klappa, och då vände sig Henrik snabbt mot pianisten, sade något lågt som jag inte kunde uppfatta där jag stod, och höjde händerna igen. Sedan sjöng vi samma extranummer en gång till, från början till slut – och den andra gången satt allt precis som på generalrepetitionen.\n\nEfteråt i kaffekön var både sångare och besökare upprymda, och flera i publiken berömde just att vi hade bjudit på extranumret två gånger. Ingen nämnde något om den första starten, så jag vet ärligt talat inte om de flesta i salen ens märkte att tenorerna kom snett, eller om Henrik helt enkelt lät oss ta om sången för att vi skulle få sjunga den rent innan vi gick av scenen medan applåderna ändå pågick. Jag vågade inte fråga honom mitt i allt kramande och alla blombuketter, och på bussen hem pratade alla mest om hur skönt det var att premiären var avklarad och att vi faktiskt hade klarat av hela repertoaren utan avbrott. Hur som helst kändes det overkligt fint när vi gick hem i oktobermörkret – vi gjorde det faktiskt!\n\nSkriv snart så hörs vi i veckan.\nKram,\nKarin\n\nText B: Trettio år av sångglädje – utdrag ur jubileumsprogrammet\n\nNär Lindvikens kammarkör i år firar sitt jubileum är det svårt att tänka sig att allting började en regnig oktoberkväll 1996 i det gamla församlingshemmet. Kören hade då bara övat tillsammans i två terminer, och inför den första offentliga konserten visste ingen i styrelsen om ortsborna skulle hitta dit på en vanlig söndagskväll. Men oron visade sig snabbt vara helt obefogad. Bänkraderna fylldes till sista plats, extra stolar fick bäras in längs väggarna och stämningen i lokalen beskrevs av dem som var med som både förväntansfull och ovanligt varm redan innan den första tonen ljöd. För en nystartad kör utan egen scen var uppslutningen ett kvitto på att det fanns ett verkligt sug efter körsång på orten.\n\nDen kvällen har sedan dess blivit en hörnsten i körens egen historia, inte minst på grund av den minnesvärda avslutningen. Efter att den sista ordinarie sången hade klingat ut möttes kören av långa, varma applåder som fick väggarna i den lilla salen att eka. Kören svarade med sitt planerade extranummer, ”Skymning över viken”, en stillsam melodi som under åren har kommit att bli något av körens egen signatur och återkommer vid nästan varje större framträdande. För många i publiken blev det just den stilla klangen som stannade kvar i minnet när kvällen var slut.\n\nMen publiken nöjde sig inte med en enda omgång. Applåderna fortsatte med oförminskad styrka, och då lät den dåvarande dirigenten kören sjunga samma extranummer en gång till inför en hänförd salong. Berättelsen om det dubbla extranumret har följt med genom tre decennier och återberättas ofta vid terminsstarter när nya sångare välkomnas in i gemenskapen. För många medlemmar symboliserar den ögonblicket då en nybildad amatörkör plötsligt fick en trogen publik och en självklar plats i lokalsamhällets kulturliv.\n\nAv de 24 sångare som stod på gradängen den kvällen finns i dag bara ett par kvar i ledet, och det gulnade programbladet från premiären hänger inramat i vår repetitionslokal bredvid gamla konsertfotografier och tidningsurklipp. Detaljerna kring exakt hur kvällen förlöpte har förstås slipats mjukare med åren, men kärnan i minnet är densamma. När vi i kväll sjunger ”Skymning över viken” vid jubileumskonserten är det därför inte bara en älskad sång vi återvänder till, utan den levande berättelsen om kvällen då publikens gensvar bar fram kören hela vägen från premiärnerver till en tradition som fortfarande lever.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_LETTER_PERCEPTION",
+       "prompt": "Varför kan Karin i sitt brev (Text A) inte säga exakt hur många som satt i publiken under premiärkvällen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Strålkastarna bländade kören så fort sångarna klev upp på gradängen i salen"
+        },
+        {
+         "id": "b",
+         "text": "Hon satt bakom pianot och kunde bara se dirigentens rygg under hela konserten"
+        },
+        {
+         "id": "c",
+         "text": "Vaktmästaren stängde dörrarna till kapprummet så att ingen fick titta ut mot bänkarna"
+        },
+        {
+         "id": "d",
+         "text": "Det var så mörkt i det gamla församlingshemmet att inga bänkrader gick att urskilja"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_LETTER_PERCEPTION",
+       "prompt": "Vilken stämma sjunger brevskrivaren Karin i under premiärkonserten enligt Text A? Fyll i med ett ord från texten: (1p)\nHon stod längst ut i _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "altstämman"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_ENCORE_LETTER",
+       "prompt": "Vad hör Karin från sin plats i kören första gången de sjunger extranumret? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Tenorerna bakom henne kom in en hel takt för tidigt på refrängen så att starten blev svajig"
+        },
+        {
+         "id": "b",
+         "text": "Pianisten spelade fel tonart i förspelet så att dirigenten genast avbröt mitt i första versen"
+        },
+        {
+         "id": "c",
+         "text": "Publiken slutade applådera mitt i sången eftersom strålkastarna slocknade över gradängen"
+        },
+        {
+         "id": "d",
+         "text": "Hela kören glömde texten till andra versen och fick börja om med notpärmarna i handen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_ENCORE_LETTER",
+       "prompt": "Vad heter personen som Karin efter konserten hade velat fråga om omtagningen? Skriv förnamnet som det står i brevet. (1p)",
+       "points": 1,
+       "acceptedAnswers": [
+        "Henrik"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Varför är Karin osäker på orsaken till att extranumret sjöngs en andra gång enligt Text A? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon hörde inte vad dirigenten viskade och ingen i kaffekön nämnde starten"
+        },
+        {
+         "id": "b",
+         "text": "Hon lämnade scenen efter första försöket och fick bara höra om omtagningen av Maja dagen efter"
+        },
+        {
+         "id": "c",
+         "text": "Dirigenten förklarade efter konserten att han själv hade tappat bort sig i noterna under refrängen"
+        },
+        {
+         "id": "d",
+         "text": "Publiken bad uttryckligen om att få höra refrängen en gång till eftersom tenorerna hade sjungit fel"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_JUBILEE_CONTEXT",
+       "prompt": "Hur beskriver jubileumsprogrammet (Text B) körens förutsättningar inför den allra första offentliga konserten? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Kören hade bara övat i två terminer och styrelsen visste inte om ortsborna skulle hitta dit"
+        },
+        {
+         "id": "b",
+         "text": "Kören hade turnerat i flera år men framträdde nu för första gången i en nybyggd konsertsal"
+        },
+        {
+         "id": "c",
+         "text": "Styrelsen hade sålt slut på alla biljetter månader i förväg och visste att salen skulle bli full"
+        },
+        {
+         "id": "d",
+         "text": "Kören bestod enbart av yrkesmusiker som hade skrivit egna sånger till invigningen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "C_JUBILEE_CONTEXT",
+       "prompt": "Vilket årtal ägde premiärkonserten rum enligt första stycket i Text B? Svara med siffror: (1p)\nAllting började en regnig oktoberkväll år _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "1996"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_SIGNATURE_SONG",
+       "prompt": "Vilken roll har extranumret 'Skymning över viken' fått i körens historia enligt mittdelen av Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det har blivit sången som publiken förknippar med kören och som återkommer på större konserter"
+        },
+        {
+         "id": "b",
+         "text": "Det ströks ur repertoaren efter premiären eftersom det ansågs för svårt för nya medlemmar"
+        },
+        {
+         "id": "c",
+         "text": "Det sjungs bara när kören bjuder in gästande pianister från andra kommuner"
+        },
+        {
+         "id": "d",
+         "text": "Det valdes ut först inför jubileet för att ersätta den ursprungliga avslutningssången"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_SIGNATURE_SONG",
+       "prompt": "Vilket ord i Text B betecknar den speciella, igenkännbara ställning som 'Skymning över viken' har fått för kören? Fyll i med ett ord från texten: (1p)\nMelodin har kommit att bli något av körens egen _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "signatur"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_AUDIENCE_DETAIL",
+       "prompt": "Vilken konkret detalj om publiktillströmningen i församlingshemmet förekommer i både Text A och Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att extra stolar fick bäras fram längs väggen"
+        },
+        {
+         "id": "b",
+         "text": "Att exakt tvåhundra besökare räknades in i dörren av körens styrelse"
+        },
+        {
+         "id": "c",
+         "text": "Att många fick vända i dörren eftersom det regnade in genom taket på gradängen"
+        },
+        {
+         "id": "d",
+         "text": "Att publiken stod upp under hela den sista ordinarie sången före extranumret"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_AUDIENCE_DETAIL",
+       "prompt": "Vilken skillnad märks mellan hur körens premiärkväll inleds i Text B jämfört med i Text A? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Text B ser tillbaka med tre decenniers facit i hand, medan Text A fångar nerverna direkt dagen efter"
+        },
+        {
+         "id": "b",
+         "text": "Text B fokuserar på enskilda sångares kalla händer, medan Text A bara återger styrelsens protokoll"
+        },
+        {
+         "id": "c",
+         "text": "Text B påstår att konserten hölls på sommaren, medan Text A förlägger den till en oktoberkväll"
+        },
+        {
+         "id": "d",
+         "text": "Text B nämner inte att kören fick applåder efter den sista ordinarie sången"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "number_answer",
+       "part": "end",
+       "exclusionGroup": "F_JUBILEE_SYMBOL",
+       "prompt": "Hur många sångare stod på gradängen under premiärkvällen enligt slutdelen av Text B? Svara med siffror: (1p)\nPå gradängen den kvällen stod _________________ sångare.",
+       "points": 1,
+       "acceptedAnswers": [
+        "24"
+       ]
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_JUBILEE_SYMBOL",
+       "prompt": "Vilken funktion fyller berättelsen om det dubbla extranumret i kören i dag enligt slutdelen av Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den återberättas för nya sångare som en symbol för körens genombrott"
+        },
+        {
+         "id": "b",
+         "text": "Den används på repetitioner som en varning för vad som händer när en stämma tappar takten"
+        },
+        {
+         "id": "c",
+         "text": "Den citeras i styrelsens ekonomiska rapporter för att motivera högre biljettpriser"
+        },
+        {
+         "id": "d",
+         "text": "Den har fallit i glömska eftersom nästan inga av de ursprungliga medlemmarna är kvar"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_COMPARE_ENCORE",
+       "prompt": "Hur skiljer sig framställningen av det dubbla extranumret åt mellan Text A och Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Text A väger applåderna mot en svajig start, medan Text B framställer omtagningen som ett tecken på publikens gensvar"
+        },
+        {
+         "id": "b",
+         "text": "Text A hävdar att publiken gick hem efter första extranumret, medan Text B säger att kören sjöng tre olika sånger"
+        },
+        {
+         "id": "c",
+         "text": "Text A beskriver omtagningen som ett medvetet skämt från dirigenten, medan Text B skyller på pianisten"
+        },
+        {
+         "id": "d",
+         "text": "Båda texterna anger exakt samma orsak och citerar vad dirigenten viskade till pianisten mellan tagningarna"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_COMPARE_ENCORE",
+       "prompt": "Vilken viktig fråga om premiärkvällen förblir obesvarad även efter att man har läst både Text A och Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Vad dirigenten faktiskt hade för skäl att låta kören sjunga extranumret en andra gång"
+        },
+        {
+         "id": "b",
+         "text": "Vilken sång kören sjöng som extranummer efter den sista ordinarie sången på konserten"
+        },
+        {
+         "id": "c",
+         "text": "Under vilken årstid och i vilken typ av lokal Lindvikens kammarkör höll sin premiär"
+        },
+        {
+         "id": "d",
+         "text": "Om publiken fortsatte att applådera efter att extranumret hade sjungits första gången"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Hur påverkar mottagaren och syftet vad som tas med i Text A respektive Text B? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Brevet till en vän rymmer tvivel och misstag, medan jubileumstexten för publiken betonar gemenskap och tradition"
+        },
+        {
+         "id": "b",
+         "text": "Brevet till en vän är skrivet för att värva nya medlemmar, medan jubileumstexten är en kritisk musikanalys"
+        },
+        {
+         "id": "c",
+         "text": "Båda texterna vänder sig till en förtrogen vän och utelämnar därför alla detaljer om publikens reaktioner"
+        },
+        {
+         "id": "d",
+         "text": "Jubileumstexten bygger enbart på skriftliga protokoll från premiärkvällen och återger därför fler misstag än brevet"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T003",
+     "blockId": "Block_3",
+     "title": "Lördag, om du vill",
+     "instructions": "Läs novellen och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Skönlitteratur / Dialogdriven realistisk novell",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Lördag, om du vill\" (originalnovell för SVA 3).",
+     "content": "När Lukas klev in i Noras hall klockan halv sex på lördagskvällen hörde han redan vatten koka på spisen. Han ställde ifrån sig tygkassen på golvet, sparkade av sig skorna och kastade en snabb blick in i köket. Bordet var dukat. Tre vita tallrikar, tre dricksglas och tre vikta linneservetter stod utplacerade med jämna mellanrum på den mörkblå duken.\n\n”Hej!” ropade Nora från spisen utan att släppa träsleven. ”Du är precis i tid. Sätt bara in påsen i kylen om det är något som inte ska i pannan direkt.”\n\nLukas lyfte upp tygkassen på köksbänken och plockade fram ett paket från fiskdisken, ett knippe sparris och en flaska alkoholfri äppelmust. Han lade paketet med de två laxfiléerna bredvid skärbrädan.\n\n”Lax i dag?” sade Nora och torkade händerna på förklädet. Hon tittade snabbt på paketet, men lät blicken glida vidare till sparrisen. ”Vad gott. Jag har redan satt på potatisen och gjort kall sås med dill.”\n\n”Jag tog två rejäla bitar”, sade Lukas och vek ihop tygkassen prydligt. ”Fiskhandlaren sade att de var färskast i dag.”\n\n”Toppen”, svarade Nora lättsamt. Hon gick fram till bordet och rättade till den tredje servetten, den som låg på kortsidan närmast fönstret. Hennes mobil låg bredvid skålen med citroner, vänd med skärmen uppåt. ”Det är lättare att ta bort en tallrik än att duka fram en när någon redan står i hallen.”\n\nLukas stod kvar vid bänken med kniven i handen. Han öppnade munnen som för att säga något, men ångrade sig och började i stället skölja sparrisen under kallt vatten. Det här var tredje lördagen i rad som kortsidan var dukad. För tre veckor sedan, när de stod i samma kök och skalade morötter, hade Nora nämnt i förbifarten att hennes lillebror Elias nyss hade flyttat tillbaka till stan efter sin separation och att han kanske skulle titta förbi någon lördag. Lukas hade svarat ”Klart, vi löser det” utan att titta upp från skärbrädan. Efter det hade ingen av dem tagit upp saken igen.\n\n”Ska jag bryta av stjälkarna eller skära dem?” frågade Lukas.\n\n”Bryt dem”, sade Nora. ”Då går de av precis där de slutar vara träiga.”\n\nDe stod axel mot axel vid diskbänken på samma sätt som de hade gjort nästan varje lördag i fyra år. Det var deras enkla överenskommelse: Nora stod för köket, potatisen och dukningen, medan Lukas handlade huvudrätten på vägen dit. De behövde sällan skicka fler meddelanden än ett kort ”Lördag, om du vill?” på torsdagen och en tumme upp till svar. Men under de senaste veckorna hade något tunt och outtalat lagt sig mellan dem, som en genomskinlig hinna över samtalet.\n\nMedan laxen fräste i stekpannan pratade de om jobbet, om grannen på tredje våningen som hade börjat spela trumpet på söndagsmorgnar och om en utställning på stadsmuseet som båda tänkte gå på men aldrig bokade biljetter till. Ändå märkte Lukas hur Noras blick med jämna mellanrum sökte sig mot mobilen vid citronskålen. Varje gång en bil saktade in på gatan utanför stannade hon upp en sekund i rörelsen innan hon fortsatte röra i såsen.\n\n”Om vi delar filéerna på längden räcker de ju långt”, sade Nora plötsligt, utan att titta på honom. ”Jag kokade extra potatis också, för säkerhets skull.”\n\n”Ja, det finns gott om potatis”, svarade Lukas neutralt. Han skar en citron i klyftor, lite tunnare än vanligt. Han visste att han borde fråga rakt ut om Elias faktiskt var på väg eller om de väntade i onödan. Men frågan fastnade varje gång i halsen. Om han frågade nu riskerade det att låta som om han räknade portioner eller inte ville ha hennes bror där. Samtidigt kände han en stilla trötthet i axlarna. Under veckorna satt han i öppet kontorslandskap och lyssnade på andras samtal åtta timmar om dagen. På lördagskvällarna hos Nora behövde han inte vara artig mot någon ny eller hålla i gång ett gruppsamtal.\n\n”Du kunde ha sagt till om du ville att jag skulle ta med tre bitar”, sade han till slut, men rösten blev lite stelare än han hade tänkt.\n\nNora vände sig om från spisen och tittade på honom med rynkad panna. ”Jag trodde inte att det spelade någon roll hur vi gjorde. Du sade ju att vi löser det.”\n\n”Jo, självklart löser vi det”, sade Lukas snabbt. ”Jag menade bara att jag inte visste om han kommer i kväll. Förra lördagen kom han ju inte, och inte gången före det heller.”\n\n”Nej”, sade Nora lågmält och sänkte värmen under stekpannan. ”Han har inte riktigt kommit i gång än sedan han fick nycklarna till sin nya etta. Ibland säger han på fredagen att han kanske orkar ta bussen hit, och sedan ångrar han sig i sista stund när det blir mörkt.”\n\nLukas lade ner kniven. ”Jaha. Jag trodde att ni hade bestämt tid och att du bara glömt att skriva.”\n\n”Nej, jag har inte velat pressa honom till att lova något”, sade Nora och torkade en vattendroppe från bänken. ”Om man måste tacka ja i förväg blir det ett helt projekt för honom. Jag sade bara att dörren står öppen på lördagar om han orkar, och att du inte har något emot det.”\n\nDet blev tyst i köket utom det svaga pysandet från kastrullen. Lukas såg på de två laxfiléerna i pannan och sedan på de tre tallrikarna på bordet. Han torkade händerna på kökshandduken och drog efter andan.\n\n”Jag köpte ju för två för att jag inte ville stå här med en extra laxbit som ingen äter upp”, sade han efter en stund, och hörde själv hur tunt det lät. Han stödde händerna mot bänkkanten och lade till: ”Och ärligt talat för att jag inte visste om jag själv höll på att bli utbytt mot en familjemiddag.”\n\nNora tittade upp, först förvånad, sedan med ett litet, trött leende. ”Utbytt? Lukas, vi har ätit ihop nästan varje lördag sedan vi slutade plugga. Jag trodde bara att du tyckte det var lika självklart som jag att man ställer fram en tallrik till en bror som sitter ensam i en halvt uppackad lägenhet.”\n\nPrecis då lyste skärmen på Noras mobil upp bredvid citronskålen. Ett kort surr hördes mot träskivan. Båda stod stilla en sekund innan Nora sträckte ut handen och läste meddelandet utan att låsa upp telefonen.\n\n”Han stannar hemma i kväll också”, sade hon lugnt och lade ner mobilen med skärmen nedåt den här gången. ”Han skrev att han somnade på soffan och att han kommer förbi på kaffe i morgon förmiddag i stället.”\n\nNora gick fram till köksbordet, lyfte upp den tredje tallriken, lade den vikta servetten ovanpå och bar bort både tallriken och dricksglaset till skåpet över diskbänken. Skåpluckan stängdes med ett mjukt klick.\n\nLukas stod kvar vid bänken och såg på den tomma kortsidan av bordet. ”Förlåt”, sade han lågmält. ”Det du sade när jag kom, om att det är lättare att ta bort en tallrik – jag tog det som en pik mot min matkasse.”\n\nNora skakade på huvudet medan hon hällde av potatisvattnet i durkslaget så att ångan steg upp mot kökslampan. ”Inte mot dig. Jag ville bara inte att Elias skulle stå där i hallen och se oss flytta stolar och plocka fram porslin som om han störde. Men jag borde väl ha sagt det rakt ut i stället för att bara duka. När du fortsatte handla för två tänkte jag att om jag sade något så skulle det låta som att jag tvingade på dig min bror.”\n\n”Du tvingar inte på mig någon”, sade Lukas och bar fram stekpannan till grytunderlägget på bordet. ”Jag tycker ju om Elias. Jag behöver bara veta hur kvällen ser ut, i stället för att stå här och gissa.”\n\nDe slog sig ner mitt emot varandra vid bordet, som nu bara hade två platser dukade. Kortsidan mot fönstret låg tom och mörkblå. Lukas hällde upp äppelmust i båda glasen och skickade över skålen med dillsås.\n\n”Vi kan väl göra så här”, sade Nora medan hon lade upp sparris på sin tallrik. ”Nästa lördag bjuder vi in honom på riktigt, så han vet att han är väntad – och då säger jag till dig på torsdagen så du vet hur många vi blir. Och lördagen efter det har vi bara vår vanliga kväll, bara du och jag.”\n\n”Det låter rimligt”, sade Lukas och tog en tugga av laxen. ”Då slipper vi både klyva filéer på längden och sitta och bevaka halldörren.”\n\nNora skrattade till, för första gången den kvällen utan att rösten lät spänd. Utanför fönstret blänkte gatlyktorna i den blöta asfalten, och inne i köket kändes luften lättare igen. När de senare plockade undan efter maten sköljde Lukas av de två tallrikarna och ställde in dem i diskmaskinen. Nora torkade av bordsduken och ställde in dillsåsen i kylen. Genom den halvöppna skåpluckan ovanför diskbänken skymtade den tredje tallriken, ren och undanställd på sin hylla till nästa lördag.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_SATURDAY_ROUTINE",
+       "prompt": "Hur ser den invanda arbetsfördelningen ut mellan Nora och Lukas inför deras lördagsmiddagar enligt inledningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Nora står för köket, potatisen och dukningen, medan Lukas handlar huvudrätten på vägen dit"
+        },
+        {
+         "id": "b",
+         "text": "Lukas lagar hela middagen i Noras kök, medan Nora ansvarar för att köpa fisk och äppelmust"
+        },
+        {
+         "id": "c",
+         "text": "De turas om att bjuda hem varandra varannan helg och planerar menyn i detalj på fredagen"
+        },
+        {
+         "id": "d",
+         "text": "Nora bjuder alltid in en tredje gäst, medan Lukas bestämmer hur många platser som ska dukas"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_SATURDAY_ROUTINE",
+       "prompt": "Hur många år har Nora och Lukas ätit lördagsmiddag tillsammans enligt inledningen? Svara med en siffra: (1p)\nDe hade lagat middag ihop nästan varje lördag i _________________ år.",
+       "points": 1,
+       "acceptedAnswers": [
+        "4"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_THIRD_PLATE_ORIGIN",
+       "prompt": "Vad hade Nora nämnt i förbifarten för tre veckor sedan som satte i gång hela missförståndet enligt inledningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att hennes bror Elias flyttat tillbaka och kanske skulle titta förbi någon lördag"
+        },
+        {
+         "id": "b",
+         "text": "Att hennes bror Elias skulle flytta in hos henne permanent och äta middag där varje helg"
+        },
+        {
+         "id": "c",
+         "text": "Att hon ville pausa deras lördagstradition under hösten för att i stället gå på stadsmuseet"
+        },
+        {
+         "id": "d",
+         "text": "Att hon förväntade sig att Lukas framöver alltid skulle köpa tre laxfiléer hos fiskhandlaren"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_THIRD_PLATE_ORIGIN",
+       "prompt": "Vilken grönsak plockar Lukas fram ur tygkassen vid sidan av laxen och äppelmusten i inledningen? Fyll i med ett ord från texten: (1p)\nHan plockade fram fisk, äppelmust och ett knippe _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "sparris"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken detalj i köket i inledningen visar att Nora väntar på besked under matlagningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hennes mobil ligger bredvid citronskålen med skärmen uppåt medan hon rättar till servetten"
+        },
+        {
+         "id": "b",
+         "text": "Hon har skrivit en inköpslista på kylskåpsdörren med Elias namn understruket två gånger"
+        },
+        {
+         "id": "c",
+         "text": "Hon ringer upp sin bror två gånger medan vattnet kokar på spisen för att fråga när bussen går"
+        },
+        {
+         "id": "d",
+         "text": "Hon vägrar börja skala potatisen förrän Lukas har lovat att skära laxen i tre lika stora bitar"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_LUKAS_HESITATION",
+       "prompt": "Varför tvekar Lukas länge innan han frågar Nora rakt ut om Elias kommer på middagen i mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han är rädd att verka snål eller ogästvänlig samtidigt som han värnar om sin lugna kväll"
+        },
+        {
+         "id": "b",
+         "text": "Han har glömt vad Noras lillebror heter och skäms för att avslöja det mitt under matlagningen"
+        },
+        {
+         "id": "c",
+         "text": "Han vet redan att Elias är bortrest över helgen men vill se hur länge Nora fortsätter duka för tre"
+        },
+        {
+         "id": "d",
+         "text": "Han är irriterad över att grannen på tredje våningen spelar musik och vill gå hem så snart de ätit"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "C_LUKAS_HESITATION",
+       "prompt": "Hur många timmar om dagen sitter Lukas i ett öppet kontorslandskap under veckorna enligt mittdelen? Svara med en siffra: (1p)\nHan lyssnar på andras samtal _________________ timmar om dagen.",
+       "points": 1,
+       "acceptedAnswers": [
+        "8"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_NORA_REASON",
+       "prompt": "Varför har Nora låtit dörren stå öppen utan att kräva att Elias tackar ja i förväg enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon vill inte pressa honom, eftersom det blir ett för stort projekt för honom att lova i förväg"
+        },
+        {
+         "id": "b",
+         "text": "Elias har sagt åt henne att han aldrig planerar sina helger mer än fem minuter före middagen"
+        },
+        {
+         "id": "c",
+         "text": "Hon vill överraska Lukas genom att låta brodern dyka upp oanmäld mitt under kvällen"
+        },
+        {
+         "id": "d",
+         "text": "Hon har inte Elias nya telefonnummer sedan han fick nycklarna till sin nya etta"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_NORA_REASON",
+       "prompt": "Vilket instrument nämns i mittdelen att grannen på tredje våningen har börjat spela på söndagsmorgnar? Fyll i med ett ord från texten: (1p)\nGrannen hade börjat spela _________________ på söndagsmorgnar.",
+       "points": 1,
+       "acceptedAnswers": [
+        "trumpet"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_MISUNDERSTANDING",
+       "prompt": "Vad visar replikskiftet i mittdelen om hur Nora och Lukas hade tolkat deras korta utbyte tre veckor tidigare? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Lukas väntade på besked inför varje besök. Nora trodde att de redan hade lovat Elias en plats."
+        },
+        {
+         "id": "b",
+         "text": "Nora trodde att Lukas ville bjuda hem Elias till sig, medan Lukas trodde att de skulle boka museum"
+        },
+        {
+         "id": "c",
+         "text": "Lukas antog att Elias aldrig skulle tacka ja, medan Nora trodde att Elias redan hade skickat ett sms"
+        },
+        {
+         "id": "d",
+         "text": "Nora trodde att Lukas gärna delade filéer på längden, medan Lukas trodde att hon redan hade handlat fisk"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_MISUNDERSTANDING",
+       "prompt": "Vad oroar Lukas utöver risken att köpa mer mat än de behöver? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att han inte visste om han själv höll på att bli utbytt mot en familjemiddag"
+        },
+        {
+         "id": "b",
+         "text": "Att han planerar att sluta på sitt kontorsjobb och flytta till en annan stad"
+        },
+        {
+         "id": "c",
+         "text": "Att han tycker illa om Elias och helst inte vill träffa honom någon gång alls"
+        },
+        {
+         "id": "d",
+         "text": "Att han känner att Nora lagar alldeles för lite potatis när de är hos henne"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_REINTERPRETED_LINE",
+       "prompt": "Vilken tidigare replik från Nora får en ny innebörd för Lukas när hon ställer undan den tredje tallriken i slutet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Repliken om att ta bort en tallrik hellre än att duka fram en – den gällde hänsyn till Elias, inte en pik"
+        },
+        {
+         "id": "b",
+         "text": "Repliken om att bryta av grönsakerna där de slutar vara träiga – den visar att hon var arg på hans inköp"
+        },
+        {
+         "id": "c",
+         "text": "Repliken om att dela filéerna på längden – den avslöjar att hon redan visste att Elias hade somnat hemma"
+        },
+        {
+         "id": "d",
+         "text": "Repliken om att sätta påsen i kylen – den betydde att hon ville att Lukas skulle åka hem direkt efter maten"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_REINTERPRETED_LINE",
+       "prompt": "Vad tänker Elias komma förbi på nästa förmiddag, enligt meddelandet som Nora läser? Skriv ett ord från texten. (1p)",
+       "points": 1,
+       "acceptedAnswers": [
+        "kaffe"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_RESOLUTION_PLAN",
+       "prompt": "Hur löser Nora och Lukas situationen kring framtida lördagsmiddagar i berättelsens slut? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De bjuder in Elias nästa lördag med besked på torsdagen och sparar lördagen därpå för sig själva"
+        },
+        {
+         "id": "b",
+         "text": "De bestämmer att Elias bara får komma på besök på söndagar och aldrig på deras lördagsmiddagar"
+        },
+        {
+         "id": "c",
+         "text": "Lukas lovar att alltid köpa mat för tre framöver även om ingen har hört av sig i förväg"
+        },
+        {
+         "id": "d",
+         "text": "Nora lovar att sluta duka köksbordet i förväg tills alla gäster faktiskt har klivit in i hallen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_RESOLUTION_PLAN",
+       "prompt": "Vad antyder detaljen att Nora lägger ner mobilen med skärmen nedåt när meddelandet har kommit? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att Nora inte längre behöver vänta på besked från Elias under kvällen"
+        },
+        {
+         "id": "b",
+         "text": "Att hon är irriterad på Elias för att han ställde in middagen i sista stund"
+        },
+        {
+         "id": "c",
+         "text": "Att hon försöker dölja för Lukas vad Elias egentligen har skrivit i sitt sms"
+        },
+        {
+         "id": "d",
+         "text": "Att hon planerar att ringa upp Elias direkt efter att de har ätit färdigt"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad förmedlar slutbilden av den tredje tallriken, ren och undanställd på sin hylla till nästa lördag? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att den tysta spänningen har ersatts av en tydlig och gemensam plan"
+        },
+        {
+         "id": "b",
+         "text": "Att Nora motvilligt har gett upp hoppet om att hennes bror någonsin ska komma på middag"
+        },
+        {
+         "id": "c",
+         "text": "Att Lukas har tagit över ansvaret för dukningen för att undvika framtida missförstånd"
+        },
+        {
+         "id": "d",
+         "text": "Att vännernas långvariga lördagstradition nu är avslutad eftersom båda har tröttnat på den"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Level3_Reading_P001-P003.xlsx"
+}

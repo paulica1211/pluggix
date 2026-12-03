@@ -1,0 +1,3294 @@
+{
+ "subject": "sva",
+ "level": "gy25_level_1",
+ "skill": "reading",
+ "schemaVersion": "reading_v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "Klarspråk, fackspråk och digital kommunikation",
+   "blocks": [
+    {
+     "textId": "T001",
+     "blockId": "Block_1",
+     "title": "Klarspråk, fackspråk och digital kommunikation",
+     "instructions": "Läs artikeln och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Sakprosa / Artikel",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Klarspråk, fackspråk och digital kommunikation\" (utvidgad originaltext för SVA Nivå 1).",
+     "content": "I dagens studie- och arbetsliv växlar många människor ständigt mellan olika sätt att uttrycka sig. Under en enda förmiddag kan en anställd eller studerande först skriva ett snabbt meddelande i en gemensam chattkanal, därefter läsa en myndighetsinstruktion och slutligen formulera ett formellt mejl till en chef, lärare eller uppdragsgivare. Varje sådan situation rymmer outtalade förväntningar på ton, ordval och struktur. När personer med olika språkliga och yrkesmässiga bakgrunder samarbetar på arbetsplatser och i utbildningar blir tydlig och mottagaranpassad kommunikation avgörande för att minska risken för missförstånd.\n\nDen språkliga bredden i svenska klassrum och på arbetsplatser gör också att vi inte alltid delar samma bakgrundskunskaper eller underförstådda koder. Ett uttryck som känns självklart för den som vuxit upp i en viss bransch eller utbildningsmiljö kan vara svårt att tolka för en kollega som är ny på jobbet eller som använder svenska som sitt andraspråk. Om en arbetsbeskrivning bygger på outtalade antaganden eller tvetydiga formuleringar tvingas mottagaren gissa vad som egentligen förväntas, vilket skapar osäkerhet i det dagliga arbetet.\n\nSamtidigt har digitaliseringen förändrat hur texter skapas och läses. Digitala möten och chattkanaler växer snabbt, och i dessa miljöer blandas korta, spontana meddelanden med formella rapporter och beslutsunderlag. Många läser dessutom texter på mobilskärmar mellan andra arbetsuppgifter eller på väg till och från jobbet, vilket gör att otydliga formuleringar lätt leder till feltolkningar eller onödigt merarbete. Att kunna avgöra när ett vardagligt och snabbt tilltal passar och när en genomarbetad, saklig text krävs blir därför en central färdighet i både studier och yrkesliv.\n\nDen här utvecklingen väcker en viktig fråga: hur balanserar man behovet av exakthet med behovet av begriplighet när texter ska nå mottagare med olika förkunskaper? För att svara på det behöver man se närmare på skillnaden mellan fackspråk och klarspråk, samt hur digitala skrivvanor påverkar vårt sätt att tolka varandra.\n\nFackspråk fyller en viktig funktion i många yrken. Inom områden som vård, teknik eller juridik behöver experter kunna tala och skriva med hög precision. När två läkare diskuterar en diagnos eller när två ingenjörer granskar en teknisk specifikation gör facktermerna att de slipper långa omskrivningar och minskar risken för tvetydighet. Varje term bär på en avgränsad betydelse som är gemensam för dem som har samma utbildning och yrkeserfarenhet. Inom den egna yrkesgruppen fungerar fackspråket alltså som ett effektivt verktyg som sparar tid och skapar exakthet.\n\nProblemet uppstår när samma fackord flyttas rakt över till texter som riktar sig till personer utanför expertgruppen. En patient som läser en kallelse till en undersökning, en ny medarbetare som går igenom en säkerhetsrutin eller en medborgare som ansöker om stöd har sällan samma begreppsapparat som författaren. När texter fylls med tunga substantiv, långa meningsbyggnader, passiva verbformer och ovanliga facktermer kan språket upplevas som onödigt krångligt och i praktiken stänga ute läsare från viktig information. I stället för att skapa trygghet och tydlighet leder en sådan text till att läsaren måste lägga energi på att avkoda enskilda ord snarare än att förstå helheten.\n\nMot den bakgrunden lyfter språkvårdare fram vikten av klarspråk i myndighetsinformation, instruktioner och arbetsplatsrutiner. I Sverige slår även språklagen (2009:600, 11 §) fast att språket i offentlig verksamhet ska vara vårdat, enkelt och begripligt. Klarspråk innebär dock inte att man förenklar tankeinnehållet eller tar bort nödvändiga fakta. Tvärtom handlar det om att ordna informationen logiskt, lyfta fram det viktigaste tidigt, använda tydliga rubriker och välja ord som mottagaren faktiskt förstår vid första läsningen. När en instruktion eller ett beslut är skrivet på klarspråk vet läsaren direkt vad som gäller, vad som krävs och vart man kan vända sig om man har frågor.\n\nTrots detta möter klarspråksarbetet ibland invändningar. Vissa specialister menar att vardagligare formuleringar riskerar att göra texterna mindre exakta och att nyanser går förlorade om etablerade facktermer byts ut. De pekar på att en juridisk paragraf eller en medicinsk bedömning måste hålla vid en noggrann granskning och inte får lämna utrymme för fria tolkningar. Den invändningen belyser ett verkligt dilemma i texter där exakthet är avgörande. Erfarenheter från språkvård visar emellertid att precision och begriplighet inte behöver stå i motsats till varandra: man kan behålla en nödvändig fackterm och samtidigt förklara den kort i sammanhanget, eller dela upp en lång mening så att sambanden mellan orsak och verkan blir tydliga för alla läsare.\n\nÄven digitala skrivvanor påverkar hur texter tolkas i skola och yrkesliv. I interna gruppchattar har ett snabbt, talspråksnära skrivsätt med förkortningar, ofullständiga meningar och emojis blivit vanligt. I rätt sammanhang fungerar det utmärkt: det skapar närhet i arbetsgruppen, sänker tröskeln för att fråga om hjälp och gör det lätt att stämma av enkla frågor i stunden. Men när samma stil förs över till ett formellt mejl till en kund, handledare eller chef kan tonen uppfattas som slarvig eller otydlig.\n\nEn emoji som är tänkt att lätta upp stämningen kan tolkas olika beroende på mottagarens ålder, kultur eller roll i organisationen. På samma sätt kan en alltför kortfattad chattliknande förfrågan lämna mottagaren utan tillräcklig bakgrund för att kunna ge ett bra svar. I studier märks detta exempelvis när studenter skriver till lärare utan att ange vilken kurs eller uppgift frågan gäller, eller när argumenterande och utredande texter blandas upp med vardagliga uttryck som försvagar sakligheten och gör resonemanget svårare att följa.\n\nDessutom kan bristen på tydlig struktur i digitala meddelanden skapa irritation i samarbeten. Om ett långt mejl saknar styckeindelning eller tydlig ämnesrad är det lätt att viktiga detaljer förbises i ett högt arbetstempo. Genom att i stället inleda med syftet, dela upp innehållet i korta stycken och avsluta med vad man förväntar sig av mottagaren blir kommunikationen både mer respektfull och mer effektiv.\n\nSamtidigt visar utvecklingen att god skrivförmåga i dag inte handlar om att behålla en enda fast stil, utan om att kunna växla medvetet mellan olika register. Den som stannar upp och reflekterar över mottagare, syfte och språklig nivå innan texten skickas iväg har betydligt större chans att nå fram. Att anpassa språket efter situationen innebär alltså inte att man förlorar sin egen röst eller tydlighet – tvärtom är det just förmågan till anpassning som gör kommunikationen hållbar i ett föränderligt studie- och arbetsliv.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_CLEAR_COMM",
+       "prompt": "Varför är mottagaranpassad kommunikation särskilt viktig när personer med olika språkliga och yrkesmässiga bakgrunder samarbetar? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "För att alla ska använda samma facktermer i chattar"
+        },
+        {
+         "id": "b",
+         "text": "För att minska risken för missförstånd"
+        },
+        {
+         "id": "c",
+         "text": "För att slippa skriva ner beslut i formella dokument"
+        },
+        {
+         "id": "d",
+         "text": "För att göra digitala möten kortare än fem minuter"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_CLEAR_COMM",
+       "prompt": "Vilken typ av mer formella dokument blandas med korta meddelanden i digitala kanaler enligt inledningen? Fyll i med ett ord från texten: (1p)\nKorta meddelanden blandas med formella _________________ och beslutsunderlag.",
+       "points": 1,
+       "acceptedAnswers": [
+        "rapporter"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_DIGITAL_CHANNELS",
+       "prompt": "Hur påverkar läsning på mobilskärmar mellan andra arbetsuppgifter kraven på hur texter skrivs? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det gör att läsarna föredrar långa och ovanliga ord"
+        },
+        {
+         "id": "b",
+         "text": "Det gör att otydliga formuleringar lätt leder till feltolkningar"
+        },
+        {
+         "id": "c",
+         "text": "Det innebär att struktur inte längre har någon betydelse"
+        },
+        {
+         "id": "d",
+         "text": "Det gör att alla texter bör skrivas utan skiljetecken"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_DIGITAL_CHANNELS",
+       "prompt": "Vilken central färdighet lyfter inledningen fram i en digital textvärld där olika texttyper möts? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att kunna avgöra när ett vardagligt tilltal passar och när en saklig text krävs"
+        },
+        {
+         "id": "b",
+         "text": "Att alltid skriva på samma informella sätt oavsett vem som läser"
+        },
+        {
+         "id": "c",
+         "text": "Att undvika att använda digitala kanaler i arbetslivet"
+        },
+        {
+         "id": "d",
+         "text": "Att memorera alla facktermer inom vård och juridik"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q005",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilka andra digitala kanaler nämns i inledningen vid sidan av digitala möten? Fyll i med ett ord från texten: (1p)\nDigitala möten och _________________ växer snabbt.",
+       "points": 1,
+       "acceptedAnswers": [
+        "chattkanaler"
+       ]
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_EXPERT_JARGON",
+       "prompt": "Varför fungerar fackspråk väl när två experter inom samma yrkesområde kommunicerar med varandra? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Eftersom precisa termer gör att de slipper långa omskrivningar och minskar tvetydighet"
+        },
+        {
+         "id": "b",
+         "text": "Eftersom facktermer alltid är lättare att förstå för utomstående"
+        },
+        {
+         "id": "c",
+         "text": "Eftersom fackspråk gör att man inte behöver strukturera sin text"
+        },
+        {
+         "id": "d",
+         "text": "Eftersom det enbart används i muntliga samtal mellan kollegor"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_EXPERT_JARGON",
+       "prompt": "Vad kan bli följden när fackord och passiva verbformer används i texter till patienter eller medborgare? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Texten uppfattas som mer personlig och lättillgänglig"
+        },
+        {
+         "id": "b",
+         "text": "Språket kan upplevas som krångligt och stänga ute läsare från viktig information"
+        },
+        {
+         "id": "c",
+         "text": "Läsaren lär sig automatiskt yrkets hela begreppsapparat"
+        },
+        {
+         "id": "d",
+         "text": "Texten blir kortare och kräver inga förklaringar"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q008",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_KLARSPRÅK",
+       "prompt": "Hur bör informationen ordnas för att mottagaren ska förstå texten vid första läsningen? Fyll i med ett ord från texten: (1p)\nInformationen ska ordnas _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "logiskt"
+       ]
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_KLARSPRÅK",
+       "prompt": "Vad innebär språklagens krav på offentlig verksamhet enligt textens mittdel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att språket ska vara vårdat, enkelt och begripligt"
+        },
+        {
+         "id": "b",
+         "text": "Att myndigheter enbart får använda vardagligt chatt- och talspråk"
+        },
+        {
+         "id": "c",
+         "text": "Att alla facktermer är förbjudna i lagtexter och vårdbeskrivningar"
+        },
+        {
+         "id": "d",
+         "text": "Att myndighetstexter aldrig får vara längre än ett stycke"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_COUNTERARGUMENT",
+       "prompt": "Vilket yrkesområde nämns i mittdelen vid sidan av vård och juridik som exempel på fackspråk? Fyll i med ett ord från texten: (1p)\nExempel ges från områden som vård, _________________ eller juridik.",
+       "points": 1,
+       "acceptedAnswers": [
+        "teknik"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_COUNTERARGUMENT",
+       "prompt": "Hur bemöter texten specialisternas invändning om att vardagligare formuleringar minskar exaktheten? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Genom att visa att man kan behålla en fackterm och samtidigt förklara den kort i sammanhanget"
+        },
+        {
+         "id": "b",
+         "text": "Genom att hävda att exakthet inte spelar någon roll inom medicin och juridik"
+        },
+        {
+         "id": "c",
+         "text": "Genom att föreslå att experter helt slutar skriva skriftliga underlag"
+        },
+        {
+         "id": "d",
+         "text": "Genom att säga att läsare själva får slå upp alla ord i efterhand"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_CHAT_VS_FORMAL",
+       "prompt": "Varför kan en emoji eller ett mycket kortfattat chattliknande mejl skapa problem i kontakten med en chef eller lärare? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "För att emojis inte kan visas på vanliga datorskärmar"
+        },
+        {
+         "id": "b",
+         "text": "För att tonen kan tolkas olika och lämna mottagaren utan tillräcklig bakgrund"
+        },
+        {
+         "id": "c",
+         "text": "För att formella mejl aldrig får innehålla några frågor"
+        },
+        {
+         "id": "d",
+         "text": "För att lärare och chefer saknar tillgång till digitala verktyg"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_CHAT_VS_FORMAL",
+       "prompt": "Vilken typ av formellt meddelande nämns i slutdelen som exempel där chattstil kan uppfattas som slarvig? Fyll i med ett ord från texten: (1p)\nDet gäller till exempel ett formellt _________________ till en kund, handledare eller chef.",
+       "points": 1,
+       "acceptedAnswers": [
+        "mejl"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_REGISTER_SWITCHING",
+       "prompt": "Vad kännetecknar god skrivförmåga i dagens studie- och arbetsliv enligt textens avslutning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att hålla fast vid exakt samma stil i alla typer av texter"
+        },
+        {
+         "id": "b",
+         "text": "Att kunna växla medvetet mellan olika språkliga register utifrån mottagare och syfte"
+        },
+        {
+         "id": "c",
+         "text": "Att undvika alla vardagliga uttryck även i interna chattar"
+        },
+        {
+         "id": "d",
+         "text": "Att skriva så långa meningar som möjligt för att verka sakkunnig"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_REGISTER_SWITCHING",
+       "prompt": "Hur ser författaren på förhållandet mellan språklig anpassning och skribentens egen tydlighet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Anpassning gör att skribenten förlorar sin egen röst"
+        },
+        {
+         "id": "b",
+         "text": "Anpassning stärker tydligheten och gör kommunikationen hållbar i olika situationer"
+        },
+        {
+         "id": "c",
+         "text": "Anpassning behövs bara när man skriver till personer i andra länder"
+        },
+        {
+         "id": "d",
+         "text": "Anpassning innebär att man undviker att ta ställning i sakfrågor"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken huvudtanke binder samman hela artikeln från inledning till avslutning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att fackspråk bör förbjudas inom alla yrken för att öka jämlikheten"
+        },
+        {
+         "id": "b",
+         "text": "Att medveten anpassning av språk och struktur efter mottagare och situation är avgörande i studier och arbetsliv"
+        },
+        {
+         "id": "c",
+         "text": "Att digitala möten har gjort formella texter helt överflödiga"
+        },
+        {
+         "id": "d",
+         "text": "Att mobiltelefoner gör det omöjligt att läsa sakliga rapporter"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    },
+    {
+     "textId": "T002",
+     "blockId": "Block_2",
+     "title": "Nattpasset på bageriet",
+     "instructions": "Läs novellutdraget och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Skönlitteratur / Novellutdrag",
+     "sourceCitation": "Roos, Alva (2026). \"Nattpasset på bageriet\", ur digitala antologin Nutida Röster (Pluggix Förlag).",
+     "content": "Klockan är strax efter tre på natten när Nora låser upp den tunga ytterdörren till bageriet på Storgatan. Utanför ligger gatan blank av oktoberregn, och dropparna smattrar jämnt mot det stora skyltfönstret som vetter mot torget. Gatlyktorna kastar långa, våta speglingar över kullerstenarna, och en enstaka nattbuss rullar förbi utan att stanna vid hållplatsen på andra sidan gatan. Nora ställer ifrån sig sin ryggsäck i det smala omklädningsrummet, hänger upp sin egen genomblöta kappa, drar på sig det vita förklädet och knyter håret i en stram knut innan hon går ut i själva bagerilokalen.\n\nRedan i dörröppningen märker hon att ugnarna är påslagna. En svag, torr värme sprider sig genom rummet och blandas med doften av jäst och nyrostade sesamfrön från gårdagens sista plåtar. Att ugnarna är varma så här tidigt är i sig inget konstigt. Hennes kollega David brukar börja sitt pass en timme före henne för att värma upp ugnarna, ta fram jäskorgarna, kontrollera temperaturerna i kylrummet och förbereda de första degarna inför morgonrusningen när pendlare, sjukhuspersonal och skolungdomar börjar dyka upp utanför dörren.\n\nDen här natten är lokalen däremot helt tyst. Ingen radio brusar från hyllan ovanför diskbänken, där David annars alltid brukar ha på en morgonkanal på låg volym medan han arbetar, och inga steg hörs från lagret längre in i byggnaden. När Nora går fram till den stora degblandaren i mitten av rummet ser hon att arbetsbänken är avtorkad och förberedd med våg, mjölsikt och degskrapor, men det finns inget spår av David själv. Strax intill får hon syn på en gul lapp som ligger fastklämd under kanten på en oöppnad mjölsäck. Handstilen är slarvig men lätt att känna igen: det är Davids korta, lutande bokstäver.\n\nNora tar upp den gula lappen och håller den under det skarpa lysröret ovanför arbetsbänken. I några få hastigt nedskrivna rader står det att surdegsgrunden i kylrummet behövde extra matning under kvällen och att den ordinarie leveransen av ekologiskt vetemjöl blivit försenad på grund av ett vägarbete norr om staden. Längst ned har David skrivit att han måste göra ett snabbt ärende och är tillbaka innan det är dags att sätta in de första rågbröden i ugnen.\n\nNora läser raderna två gånger och rynkar pannan. Själva innehållet låter praktiskt och genomtänkt, men något skaver ändå i hennes känsla för hur nattpassen brukar se ut. Under de två år de har arbetat tillsammans har David nästan aldrig lämnat handskrivna lappar om leveranser; sådant brukar de annars skriva in i den digitala loggboken på surfplattan vid kassan så att hela personalstyrkan kan läsa samma information under dagen. Dessutom hänger hans tjocka regnjacka inte på kroken i hallen, trots att det ösregnar ute. Nora ställer sig en sekund vid dörröppningen ut mot omklädningsrummet och konstaterar att även hans svarta ryggsäck, nyckelknippa och termosmugg saknas på hyllan.\n\nHon bestämmer sig för att inte stå och fundera längre utan börjar väga upp mjöl, socker, smör och nystött kardemumma till morgonens första bullplåtar medan hon väntar. Just när hon häller socker i den stora rostfria bunken hör hon det låga mullret av en dieselmotor som saktar in på bakgården. Nora torkar av mjölet från händerna på förklädet och tittar ut genom den immiga rutan mot lastbryggan. Genom regnstrimmorna ser hon en vit skåpbil backa in mot porten tio minuter tidigare än den ordinarie morgonleveransen brukar komma. Chauffören kliver ur med uppfälld huva och börjar bära in bruna papperssäckar och plastbackar med tysta, bestämda steg.\n\nNora känner hur förvåningen växer inom henne. Om den ordinarie mjölleveransen hade fastnat vid ett vägarbete norr om staden, vem var då detta och varför kom bilen tidigare än vanligt? Hon låser upp och öppnar dörren ut mot lastbryggan för att fråga hur bilen kommit fram så tidigt om vägen norrifrån är avstängd. Chauffören stannar upp med en säck över axeln, torkar regnet ur ansiktet och förklarar lugnt att hans bil inte kommer från det ordinarie lagret i norr. Eftersom den vanliga transporten fastnat vid vägarbetet hade kvarnen skickat ut en extra mjöltur från depån i söder som tagit en annan väg runt staden för att lämna ersättningsmjöl i tid till morgonbaket.\n\nKnappt har Nora hunnit dra in de sista säckarna på lagret, kvittera följesedeln och stänga dörren mot regnet förrän dörren mot bakgården glider upp igen. Det är David som kliver in med blöta skosulor, mörka regnfläckar över axlarna på sin jacka och en hopfälld tidtabell i handen. Han ser andfådd ut men märkbart lättad när han ser att ugnarna håller rätt temperatur och att mjölsäckarna redan står staplade i prydliga rader vid väggen inne i förrådet.\n\nNär Nora frågar var han har hållit hus och varför han lämnade en handskriven lapp på mjölsäcken i stället för att skriva i surfplattan skrattar han till och ber om ursäkt för att allt blev så hastigt. Han förklarar att hans yngre syster kom med nattåget söderifrån och att han dagen innan hade bytt första timmen av sitt skift med en vikarie så att han kunde åka till tågstationen i gryningen och hämta henne. Vikarien hade dock ringt strax före två och meddelat att han fått hög feber och inte kunde komma in. För att bageriet inte skulle tappa tempot inför morgonen hade David åkt in till lokalen i förväg, tänt ugnarna, matat surdegen och skrivit lappen i all hast innan han skyndade vidare mot stationen i regnet.\n\nNora nickar långsamt medan de sista pusselbitarna faller på plats. Den oväntade gula lappen på mjölsäcken, den tomma klädkroken i hallen och den tidiga skåpbilen vid lastbryggan hade till en början känts som tecken på att något i nattens rutin hade gått snett. Nu inser hon att varje enskild detalj hade en helt vardaglig förklaring som bara råkat sammanfalla under samma timme.\n\nHon ler, hänger upp sin anteckningslista vid ugnen, ställer fram två muggar på bänken och sätter på kaffebryggaren medan degblandaren börjar arbeta i jämn takt i det varma bageriet. Utanför fönstret börjar oktobermörkret långsamt ljusna över torget medan bageriets vardag återgår till sin invanda rytm och doften av nygräddade bullar snart ska fylla gatan.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_EARLY_ARRIVAL",
+       "prompt": "Hur beskrivs regnets ljud mot skyltfönstret när Nora låser upp dörren? Fyll i med ett ord från texten: (1p)\nDropparna _________________ jämnt mot det stora skyltfönstret.",
+       "points": 1,
+       "acceptedAnswers": [
+        "smattrar"
+       ]
+      },
+      {
+       "id": "Q002",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_EARLY_ARRIVAL",
+       "prompt": "Varför blir Nora inte förvånad över att ugnarna redan är varma när hon kommer in vid tre på natten? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "För att ugnarna aldrig stängs av under hela hösten"
+        },
+        {
+         "id": "b",
+         "text": "För att kollegan David brukar börja tidigare än henne för att värma ugnarna och förbereda degar"
+        },
+        {
+         "id": "c",
+         "text": "För att hon själv glömde att stänga av dem kvällen innan"
+        },
+        {
+         "id": "d",
+         "text": "För att en städare alltid slår på ugnarna vid midnatt"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_SILENT_BAKERY",
+       "prompt": "Vad får Nora att reagera på att något är annorlunda den här natten innan hon ser lappen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att ytterdörren står vidöppen ut mot torget"
+        },
+        {
+         "id": "b",
+         "text": "Att lokalen är helt tyst utan radio eller steg från lagret trots att ugnarna är på"
+        },
+        {
+         "id": "c",
+         "text": "Att alla plåtar med bröd redan är färdiggräddade och packade"
+        },
+        {
+         "id": "d",
+         "text": "Att lamporna i taket har gått sönder"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_SILENT_BAKERY",
+       "prompt": "Hur lång tid före Nora brukar David normalt påbörja sitt pass? Fyll i med ett ord från texten: (1p)\nHan brukar börja _________________ timme före henne.",
+       "points": 1,
+       "acceptedAnswers": [
+        "en"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Hur kan Nora direkt avgöra vem som har skrivit den gula lappen på mjölsäcken? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han har skrivit sitt fullständiga personnummer längst ned"
+        },
+        {
+         "id": "b",
+         "text": "Hon känner igen Davids slarviga stil med korta, lutande bokstäver"
+        },
+        {
+         "id": "c",
+         "text": "Lappen ligger inuti hans personliga plånbok"
+        },
+        {
+         "id": "d",
+         "text": "Det är bara David som har tillgång till gula lappar i bageriet"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_NOTE_CLUES",
+       "prompt": "Vilka två tecken i mittdelen gör att Nora tycker att situationen avviker från deras vanliga rutin? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att surdegen är borta och att kassan är tom"
+        },
+        {
+         "id": "b",
+         "text": "Att David sällan lämnar handskrivna lappar om leveranser och att hans regnjacka inte hänger på kroken"
+        },
+        {
+         "id": "c",
+         "text": "Att surfplattan vid kassan är trasig och att det snöar ute"
+        },
+        {
+         "id": "d",
+         "text": "Att mjölsäckarna är felmärkta och att radion spelar hög musik"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_NOTE_CLUES",
+       "prompt": "Vad behövde matas extra enligt lappen? Fyll i med ett ord från texten: (1p)\nDet gällde _________________ i kylrummet.",
+       "points": 1,
+       "acceptedAnswers": [
+        "surdegsgrunden"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_EARLY_VAN",
+       "prompt": "Varför blir Nora förvånad när hon ser en vit skåpbil backa in mot lastbryggan? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "För att bageriet aldrig tar emot leveranser på natten"
+        },
+        {
+         "id": "b",
+         "text": "För att bilen kommer tio minuter tidigare än vanligt trots att lappen nämnde en försening"
+        },
+        {
+         "id": "c",
+         "text": "För att chauffören kör rakt in i skyltfönstret mot torget"
+        },
+        {
+         "id": "d",
+         "text": "För att bilen tillhör en konkurrerande restaurang på gatan"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_EARLY_VAN",
+       "prompt": "Hur förklarar chauffören att hans skåpbil kunde komma fram i tid trots vägarbetet norr om staden? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han körde en extra mjöltur från depån i söder och tog en annan väg runt staden"
+        },
+        {
+         "id": "b",
+         "text": "Vägarbetet hade avslutats redan tidigt på kvällen"
+        },
+        {
+         "id": "c",
+         "text": "Han flög varorna med helikopter till bakgården"
+        },
+        {
+         "id": "d",
+         "text": "Han kom inte med mjöl utan skulle hämta tomma backar"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_CRAFT_PERSPECTIVE",
+       "prompt": "Vilket berättarperspektiv används i novellutdraget? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Jag-form där Nora själv berättar händelserna i efterhand"
+        },
+        {
+         "id": "b",
+         "text": "Tredjepersonsperspektiv (hon/han) som följer Noras iakttagelser och tankar genom natten"
+        },
+        {
+         "id": "c",
+         "text": "Allvetande berättare som hela tiden avslöjar vad David och chauffören tänker"
+        },
+        {
+         "id": "d",
+         "text": "Du-tilltal som riktar sig direkt till läsaren som bagare"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_CRAFT_PERSPECTIVE",
+       "prompt": "Hur rör sig chauffören när han bär in papperssäckarna och plastbackarna vid lastbryggan? Fyll i med ett ord från texten: (1p)\nHan bär in varorna med tysta, bestämda _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "steg"
+       ]
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_DAVID_EXPLANATION",
+       "prompt": "Varför åkte David ändå in till bageriet trots att han hade bytt bort den första timmen av sitt pass? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "För att vikarien ringt strax före två och meddelat att han fått feber"
+        },
+        {
+         "id": "b",
+         "text": "För att David hade glömt sin hopfällda tidtabell i omklädningsrummet"
+        },
+        {
+         "id": "c",
+         "text": "För att ugnarna hade gått sönder under natten"
+        },
+        {
+         "id": "d",
+         "text": "För att chauffören behövde hjälp att hitta till depån i söder"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_DAVID_EXPLANATION",
+       "prompt": "Vilken plats hade David planerat att hämta sin yngre syster vid i gryningen? Fyll i med ett ord från texten: (1p)\nHan skulle åka till _________________ och hämta henne.",
+       "points": 1,
+       "acceptedAnswers": [
+        "tågstationen"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_NORA_INSIGHT",
+       "prompt": "Vilken insikt får Nora när hon hör Davids förklaring i textens slutdel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att flera vardagliga händelser råkat sammanfalla under samma timme och skapat ett intryck av något avvikande"
+        },
+        {
+         "id": "b",
+         "text": "Att David medvetet försökt lura henne att arbeta ensam hela natten"
+        },
+        {
+         "id": "c",
+         "text": "Att kvarnen i söder har levererat fel sorts mjöl till rågbröden"
+        },
+        {
+         "id": "d",
+         "text": "Att hon borde byta arbete eftersom nattpassen är för ensamma"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_NORA_INSIGHT",
+       "prompt": "Vad visar detaljen att Nora sätter på kaffebryggaren och ställer fram två muggar i slutet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att hennes tidigare undran har lagt sig och att de återgår till sitt vanliga samarbete"
+        },
+        {
+         "id": "b",
+         "text": "Att hon tänker be David gå hem och vila resten av morgonen"
+        },
+        {
+         "id": "c",
+         "text": "Att de väntar på att vikarien ändå ska dyka upp"
+        },
+        {
+         "id": "d",
+         "text": "Att bageriet ska öppna för frukostgäster redan klockan fyra"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken tolkning av Noras reaktion stämmer bäst överens med novellutdraget som helhet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon blir arg över skiftbytet och vägrar hjälpa till med morgonbaket"
+        },
+        {
+         "id": "b",
+         "text": "Hon lägger märke till avvikelser från nattens vana mönster men tar emot förklaringen med lättnad när allt klarnar"
+        },
+        {
+         "id": "c",
+         "text": "Hon misstänker att chauffören har kört fel och skickar tillbaka leveransen"
+        },
+        {
+         "id": "d",
+         "text": "Hon drar slutsatsen att David tänker sluta på bageriet utan att säga till"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    },
+    {
+     "textId": "T003",
+     "blockId": "Block_3",
+     "title": "Evighet",
+     "instructions": "Läs dikten och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Skönlitteratur / Lyrik",
+     "sourceCitation": "Boye, Karin (1927). \"Evighet\", ur Härdarna.",
+     "content": "En gång var vår sommar\nen evighet lång.\nVi strövade i soldagar\nutan slut en gång.\n\nVi sjönk i gröna doftande\ndjup utan grund\noch kände ingen ängslan\nför kvällningens stund.\n\nVart gick sen vår evighet?\nHur glömde vi bort\ndess heliga hemlighet?\nVår dag blev för kort.\n\nVi strävar i kramp,\nvi formar i strid\nett verk, som skall bli evigt –\noch dess väsen är tid.\n\nMen än faller tidlösa\nstänk i vår famn\nen stund då vi är borta\nfrån mål och namn,\n\ndå solen faller tyst\növer ensliga strån\noch all vår strävan syns oss\nsom en lek och ett lån.\n\nDå anar vi det villkor\nvi en gång fick:\natt brinna i det levandes\nögonblick,\noch glömmer det timliga,\nsom varar och består,\nför den skapande sekunden,\nsom mått aldrig når.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_FIRST_STANZA",
+       "prompt": "Vilket ord i diktens första strof betecknar de ljusa dagarna som man rörde sig i? Fyll i ETT ord: (1p)\nDe strövade i _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "soldagar"
+       ]
+      },
+      {
+       "id": "Q002",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_FIRST_STANZA",
+       "prompt": "Vilken bild av gemensam rörelse ges i diktens första strof? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att man sitter instängd i ett mörkt rum"
+        },
+        {
+         "id": "b",
+         "text": "Att man strövar i soldagar utan slut"
+        },
+        {
+         "id": "c",
+         "text": "Att man reser med tåg genom vinternatten"
+        },
+        {
+         "id": "d",
+         "text": "Att man räknar mynt vid ett skrivbord"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_SECOND_STANZA",
+       "prompt": "Vad kände man inte i de gröna doftande djupen i diktens andra strof? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Någon ängslan för kvällningens stund"
+        },
+        {
+         "id": "b",
+         "text": "Någon värme från sommarluften"
+        },
+        {
+         "id": "c",
+         "text": "Någon glädje över naturen"
+        },
+        {
+         "id": "d",
+         "text": "Någon doft från omgivningen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_SECOND_STANZA",
+       "prompt": "Vilket ord i diktens andra strof beskriver djupen man sjönk i? Fyll i ETT ord: (1p)\nDjupen beskrivs som gröna och _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "doftande"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken grundkänsla präglar de två inledande stroferna som helhet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En bekymmersfri och gränslös sommarupplevelse"
+        },
+        {
+         "id": "b",
+         "text": "En bitter uppgörelse med gamla vänner"
+        },
+        {
+         "id": "c",
+         "text": "En känsla av kyla och ensamhet i snön"
+        },
+        {
+         "id": "d",
+         "text": "En strikt och formell redogörelse för en resa"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_THIRD_STANZA",
+       "prompt": "Vilka frågor ställs i början av den tredje strofen när sommarens evighet ifrågasätts? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Vart evigheten tog vägen och hur dess hemlighet glömdes bort"
+        },
+        {
+         "id": "b",
+         "text": "Varför det började snöa på midsommar"
+        },
+        {
+         "id": "c",
+         "text": "Vem som äger skogen vid sjön"
+        },
+        {
+         "id": "d",
+         "text": "Hur många mil det är till närmaste stad"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_THIRD_STANZA",
+       "prompt": "Vad konstateras om dagen i slutet av den tredje strofen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att dagen blev för kort"
+        },
+        {
+         "id": "b",
+         "text": "Att dagen varade i flera månader"
+        },
+        {
+         "id": "c",
+         "text": "Att dagen var helt utan ljus"
+        },
+        {
+         "id": "d",
+         "text": "Att dagen började för tidigt"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q008",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_FOURTH_STANZA",
+       "prompt": "Vad sägs i den fjärde strofen att ett verks egentliga väsen är? Fyll i ETT ord: (1p)\nVerket formas i strid, och dess väsen är _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "tid"
+       ]
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_FOURTH_STANZA",
+       "prompt": "Hur beskrivs själva skapandet eller formandet av verket i den fjärde strofen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Som ett mödosamt försök att skapa något bestående"
+        },
+        {
+         "id": "b",
+         "text": "Som en stillsam promenad utan motstånd eller anspänning"
+        },
+        {
+         "id": "c",
+         "text": "Som ett vetenskapligt experiment i laboratorium"
+        },
+        {
+         "id": "d",
+         "text": "Som en lek som bara pågår under en kort stund"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_MIDDLE_CONTRAST",
+       "prompt": "Vilket ord i den fjärde strofen betecknar den ansträngda kampen? Fyll i ETT ord: (1p)\nI fjärde strofen står det att man strävar i _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "kramp"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_MIDDLE_CONTRAST",
+       "prompt": "Vilken spänning byggs upp mellan den första delen av dikten och stroferna tre och fyra? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En kontrast mellan tidlös sommarro och en känsla av att tiden rinner iväg och kräver kamp"
+        },
+        {
+         "id": "b",
+         "text": "En övergång från stadsbuller till en lantlig marknad"
+        },
+        {
+         "id": "c",
+         "text": "En skildring av hur man bygger ett hus av sten"
+        },
+        {
+         "id": "d",
+         "text": "En jämförelse mellan olika yrken i samhället"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_TIMELESS_MOMENTS",
+       "prompt": "Vad är det som faller i 'vår famn' i den femte strofen när man är borta från mål och namn? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Tidlösa stänk"
+        },
+        {
+         "id": "b",
+         "text": "Tunga snödrivor"
+        },
+        {
+         "id": "c",
+         "text": "Hårda hagelkorn"
+        },
+        {
+         "id": "d",
+         "text": "Fallande löv från höstträd"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_TIMELESS_MOMENTS",
+       "prompt": "Hur framstår strävandet i den sjätte strofen när solen faller tyst över ensliga strån? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Som en lek och ett lån"
+        },
+        {
+         "id": "b",
+         "text": "Som en omöjlig plikt"
+        },
+        {
+         "id": "c",
+         "text": "Som en ekonomisk skuld"
+        },
+        {
+         "id": "d",
+         "text": "Som en förlorad seger"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FINAL_VISION",
+       "prompt": "Vad anar man i den sjunde strofen som livets villkor? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att brinna i det levandes ögonblick"
+        },
+        {
+         "id": "b",
+         "text": "Att undvika alla förändringar"
+        },
+        {
+         "id": "c",
+         "text": "Att leva utan minnen"
+        },
+        {
+         "id": "d",
+         "text": "Att vänta på framtiden utan att handla"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "G_FINAL_VISION",
+       "prompt": "Vilket poetiskt uttryck i diktens allra sista rader står i motsats till 'det timliga'? Fyll i ETT ord: (1p)\nI slutraderna lyfts den skapande _________________ fram.",
+       "points": 1,
+       "acceptedAnswers": [
+        "sekunden"
+       ]
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Hur sammanfattas diktens rörelse från början till slut? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Från upplevd sommarro via tidspress och strävan till en insikt om nuets levande ögonblick"
+        },
+        {
+         "id": "b",
+         "text": "Från en inre glädje till en känsla av att tiden helt raderar alla minnen"
+        },
+        {
+         "id": "c",
+         "text": "Från en kravfylld vardag till en längtan efter evig vila utan närvaro"
+        },
+        {
+         "id": "d",
+         "text": "Från en skildring av naturens årstider till en uppmaning att undvika starka känslor"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testId": "P002",
+   "title": "Matvanor, resurser och nya livsmedel",
+   "blocks": [
+    {
+     "textId": "T001",
+     "blockId": "Block_1",
+     "title": "Matvanor, resurser och nya livsmedel",
+     "instructions": "Läs artikeln och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Sakprosa / Artikel",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Matvanor, resurser och nya livsmedel\" (bearbetad originaltext för SVA Nivå 1). Källor: Livsmedelsverket (2021), Åtgärder för att hantera allergena risker med insekter (L 2021 nr 01); FN / UN DESA, World Population Prospects 2017.",
+     "content": "Hur vi producerar, fördelar och väljer mat hänger nära samman med hur jordens naturresurser används. När världens befolkning växer ökar också efterfrågan på livsmedel, odlingsbar mark, färskvatten och energi. Enligt FN:s befolkningsprognos (World Population Prospects) väntas världens befolkning nå omkring 10 miljarder människor kring år 2050, vilket gör att forskare, myndigheter och konsumenter diskuterar hur livsmedelssystemen kan ställas om för att räcka till fler utan att belasta klimatet och den biologiska mångfalden utöver vad ekosystemen tål. Frågan berör inte bara jordbruket på landsbygden utan hela kedjan från odling och djurhållning till transporter, förpackningar, matsvinn i butiker och de val som görs vid köksbordet varje dag.\n\nHistoriskt har människors matvanor förändrats i flera stora steg när förutsättningarna i omgivningen skiftat. I tidiga jägar- och samlarsamhällen styrdes vardagen av vad som gick att hitta lokalt under olika årstider, och påverkan på jordens samlade resurser var begränsad eftersom antalet människor var litet och konsumtionen låg nära det omedelbara behovet. När jordbruket växte fram för omkring tiotusen år sedan blev människor bofasta, började odla spannmål och grävde bevattningskanaler. Därmed kunde man försörja växande samhällen och frigöra arbetskraft till hantverk, handel, vetenskap och andra yrken utanför jordbruket.\n\nNästa avgörande skifte kom med industrialiseringen under 1800-talet. Med mekaniserat jordbruk, konstgödsel, järnvägar, ångfartyg och modern kylteknik blev det möjligt att producera livsmedel i betydligt större skala, lagra färskvaror längre och transportera mat över hela världen. Samtidigt ökade energianvändningen och trycket på mark och vatten kraftigt när fler flyttade in till växande städer och fick högre levnadsstandard. Det som tidigare varit lokalt odlade säsongsvaror ersattes gradvis av ett globalt utbud där samma produkter fanns tillgängliga året runt i matbutikerna.\n\nDessa framsteg har gett många människor i dag en betydligt tryggare livsmedelsförsörjning än tidigare generationer hade. Samtidigt har den höga konsumtionen i rika länder skapat nya utmaningar. Dagens livsmedelsproduktion står för en betydande del av de globala utsläppen av växthusgaser och kräver stora arealer betes- och åkermark. Därför riktas allt mer uppmärksamhet mot frågan om vilka livsmedel som kan ge tillräckligt med näring med mindre resursåtgång – och hur vi kan tänka i ett långsiktigt perspektiv kring framtidens mat.\n\nI den här diskussionen lyfts ofta behovet av att minska klimatpåverkan från animalisk produktion. Kött- och mejeriproduktion kräver i regel mer mark, vatten och foder per producerat gram protein än växtbaserade råvaror. När skog och naturmark omvandlas till betesmark eller odling av djurfoder påverkas både koldioxidutsläpp och livsmiljöer för vilda arter. För att minska miljöbelastningen utan att ge avkall på näringsinnehållet undersöker livsmedelsforskare och företag därför alternativa proteinkällor, såsom baljväxter, alger, svampprotein och odlade insekter. I många delar av världen ingår insekter redan i den traditionella matkulturen, men i Europa har de länge betraktats som ovanliga på matbordet.\n\nRegelverket i Europa har dock förändrats i flera steg. Hösten 2020 klargjorde EU-domstolen att vissa hela insekter fick säljas som livsmedel under en övergångsperiod, om de uppfyllde vissa villkor. I Sverige uppdaterade Livsmedelsverket sin vägledning utifrån det europeiska regelverket kring nya livsmedel, och från 2021 och framåt har EU-kommissionen därefter fattat särskilda godkännandebeslut för enskilda insektsarter som livsmedel. Samtidigt betonar Livsmedelsverket att tydlig allergimärkning krävs, eftersom personer med allergi mot kräftdjur och kvalster kan reagera även på insektsprotein. Syftet med reglerna är att säkerställa att nya produkter är säkra att äta och att konsumenter får korrekt information innan de handlar.\n\nFörespråkare och branschaktörer som lyfter fram insekter som alternativa proteinkällor pekar ofta på att arter som syrsor och mjölmask möjligen kan omvandla foder till kroppsmassa effektivare än traditionella boskapsdjur och kräva mindre yta och vatten. Dessutom diskuteras möjligheten att föda upp vissa insekter på restprodukter från jordbruk och livsmedelsindustri, exempelvis kli eller grönsaksrester som annars skulle gå till spillo, vilket i teorin skulle kunna bidra till ett mer cirkulärt resursutnyttjande.\n\nSamtidigt finns det tydliga invändningar och praktiska hinder som forskare lyfter fram. Forskare inom husdjursvetenskap och livsmedel påpekar att den faktiska klimat- och miljönyttan är osäker och beror helt på vilket foder insekterna får samt hur mycket energi som går åt för att värma upp och driva odlingsanläggningarna i ett nordiskt klimat. Om insekter föds upp på spannmål som lika gärna hade kunnat ätas direkt av människor minskar den tänkta miljövinsten. Därtill tar det tid att bygga upp en storskalig, säker och kostnadseffektiv produktion som klarar livsmedelsindustrins kvalitetskrav, och många konsumenter känner fortfarande tveksamhet inför att äta hela insekter i vardagen.\n\nTidigare förändringar i matvanor visar att matvanor ofta förändras gradvis snarare än över en natt. Produkter där insektsmjöl används som en ingrediens i bröd, pasta eller proteinbars möter i regel mindre motstånd än rätter där insekterna syns i sin ursprungliga form. På samma sätt har andra livsmedel som en gång uppfattades som främmande i Sverige – exempelvis rå fisk i sushi, avokado eller olika sojaprodukter – med tiden blivit en självklar del av vardagsmaten när människor vant sig vid smaken, tillagningssätten och tillgången i vanliga livsmedelsbutiker.\n\nÄven sociala sammanhang spelar en viktig roll för hur snabbt nya matvanor sprider sig. Eftersom måltider ofta delas med familj, vänner och kollegor påverkas vi av vad andra väljer i lunchrestaurangen eller lägger i varukorgen. När klimatsmarta val blir mer synliga i butiker och skolkök sänks tröskeln för fler att prova nya alternativ utan att det upplevs som krångligt eller udda. Samtidigt krävs tydlig kunskap i skolor och hushåll om hur olika råvaror kan tillagas så att smak, pris och näringsvärde fungerar i praktiken.\n\nUtvecklingen visar också att hållbara matvanor sällan handlar om en enda universallösning. Snarare krävs en kombination av minskat matsvinn, mer växtbaserad mat, smartare jordbruksmetoder och öppenhet för nya livsmedel när de visar sig vara resurseffektiva. Teknikutvecklingen, från forntida bevattningskanaler till modern kylteknik och nya odlingssystem, har gång på gång flyttat gränserna för hur mänskligheten försörjer sig.\n\nI dag påverkas valet av mat inte bara av tillgång och pris i butiken, utan också av miljömedvetande, hälsa, kultur och nya vanor i vardagen. Hur stor plats alternativa proteinkällor får på svenska tallrikar i framtiden avgörs därför i samspelet mellan forskning, tydliga regler, kunniga livsmedelsproducenter, offentliga måltider och konsumenternas egna val i vardagen.\n\nFör många hushåll handlar omställningen dessutom om små, praktiska steg snarare än tvära kast. Att byta ut en del av veckans köttmåltider mot baljväxter eller testa produkter med alternativa proteiner gör det möjligt att minska klimatavtrycket gradvis utan att vardagsmaten känns främmande.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_POPULATION_RESOURCES",
+       "prompt": "Vilken utmaning för framtidens livsmedelssystem lyfter inledningen fram när antalet människor på jorden stiger? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att försörja fler människor utan att belasta klimatet och den biologiska mångfalden för hårt"
+        },
+        {
+         "id": "b",
+         "text": "Att minska antalet spannmålssorter så att alla länder odlar exakt samma gröda"
+        },
+        {
+         "id": "c",
+         "text": "Att ersätta all modern kylteknik med lokala jordkällare i städerna"
+        },
+        {
+         "id": "d",
+         "text": "Att begränsa internationell handel med livsmedel helt"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_POPULATION_RESOURCES",
+       "prompt": "Vilken resurs nämns i inledningen vid sidan av livsmedel, färskvatten och energi? Fyll i med ett ord från texten: (1p)\nEfterfrågan på livsmedel, odlingsbar _________________, färskvatten och energi ökar.",
+       "points": 1,
+       "acceptedAnswers": [
+        "mark"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_HISTORICAL_SHIFTS",
+       "prompt": "Vad gjorde att livsmedel kunde lagras längre och transporteras över hela världen under 1800-talet enligt inledningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Järnvägar och ångfartyg gjorde transporterna lättare, och kyltekniken gjorde att färskvaror kunde lagras längre"
+        },
+        {
+         "id": "b",
+         "text": "Övergången från bofast jordbruk tillbaka till jägar- och samlarsamhällen minskade behovet av lager"
+        },
+        {
+         "id": "c",
+         "text": "Att den globala befolkningen minskade kraftigt under århundradet och frigjorde lagerutrymmen"
+        },
+        {
+         "id": "d",
+         "text": "Att man slutade frakta mat mellan olika världsdelar och enbart åt lokala råvaror"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_HISTORICAL_SHIFTS",
+       "prompt": "Vilket tidsperspektiv betonas i slutet av inledningen kring framtidens mat? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Ett långsiktigt perspektiv"
+        },
+        {
+         "id": "b",
+         "text": "Ett kortsiktigt perspektiv över enskilda säsonger"
+        },
+        {
+         "id": "c",
+         "text": "Ett perspektiv som enbart ser till historiska skördar"
+        },
+        {
+         "id": "d",
+         "text": "Ett perspektiv som bortser från resursåtgång"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q005",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad är det som växer i textens inledning och därmed driver upp efterfrågan på resurser? Fyll i med ett ord från texten: (1p)\nNär världens _________________ växer ökar också efterfrågan.",
+       "points": 1,
+       "acceptedAnswers": [
+        "befolkning"
+       ]
+      },
+      {
+       "id": "Q006",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_INSECT_RULING",
+       "prompt": "Under vilken årstid år 2020 klargjorde EU-domstolen reglerna för försäljning av vissa hela insekter som livsmedel? Fyll i med ett ord från texten: (1p)\nDet skedde _________________ 2020.",
+       "points": 1,
+       "acceptedAnswers": [
+        "hösten"
+       ]
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_INSECT_RULING",
+       "prompt": "Vad innebar EU-domstolens klargörande och det europeiska regelverket kring nya livsmedel enligt texten? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att vissa hela insekter fick säljas under en övergångsperiod om de uppfyllde vissa villkor"
+        },
+        {
+         "id": "b",
+         "text": "Att alla insektsarter blev helt fria att säljas utan någon prövning eller märkning"
+        },
+        {
+         "id": "c",
+         "text": "Att försäljning av insekter förbjöds i samtliga EU-länder under en tioårsperiod"
+        },
+        {
+         "id": "d",
+         "text": "Att insekter enbart fick användas som djurfoder och inte som livsmedel"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_PROTEIN_ALTERNATIVES",
+       "prompt": "Varför lyfter texten fram alternativa proteinkällor som baljväxter, alger och insekter? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "För att minska miljö- och klimatbelastningen jämfört med resurskrävande animalisk produktion utan att tappa näring"
+        },
+        {
+         "id": "b",
+         "text": "För att växtbaserade råvaror helt saknar protein och måste ersättas i kosten"
+        },
+        {
+         "id": "c",
+         "text": "För att traditionell boskapsskötsel inte kräver någon vatten- eller markanvändning"
+        },
+        {
+         "id": "d",
+         "text": "För att konsumenter i Europa redan äter mer insekter än mejeriprodukter"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_PROTEIN_ALTERNATIVES",
+       "prompt": "Vilken funktion lyfts insekter fram i när förespråkare jämför dem med traditionella boskapsdjur? Fyll i med ett ord från texten: (1p)\nFörespråkare för insekter som alternativa _________________ pekar på effektivare foderomvandling.",
+       "points": 1,
+       "acceptedAnswers": [
+        "proteinkällor"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_ENVIRONMENTAL_CAVEATS",
+       "prompt": "Vad avgör enligt forskare om uppfödning av insekter verkligen ger en tydlig miljövinst? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Vilket foder insekterna får och hur mycket energi som krävs för att värma och driva anläggningarna"
+        },
+        {
+         "id": "b",
+         "text": "Om insekterna säljs i pappersförpackningar eller glasburkar i matbutiken"
+        },
+        {
+         "id": "c",
+         "text": "Hur många olika kryddor som används vid tillagningen i restaurangkök"
+        },
+        {
+         "id": "d",
+         "text": "Om odlingen ligger i en storstad eller nära en hamn"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_ENVIRONMENTAL_CAVEATS",
+       "prompt": "Varför betonar Livsmedelsverket behovet av tydlig märkning på livsmedel som innehåller insekter? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Eftersom personer med allergi mot kräftdjur och kvalster kan reagera även på insektsprotein"
+        },
+        {
+         "id": "b",
+         "text": "Eftersom insekter alltid måste tillagas vid högre temperatur än annat kött"
+        },
+        {
+         "id": "c",
+         "text": "Eftersom produkterna inte får säljas till personer under arton år"
+        },
+        {
+         "id": "d",
+         "text": "Eftersom märkningen ersätter behovet av godkännande inom EU"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_CONSUMER_ATTITUDES",
+       "prompt": "Vilken form av produkter möter enligt texten mindre motstånd hos konsumenter än hela insekter? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Produkter där insektsmjöl används som en ingrediens i exempelvis bröd, pasta eller proteinbars"
+        },
+        {
+         "id": "b",
+         "text": "Rätter där hela insekter serveras råa utan någon tillagning"
+        },
+        {
+         "id": "c",
+         "text": "Drycker som enbart består av vatten och kryddor"
+        },
+        {
+         "id": "d",
+         "text": "Färdigrätter som helt saknar uppgifter om innehåll"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_CONSUMER_ATTITUDES",
+       "prompt": "Vilken typ av mjöl nämns i slutdelen som en ingrediens i bröd, pasta eller proteinbars? Fyll i med ett ord från texten: (1p)\nDet handlar om produkter där _________________ används som en ingrediens.",
+       "points": 1,
+       "acceptedAnswers": [
+        "insektsmjöl"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_HOLISTIC_APPROACH",
+       "prompt": "Vilka faktorer utöver tillgång och pris påverkar valet av mat i dag enligt textens slutdel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Miljömedvetande, hälsa, kultur och nya vanor i vardagen"
+        },
+        {
+         "id": "b",
+         "text": "Enbart reklamkampanjer från utländska livsmedelskedjor"
+        },
+        {
+         "id": "c",
+         "text": "Bara hur lång hållbarhetstid en vara har i frysen"
+        },
+        {
+         "id": "d",
+         "text": "Enbart statliga ransoneringar av animaliska produkter"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_HOLISTIC_APPROACH",
+       "prompt": "Hur ser texten på frågan om hur hållbara matvanor kan uppnås i framtiden? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Genom en kombination av minskat matsvinn, mer växtbaserad mat, smartare jordbruk och nya resurseffektiva livsmedel"
+        },
+        {
+         "id": "b",
+         "text": "Genom att ersätta all växtbaserad odling med industriell insektsuppfödning"
+        },
+        {
+         "id": "c",
+         "text": "Genom att enbart förlita sig på att konsumenter slutar handla i vanliga butiker"
+        },
+        {
+         "id": "d",
+         "text": "Genom att återgå till samma jordbruksmetoder som användes före 1800-talet"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad är artikelns huvudsakliga poäng som helhet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att växande resursbehov driver fram nya livsmedel och proteinval, men att verklig hållbarhet kräver både teknik, regelverk och breda förändringar i matvanor"
+        },
+        {
+         "id": "b",
+         "text": "Att insekter redan har ersatt kött och mejeriprodukter som den främsta proteinkällan i Sverige"
+        },
+        {
+         "id": "c",
+         "text": "Att EU-domstolen har förbjudit all försäljning av nya livsmedel inom Europa"
+        },
+        {
+         "id": "d",
+         "text": "Att historiska teknikskiften aldrig har påverkat hur människor lagrar eller väljer mat"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T002",
+     "blockId": "Block_2",
+     "title": "Globalisering, marknad och demokratiskt inflytande",
+     "instructions": "Läs debattartikeln och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Sakprosa / Debattartikel",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Globalisering, marknad och demokratiskt inflytande\" (bearbetad originaltext för SVA Nivå 1).",
+     "content": "Under de senaste decennierna har världen blivit allt tätare sammanlänkad genom internationell handel, snabb kommunikation, gränsöverskridande investeringar och rörlighet över nationsgränser. Denna utveckling – ofta sammanfattad som globalisering – har länge beskrivits som en drivkraft för ekonomisk tillväxt, ökat välstånd och spridning av demokratiska idéer. Tanken har varit att när länder handlar med varandra, öppnar sina ekonomier och låter människor utbyta erfarenheter över gränserna stärks både den individuella friheten och det fredliga samarbetet mellan stater.\n\nI många länder har ökad internationell samverkan också bidragit till teknisk spridning, bredare utbud av varor och nya möjligheter att studera eller arbeta utomlands. För förespråkarna framstår denna öppnare värld som en självklar väg mot ett mer modernt och sammanhållet samhälle där kunskap och framsteg inte stannar vid en enskild landsgräns. Under flera årtionden sågs därför ökad ekonomisk integration nästan automatiskt som ett stöd för demokratisk utveckling och ökat folkligt deltagande.\n\nMen en närmare granskning av utvecklingen ger en mer sammansatt bild. Ökad ekonomisk och teknisk sammanflätning är ingen automatisk garanti för ett starkt folkstyre. Tvärtom finns det tydliga skäl att hävda att globaliseringen i vissa avseenden riskerar att försvaga demokratiska processer, särskilt när ekonomiska klyftor växer, nationella parlament får mindre handlingsutrymme och viktiga beslut flyttas bort från de valda församlingar där medborgarna kan utkräva ansvar.\n\nFör att förstå den här spänningen behöver man se på hur globala marknader påverkar nationell politik, hur digitala plattformar förändrar det offentliga samtalet och vilka motargument som lyfts fram av dem som ser globaliseringen som en möjlighet för demokratin.\n\nI debatten blandas därför två olika sätt att betrakta samma utveckling. Medan den ena sidan betonar tillväxt, innovationer och friare utbyte mellan länder, ställer den andra sidan frågan om vem som egentligen sitter vid ratten när ekonomiska beslut får direkt genomslag i medborgarnas vardag och trygghet.\n\nEtt första argument handlar om förhållandet mellan ekonomisk makt och politiskt självbestämmande. När kapital, varor och produktion kan röra sig fritt mellan länder hamnar nationella regeringar ofta i en situation där de konkurrerar om att locka till sig investeringar och behålla arbetstillfällen. När internationella marknader och stora företag får stort inflytande kan medborgare uppleva att det blir svårare att påverka utvecklingen genom nationell politik. Beslut om skatter, arbetsvillkor och miljökrav måste ständigt vägas mot risken att företag flyttar sin verksamhet till länder med lägre kostnader eller mildare regler.\n\nSamtidigt fattas många viktiga ramverk i internationella organ och handelsavtal där insynen för vanliga väljare är betydligt mindre än i den nationella politiken. När väljare upplever att utfallet i stora samhällsfrågor ändå styrs av krafter utanför det egna landets valurnor kan förtroendet för politiska partier och institutioner urholkas. På individnivå kan detta ta sig uttryck i en känsla av maktlöshet och minskat intresse för att delta i samhällsdebatten, medan det på gruppnivå kan försvaga fackföreningar och folkrörelser som traditionellt har fungerat som motvikter på arbetsmarknaden.\n\nTill detta kommer frågan om ekonomisk ojämlikhet inom enskilda länder. När vinsterna av global handel och teknisk omställning koncentreras till vissa regioner eller yrkesgrupper medan andra upplever pressade löner och osäkrare anställningsvillkor, växer misstron mot etablerade politiska institutioner. En demokrati som präglas av djupa sociala klyftor får svårare att upprätthålla den gemensamma tillit som krävs för långsiktiga samhällsreformer, och valdeltagandet riskerar att sjunka i områden där människor känner att politiken inte längre förmår skydda deras försörjning, välfärd och framtidstro.\n\nEtt andra argument gäller den digitala offentligheten och hur information sprids. Globala digitala plattformar har gjort det möjligt att dela nyheter och åsikter på några sekunder över hela världen, men samma infrastruktur används också för att sprida rykten och desinformation. När missvisande uppgifter får stor spridning inför val eller under samhällskriser blir det svårare för medborgare att skilja välgrundad journalistik från medveten manipulation. Det riskerar att skada tilliten till både fria medier och demokratiska institutioner och göra det offentliga samtalet mer polariserat.\n\nSamtidigt ser många hur snabba informationsflöden förändrar villkoren för politiskt ledarskap. När rykten, förenklade slagord och vinklade klipp sprids snabbare än fördjupande granskningar blir det svårare att föra nyanserade samtal om komplexa reformer som sträcker sig över flera mandatperioder.\n\nFörespråkare för globaliseringen invänder dock att samma öppenhet också har stärkt demokratiska rörelser på många håll i världen. De pekar på att internationella nätverk gör det lättare för medborgare att granska makthavare, dela kunskap över gränser och mobilisera stöd för mänskliga rättigheter även i länder där det inhemska utrymmet för kritik är begränsat.\n\nDen invändningen pekar på verkliga möjligheter, men den visar samtidigt att tekniken och de globala nätverken inte verkar i ett politiskt vakuum. Samma digitala verktyg som hjälper medborgare att organisera sig kan också utnyttjas av stater och aktörer som vill begränsa yttrandefriheten, övervaka kritiker eller styra informationsflöden till sin egen fördel. Globaliseringens effekter är därför inte enhetliga – de beror på vilka regler som ramar in marknaden och vilka institutioner som värnar öppenhet och insyn.\n\nDessutom visar erfarenheten att när stora grupper känner att vinsterna av den globala ekonomin fördelas ojämnt ökar grogrunden för misstro mot det demokratiska systemet i stort. En demokrati som inte förmår visa att medborgarnas röster faktiskt spelar roll i frågor om arbete, välfärd och framtid riskerar att tappa sin legitimitet bland väljarna och ge utrymme åt rörelser som lovar snabba men förenklade lösningar.\n\nOm demokratin ska förbli livskraftig i en sammanlänkad värld räcker det alltså inte med att varor, kapital och data rör sig smidigt över gränserna. Det krävs också gemensamma spelregler som motverkar skatteflykt, skyddar grundläggande rättigheter på arbetsmarknaden och stärker medborgarnas möjligheter till insyn och deltagande.\n\nSlutsatsen blir att globalisering i sig varken är ett öde eller en garanti för folkstyre. Hur den påverkar demokratin avgörs i slutändan av politiska val – av om samhällen förmår förena internationellt samarbete med starka demokratiska institutioner och ett reellt inflytande för sina medborgare.\n\nDet innebär att internationellt samarbete och demokratiskt självbestämmande inte behöver vara varandras motsatser, men balansen uppstår inte av sig själv. Den måste ständigt försvaras genom transparenta beslut, ansvarstagande institutioner, internationella avtal som motverkar skadlig skattekonkurrens och en öppen offentlig debatt där medborgarna har verklig möjlighet att granska makthavare, ställa krav och påverka samhällsutvecklingen både lokalt och nationellt.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_GLOBAL_LINKS",
+       "prompt": "Vad har globaliseringen länge beskrivits som en drivkraft för enligt textens första stycke? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Ekonomisk tillväxt, ökat välstånd och spridning av demokratiska idéer"
+        },
+        {
+         "id": "b",
+         "text": "Minskade kontakter mellan länder och färre internationella avtal"
+        },
+        {
+         "id": "c",
+         "text": "En återgång till slutna nationella marknader utan utrikeshandel"
+        },
+        {
+         "id": "d",
+         "text": "Att lokala traditioner ersätter alla former av internationellt samarbete"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_GLOBAL_LINKS",
+       "prompt": "Vilken typ av gränser nämns i inledningen i samband med ökad rörlighet och utbyte? Fyll i med ett ord från texten: (1p)\nDet handlar bland annat om rörlighet över _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "nationsgränser"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_THESIS_TENSION",
+       "prompt": "Vilken huvudtes driver författaren i det tredje stycket av inledningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att globaliseringen inte automatiskt stärker demokratin utan kan försvaga den när klyftor ökar och beslut flyttas bort från väljarna"
+        },
+        {
+         "id": "b",
+         "text": "Att ökad internationell samverkan alltid garanterar ett starkare folkstyre i alla länder"
+        },
+        {
+         "id": "c",
+         "text": "Att nationella parlament har fått mer makt över internationella företag än tidigare"
+        },
+        {
+         "id": "d",
+         "text": "Att teknisk utveckling saknar betydelse för hur medborgare deltar i politiken"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_THESIS_TENSION",
+       "prompt": "Hur presenteras ämnet i textens inledning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Först återges en vanlig positiv syn på ökad gränsöverskridande samverkan, därefter formuleras en mer kritisk tes"
+        },
+        {
+         "id": "b",
+         "text": "Texten börjar med en personlig reseberättelse och avslutas utan någon tydlig ståndpunkt"
+        },
+        {
+         "id": "c",
+         "text": "Författaren avvisar från första meningen all kontakt mellan olika länder"
+        },
+        {
+         "id": "d",
+         "text": "Inledningen består enbart av statistik över valdeltagandet i olika världsdelar"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q005",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilket område nämns i första stycket vid sidan av handel och investeringar? Fyll i med ett ord från texten: (1p)\nDet handlar bland annat om handel och snabb _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "kommunikation"
+       ]
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_DEMOCRATIC_INFLUENCE",
+       "prompt": "Vad kan medborgare uppleva när internationella marknader och stora företag får stort inflytande? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att det blir svårare att påverka utvecklingen genom nationell politik"
+        },
+        {
+         "id": "b",
+         "text": "Att nationella parlament får lättare att höja skatter utan några konsekvenser"
+        },
+        {
+         "id": "c",
+         "text": "Att internationella företag slutar konkurrera om investeringar och arbetskraft"
+        },
+        {
+         "id": "d",
+         "text": "Att väljarna får direkt beslutanderätt i globala handelsorganisationer"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_DEMOCRATIC_INFLUENCE",
+       "prompt": "Vilket ord i texten betecknar organisationer som företräder arbetstagare? Fyll i med ett ord från texten: (1p)\nPå gruppnivå kan bland annat _________________ försvagas.",
+       "points": 1,
+       "acceptedAnswers": [
+        "fackföreningar"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_DIGITAL_SPREAD",
+       "prompt": "Vilken risk lyfter texten fram med globala digitala plattformar i det offentliga samtalet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att rykten och desinformation sprids snabbt och gör det svårare att skilja journalistik från manipulation"
+        },
+        {
+         "id": "b",
+         "text": "Att nyheter bara når ut till prenumeranter på tryckta dagstidningar"
+        },
+        {
+         "id": "c",
+         "text": "Att medborgare inte längre kan ta del av information från andra länder"
+        },
+        {
+         "id": "d",
+         "text": "Att valkampanjer helt slutar använda digitala kanaler inför nationella val"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_DIGITAL_SPREAD",
+       "prompt": "Vad sprids snabbt via digitala plattformar vid sidan av rykten enligt textens mittdel? Fyll i med ett ord från texten: (1p)\nSamma infrastruktur används också för att sprida rykten och _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "desinformation"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_COUNTERARGUMENT",
+       "prompt": "Vilket motargument från förespråkare av globaliseringen lyfts fram i mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att internationella nätverk gör det lättare att granska makthavare och mobilisera stöd för mänskliga rättigheter"
+        },
+        {
+         "id": "b",
+         "text": "Att globala nätverk gör att nationella lagar inte längre behöver följas"
+        },
+        {
+         "id": "c",
+         "text": "Att digitala plattformar helt saknar betydelse för hur medborgare delar nyheter"
+        },
+        {
+         "id": "d",
+         "text": "Att stora företag alltid sätter medborgarnas inflytande före egna vinster"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_COUNTERARGUMENT",
+       "prompt": "Vad kan hända på individnivå när väljare upplever att stora samhällsfrågor styrs utanför landets valurnor? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det kan skapa en känsla av maktlöshet och minskat intresse för att delta i samhällsdebatten"
+        },
+        {
+         "id": "b",
+         "text": "Det leder alltid till att valdeltagandet stiger till rekordnivåer"
+        },
+        {
+         "id": "c",
+         "text": "Det gör att alla medborgare startar egna politiska partier"
+        },
+        {
+         "id": "d",
+         "text": "Det innebär att skatter och miljökrav avskaffas helt"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_REBUTTAL_NEUTRALITY",
+       "prompt": "Hur bemöter författaren motargumentet om att globala nätverk stärker demokratiska rörelser? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Genom att visa att samma digitala verktyg också kan användas av stater som vill begränsa yttrandefriheten"
+        },
+        {
+         "id": "b",
+         "text": "Genom att hävda att internationella nätverk aldrig har hjälpt någon oppositionell rörelse"
+        },
+        {
+         "id": "c",
+         "text": "Genom att föreslå att alla länder stänger ner internet under valår"
+        },
+        {
+         "id": "d",
+         "text": "Genom att säga att spelregler och institutioner saknar betydelse i modern politik"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_REBUTTAL_NEUTRALITY",
+       "prompt": "Vilken grundläggande frihet nämns i slutdelen som något vissa stater kan vilja begränsa med digitala verktyg? Fyll i med ett ord från texten: (1p)\nVerktygen kan användas av stater som vill begränsa _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "yttrandefriheten"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_POLITICAL_CHOICES",
+       "prompt": "Vad krävs utöver fri rörlighet för varor, kapital och data för att demokratin ska förbli livskraftig enligt slutdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Gemensamma spelregler som motverkar skatteflykt, skyddar rättigheter och stärker medborgarnas insyn"
+        },
+        {
+         "id": "b",
+         "text": "Att nationella regeringar överlåter alla beslut till multinationella bolag"
+        },
+        {
+         "id": "c",
+         "text": "Att internationella handelsavtal ersätter all nationell miljö- och arbetsrätt"
+        },
+        {
+         "id": "d",
+         "text": "Att medborgare avstår från att engagera sig i folkrörelser och val"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_POLITICAL_CHOICES",
+       "prompt": "Vilken slutsats drar textens avslutande stycke om relationen mellan globalisering och demokrati? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att utfallet inte är förutbestämt utan avgörs av politiska val och styrkan hos demokratiska institutioner"
+        },
+        {
+         "id": "b",
+         "text": "Att globaliseringen oundvikligen leder till att demokratin försvinner i alla länder"
+        },
+        {
+         "id": "c",
+         "text": "Att tekniken på egen hand löser alla konflikter mellan marknad och folkstyre"
+        },
+        {
+         "id": "d",
+         "text": "Att internationellt samarbete är oförenligt med ett starkt medborgarinflytande"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Hur är debattartikeln uppbyggd från början till slut? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den ställer upp en tes om demokratiska utmaningar, ger argument och ett motargument, och avslutar med ett bemötande och en slutsats"
+        },
+        {
+         "id": "b",
+         "text": "Den redovisar en kronologisk historia från 1700-talet fram till i dag utan att ta ställning"
+        },
+        {
+         "id": "c",
+         "text": "Den jämför två skönlitterära romaner om livet i olika storstäder"
+        },
+        {
+         "id": "d",
+         "text": "Den ger en praktisk bruksanvisning för hur man startar ett exportföretag"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T003",
+     "blockId": "Block_3",
+     "title": "Arbete och trygghet i en föränderlig ekonomi",
+     "instructions": "Läs texten och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Sakprosa / Arbetslivstext",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Arbete och trygghet i en föränderlig ekonomi\" (bearbetad originaltext för SVA Nivå 1).",
+     "content": "Arbetslivet förändras ständigt när produktion, handel och ny automatisering omformar vilka jobb som finns och vilka krav som ställs på anställda. Förändringarna kan öppna nya möjligheter på vissa håll, samtidigt som andra upplever osäkerhet när gamla arbetsuppgifter försvinner eller flyttas till andra delar av världen.\n\nDet som en gång var en lokal arbetsmarknad är i dag tätt knutet till internationella handelsflöden och snabba skiften i efterfrågan. När ett företag ställer om sin verksamhet märks det direkt i vardagen för dem som arbetar på golvet, på kontoret eller i transportkedjan.\n\nNär företag anpassar sig till en global marknad kan konkurrensen om kostnader och leveranstider bli hård. Detta kan märkas genom snabbare omställningar, förändrade anställningsvillkor och större krav på att kunna byta spår eller vidareutbilda sig under yrkeslivet. Ett konkret exempel syns på många medelstora industriföretag i Sverige: när manuella monteringsmoment ersätts av robotstyrda linjer behöver en maskinoperatör med tjugo års erfarenhet ofta gå en intern vidareutbildning i programmering och felsökning för att kunna övervaka och styra de nya systemen i stället för att arbeta vid det gamla löpande bandet.\n\nSamtidigt växer nya yrken fram där digital kompetens, service och teknisk kunskap efterfrågas, men övergången är sällan jämn mellan olika grupper och branscher. Den som redan har en eftergymnasial utbildning eller vana vid att lära sig nya arbetsverktyg har ofta lättare att ta steget vidare än den som har kort utbildning eller begränsade språkkunskaper.\n\nFör att enskilda arbetstagare inte ska hamna i kläm vid snabba förändringar lyfts ofta betydelsen av omställningsstöd, trygghetssystem och tydliga regler i arbetslivet fram. När anställda får tillgång till studievägledning och betald kompetensutveckling minskar risken för långvarig arbetslöshet vid nedläggningar eller omorganisationer.\n\nI grunden handlar frågan om hur ekonomiska och strukturella förändringar kan förenas med goda arbetsvillkor och rimlig trygghet för människor i olika skeden av livet.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_CHANGING_WORK",
+       "prompt": "Vad omformar vilka jobb som finns och vilka krav som ställs på anställda enligt inledningen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Produktion, handel och att maskiner tar över vissa arbetsmoment"
+        },
+        {
+         "id": "b",
+         "text": "Att alla arbeten utförs helt utan verktyg eller maskiner"
+        },
+        {
+         "id": "c",
+         "text": "Att antalet yrken i samhället alltid förblir exakt detsamma"
+        },
+        {
+         "id": "d",
+         "text": "Att arbetsplatser bara finns i en enda bransch"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_CHANGING_WORK",
+       "prompt": "Vilken känsla kan uppstå hos vissa när gamla arbetsuppgifter försvinner eller flyttas? Fyll i med ett ord från texten: (1p)\nVissa upplever _________________ när arbetsuppgifter förändras.",
+       "points": 1,
+       "acceptedAnswers": [
+        "osäkerhet"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_DUAL_EFFECT",
+       "prompt": "Hur beskrivs effekten av förändringarna i arbetslivet i textens inledning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Som tudelad, med nya möjligheter på vissa håll och oro kring tryggheten på andra"
+        },
+        {
+         "id": "b",
+         "text": "Som helt likadan för alla yrken och individer"
+        },
+        {
+         "id": "c",
+         "text": "Som en process som aldrig påverkar anställningar"
+        },
+        {
+         "id": "d",
+         "text": "Som något som bara sker under skolåren"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_DUAL_EFFECT",
+       "prompt": "Vilken faktor nämns i inledningen vid sidan av produktion och handel som drivkraft bakom förändringarna? Fyll i med ett ord från texten: (1p)\nProduktion, handel och ny _________________ omformar arbetslivet.",
+       "points": 1,
+       "acceptedAnswers": [
+        "automatisering"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad visar inledningen om relationen mellan en lokal arbetsmarknad och omvärlden i dag? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att lokala arbetsplatser är tätt knutna till internationella handelsflöden och snabba skiften i efterfrågan"
+        },
+        {
+         "id": "b",
+         "text": "Att lokala företag aldrig påverkas av vad som händer i andra länder"
+        },
+        {
+         "id": "c",
+         "text": "Att transportkedjor och kontor fungerar helt oberoende av handel"
+        },
+        {
+         "id": "d",
+         "text": "Att gamla arbetsuppgifter alltid består oförändrade över generationer"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_MARKET_PRESSURE",
+       "prompt": "Vad kan hända när företag anpassar sig till en global marknad med hård konkurrens? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det kan leda till snabbare omställningar och förändrade anställningsvillkor"
+        },
+        {
+         "id": "b",
+         "text": "Det gör att alla anställningsvillkor blir fasta för evigt"
+        },
+        {
+         "id": "c",
+         "text": "Det minskar behovet av kunskap och lärande på arbetsplatsen"
+        },
+        {
+         "id": "d",
+         "text": "Det gör att företagen slutar konkurrera om kostnader och leveranstider"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_MARKET_PRESSURE",
+       "prompt": "Vad kan den anställde ibland behöva göra under yrkeslivet när villkor och jobb förändras? Fyll i med ett ord från texten: (1p)\nDet kan ställas större krav på att _________________ sig.",
+       "points": 1,
+       "acceptedAnswers": [
+        "vidareutbilda"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_NEW_ROLES",
+       "prompt": "Vilken typ av kompetens nämns i samband med nya yrken som växer fram i textens mittdel? Fyll i med ett ord från texten: (1p)\nNya yrken efterfrågar bland annat _________________ kompetens.",
+       "points": 1,
+       "acceptedAnswers": [
+        "digital"
+       ]
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_NEW_ROLES",
+       "prompt": "Vad visar exemplet med maskinoperatören på industriföretaget i textens mittdel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att erfaren personal ofta behöver skaffa ny kunskap i exempelvis programmering när arbetslinjer automatiseras"
+        },
+        {
+         "id": "b",
+         "text": "Att anställda med lång erfarenhet aldrig berörs när manuella moment ersätts av robotar"
+        },
+        {
+         "id": "c",
+         "text": "Att industriföretag helt slutar använda maskiner när konkurrensen ökar"
+        },
+        {
+         "id": "d",
+         "text": "Att nya arbetsuppgifter inte kräver någon upplärning alls på arbetsplatsen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_ADAPTATION_DEMANDS",
+       "prompt": "Varför är övergången till nya yrken sällan jämn mellan olika grupper enligt textens mittdel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Eftersom de som redan har eftergymnasial utbildning eller vana vid nya verktyg ofta har lättare att ta steget vidare"
+        },
+        {
+         "id": "b",
+         "text": "Eftersom personer med kort utbildning alltid får förtur till alla nya roller"
+        },
+        {
+         "id": "c",
+         "text": "Eftersom språkkunskaper och utbildningsbakgrund saknar betydelse på arbetsmarknaden"
+        },
+        {
+         "id": "d",
+         "text": "Eftersom nya yrken bara skapas för personer utan tidigare arbetslivserfarenhet"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_ADAPTATION_DEMANDS",
+       "prompt": "Vilka två områden nämns i textens mittdel vid sidan av datorkunskap när nya yrken beskrivs? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Service och teknisk kunskap"
+        },
+        {
+         "id": "b",
+         "text": "Fiske och skogsbruk"
+        },
+        {
+         "id": "c",
+         "text": "Sport och teater"
+        },
+        {
+         "id": "d",
+         "text": "Byggnad och transport"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_SECURITY_SYSTEMS",
+       "prompt": "Vad lyfts fram i textens slutdel för att minska risken för långvarig arbetslöshet vid omorganisationer? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Studievägledning och betald kompetensutveckling"
+        },
+        {
+         "id": "b",
+         "text": "Att stoppa all ny utrustning och internationell handel"
+        },
+        {
+         "id": "c",
+         "text": "Att avskaffa anställningsavtal och kollektiva regler"
+        },
+        {
+         "id": "d",
+         "text": "Att låta varje enskild anställd bekosta all omskolning på egen hand"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_SECURITY_SYSTEMS",
+       "prompt": "Vilken samhällsstruktur nämns i slutdelen vid sidan av omställningsstöd och tydliga regler? Fyll i med ett ord från texten: (1p)\nDet handlar bland annat om omställningsstöd, _________________ och tydliga regler.",
+       "points": 1,
+       "acceptedAnswers": [
+        "trygghetssystem"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FAIR_CONDITIONS",
+       "prompt": "Vad handlar den grundläggande frågan om i textens allra sista mening? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hur ekonomiska och strukturella förändringar kan förenas med goda arbetsvillkor och rimlig trygghet"
+        },
+        {
+         "id": "b",
+         "text": "Vilket land som har flest fabriker i norra Europa"
+        },
+        {
+         "id": "c",
+         "text": "Hur man undviker att läsa ekonomiska texter i skolan"
+        },
+        {
+         "id": "d",
+         "text": "Vilken tid på dygnet som är bäst att arbeta skift"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FAIR_CONDITIONS",
+       "prompt": "Vilken hållning förespråkar textens avslutning gentemot förändringar i arbetslivet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att förändringar bör kombineras med stöd och regler så att goda arbetsvillkor och trygghet värnas"
+        },
+        {
+         "id": "b",
+         "text": "Att all omställning i företag bör förbjudas genom lag"
+        },
+        {
+         "id": "c",
+         "text": "Att arbetsvillkor är oviktiga jämfört med låga produktionskostnader"
+        },
+        {
+         "id": "d",
+         "text": "Att sociala skyddsnät bara behövs i branscher utan konkurrens"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad är textens övergripande budskap som helhet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att global konkurrens och nya arbetsmetoder skapar både nya roller och oro, vilket gör omställningsstöd, utbildning och goda villkor avgörande"
+        },
+        {
+         "id": "b",
+         "text": "Att arbetslivet aldrig förändras när produktion och handel utvecklas"
+        },
+        {
+         "id": "c",
+         "text": "Att endast personer med ett visst yrke påverkas av internationell konkurrens"
+        },
+        {
+         "id": "d",
+         "text": "Att vidareutbildning saknar betydelse när arbetsuppgifter ändras"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testId": "P003",
+   "title": "Global folkhälsa i en sammanlänkad värld",
+   "blocks": [
+    {
+     "textId": "T001",
+     "blockId": "Block_1",
+     "title": "Global folkhälsa i en sammanlänkad värld",
+     "instructions": "Läs artikeln och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Sakprosa / Artikel",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Global folkhälsa i en sammanlänkad värld\" (bearbetad originaltext för SVA Nivå 1). Bakgrundsreferenser: Vilhelmsson, A. & Tengland, P.-A. (red., 2016), Global folkhälsa (Studentlitteratur); Jacobsen, K. H. (2021), Introduction to Global Health (Jones & Bartlett); Cross, R. & Woodall, J. (red., 2024), Green & Tones' Health Promotion (SAGE); WHO (2024), Global immunization efforts have saved at least 154 million lives over the past 50 years.",
+     "content": "När man talar om hälsa i vardagen tänker många i första hand på den egna kroppen, kostvanor, motion eller tillgången till en vårdcentral i närheten. Men i en värld där människor, varor och information ständigt rör sig över nationsgränser har folkhälsan blivit en fråga som sträcker sig långt utanför det enskilda landet. Begreppet global folkhälsa handlar om hälsotillståndet hos hela befolkningar världen över och om de sociala, ekonomiska, miljömässiga och politiska villkor som avgör vilka som håller sig friska och vilka som drabbas av sjukdom.\n\nFör att förstå hur globala hälsoutmaningar fungerar brukar folkhälsoforskare skilja mellan lokala, regionala, nationella och globala folkhälsoproblem. Ett lokalt problem kan handla om att dricksvattnet förorenas i ett avgränsat bostadsområde eller i en enskild kommun, så att invånarna där snabbt måste få rent vatten utdelat. Ett regionalt problem omfattar ett större geografiskt bälte, exempelvis sjukdomar som främst förekommer i tropiska klimatzoner där vissa myggarter trivs och sprider smitta mellan människor. Ett nationellt hälsoproblem berör i första hand invånarna i ett specifikt land, till exempel när en viss kronisk sjukdom eller levnadsvana är särskilt utbredd inom just det landets gränser.\n\nEn global folkhälsobörda skiljer sig från dessa genom både sin breda spridning och sitt samband med gränsöverskridande processer. Det rör sig om hälsoproblem som förekommer i många länder samtidigt, får allvarliga konsekvenser för både individer och samhällen och påverkas av internationell handel, resor, migration och miljöförändringar. Smittsamma sjukdomar som tuberkulos eller utbrott av luftvägsvirus som sars och covid-19 visar hur snabbt smittämnen kan färdas längs internationella resvägar när flyg och transporter binder samman världsdelar på några timmar. Samtidigt gäller det globala perspektivet även icke-smittsamma sjukdomar och hot som antibiotikaresistens, där bakterier utvecklar motståndskraft mot läkemedel och sprids genom både resande och livsmedelshandel.\n\nEn annan avgörande skillnad gäller vilket samarbete som krävs för att möta problemen. Medan ett lokalt vattenproblem ofta kan lösas av en kommunal förvaltning och ett nationellt hälsoprogram kan drivas av ett lands myndigheter, kräver globala hälsohot samordnade internationella insatser. Gemensamma varningssystem för nya smittämnen, snabb delning av forskningsdata och samordning genom organisationer som Världshälsoorganisationen (WHO) blir nödvändiga eftersom inget enskilt land kan skydda sin befolkning helt på egen hand i en sammanlänkad värld.\n\nFör att kunna planera sådana insatser och följa om hälsan i världen förbättras eller försämras räcker det dock inte med allmänna intryck eller enstaka nyhetsrapporter. Forskare och myndigheter behöver systematiska sätt att mäta både sjukdom, dödlighet, livskvalitet och de bakomliggande levnadsvillkor som skapar ojämlikhet mellan olika grupper och regioner.\n\nInom folkhälsovetenskapen utgör epidemiologin ett centralt verktyg för att kartlägga hur sjukdomar uppstår och fördelas i en befolkning. Genom att samla in statistik över hur många nya sjukdomsfall som inträffar under en viss tidsperiod – det som kallas incidens – och hur många personer som totalt lever med en sjukdom vid en given tidpunkt, alltså prevalensen, kan forskare upptäcka mönster och riskfaktorer. Ofta används även dödlighetsmått, såsom spädbarnsdödlighet och förväntad medellivslängd, eftersom dödsfall i regel registreras tydligare än lindrigare besvär. För att få en mer nyanserad bild av hur mycket ohälsa som faktiskt tynger ett samhälle används också sammansatta mått som väger samman förlorade levnadsår vid för tidig död med de år människor lever med nedsatt funktion eller kronisk sjukdom.\n\nTrots avancerade mätmetoder är hälsostatistik sällan heltäckande. I länder med svag sjukvårdsinfrastruktur, höga patientavgifter och långa avstånd till kliniker söker många sjuka aldrig formell vård. Inom folkhälsan talar man därför ibland om den kliniska isbergseffekten: de fall som syns i sjukhusens register utgör bara toppen ovanför vattenytan, medan en stor del av sjukligheten förblir osynlig i officiella rapporter. Dessutom fångar rena siffror över diagnoser inte alltid hur människor själva upplever sin vardag, varför kvantitativa register ofta kompletteras med enkäter om psykiskt välbefinnande, smärta och upplevd livskvalitet. För att förstå hur ekonomiska och sociala villkor hänger ihop med dessa hälsoutfall väger forskare även in mått på inkomstfördelning, utbildningsnivå och tillgång till grundläggande samhällsservice.\n\nBakom skillnaderna i hälsostatistiken ligger en rad samverkande bestämningsfaktorer som brukar delas in i biologiska, beteendemässiga, miljömässiga samt sociala och ekonomiska villkor. Biologiska faktorer handlar om ärftliga anlag, ålder och kroppens immunologiska motståndskraft, men även dessa påverkas starkt av omgivningen: ett barn som lider av kronisk undernäring får ett svagare immunförsvar och löper betydligt större risk att bli allvarligt sjukt i vanliga infektioner som lunginflammation. Beteendemässiga faktorer omfattar levnadsvanor som kost, fysisk aktivitet, alkoholkonsumtion och tobaksbruk. Även om sådana vanor kan framstå som personliga val beror möjligheten att förändra dem i hög grad på om samhället erbjuder stöd, hälsoinformation och trygga miljöer i vardagen, såsom rökavvänjningsprogram eller tillgång till näringsrik mat till rimligt pris.\n\nMiljömässiga faktorer spelar också en avgörande roll och tar sig olika uttryck i olika delar av världen. I många låginkomstländer är rök från matlagning över öppen eld eller enkla spisar inomhus samt brist på rent dricksvatten och fungerande sanitet vanliga orsaker till svåra luftvägsinfektioner och tarmsjukdomar. I höginkomstländer handlar miljörelaterade hälsorisker oftare om trafikavgaser i täta stadsmiljöer, långvarigt buller och exponering för kemikalier i vardagsprodukter. Till detta kommer de sociala och ekonomiska faktorerna, där utbildning och inkomst har stor betydelse för hela livsloppet. Personer med trygg ekonomi och god tillgång till utbildning har i regel lättare att ta till sig hälsoinformation, upptäcka tidiga sjukdomssymtom hos sina barn och få tillgång till förebyggande vård innan lindriga besvär utvecklas till allvarliga tillstånd.\n\nNär länder genomgår ekonomisk och social utveckling förändras ofta hela sjukdomspanoramat i en process som kallas hälsotransition. I samhällen med låg levnadsstandard och begränsad infrastruktur dominerar infektionssjukdomar, bristsjukdomar och komplikationer kring graviditet och förlossning, vilket håller medellivslängden nere och drabbar särskilt barn och unga vuxna. När rent vatten, sanitet, vaccinationer, utbildning och sjukvård byggs ut minskar dödligheten i smittsamma sjukdomar kraftigt och människor lever betydligt längre. Samtidigt växer andra utmaningar fram: i takt med stillasittande arbeten, förändrade matvanor, tobaksbruk och en åldrande befolkning blir kroniska, icke-smittsamma sjukdomar som hjärt- och kärlsjukdomar, diabetes och cancer de främsta orsakerna till ohälsa. Många medelinkomstländer befinner sig mitt i denna omställning och möter därför en dubbel sjukdomsbörda där infektioner och välfärdssjukdomar existerar sida vid sida och ställer höga krav på vårdsystemen.\n\nTrots att klyftorna i hälsa mellan och inom länder fortfarande är stora visar utvecklingen under de senaste decennierna att målmedvetna insatser gör verklig skillnad. Enligt WHO:s sammanställning från 2024 har omfattande vaccinationsprogram mot sjukdomar som mässling och polio – där mässlingsvaccin stått för det enskilt största bidraget – räddat miljontals barnliv under de senaste femtio åren, och utbyggnaden av rent dricksvatten och bättre sanitet har trängt tillbaka kolera och svåra diarrésjukdomar i många regioner. Förebyggande arbete mot malaria med hjälp av impregnerade myggnät och förebyggande läkemedel samt förbättrad behandling av hiv har också bidragit till att medellivslängden har stigit i stora delar av världen. Tekniska framsteg inom diagnostik, såsom modern bilddiagnostik och snabbtester, samt nya läkemedel har samtidigt gett sjukvården bättre möjligheter att upptäcka och behandla sjukdomar innan de blir livshotande.\n\nSamtidigt bär globaliseringen med sig både möjligheter och nya spänningar för folkhälsan. På den positiva sidan gör internationellt samarbete och digital kommunikation att medicinsk kunskap, behandlingsmetoder och varningar vid sjukdomsutbrott kan spridas betydligt snabbare än förr mellan forskare och kliniker över hela världen. Ekonomisk utveckling och internationell handel har också bidragit till att lyfta många människor ur extrem fattigdom, vilket i sin tur ger bättre förutsättningar för näring, skolgång och tryggare bostäder. När fler barn får gå i skolan och fler familjer får regelbunden inkomst stärks också motståndskraften mot vardagliga sjukdomar.\n\nPå den negativa sidan riskerar globaliseringen att förstärka befintliga ojämlikheter om resurser, teknik och makt fördelas ojämnt mellan länder. Ett tydligt exempel är när utbildade läkare, barnmorskor och sjuksköterskor rekryteras från låginkomstländer till rikare länder med högre löner och bättre arbetsvillkor, vilket försvagar vårdsystemen i de länder där bristen på personal redan är som störst. Dessutom bidrar ökad industriproduktion och global konsumtion till klimatförändringar och miljöförstöring – såsom extremvärme, torka och översvämningar – som slår hårdast mot de befolkningar som har minst ekonomiska marginaler att skydda sin försörjning och hälsa.\n\nÄven inom enskilda länder märks hur globala förändringar påverkar olika grupper på olika sätt. När matpriser stiger på världsmarknaden eller när ekonomiska kriser slår mot sysselsättningen är det hushåll med små resurser som först tvingas dra ner på näringsrik mat och förebyggande hälsovård. Samtidigt visar erfarenheten från internationella hälsosatsningar att framsteg är möjliga när länder, forskare och civilsamhälle delar kunskap och investerar långsiktigt i grundläggande samhällsfunktioner. Ett välfungerande primärvårdssystem, tillgång till grundläggande läkemedel och tydlig hälsoinformation på flera språk gör stor skillnad för hur snabbt människor kan få hjälp.\n\nSammantaget visar utvecklingen inom global folkhälsa att människors hälsa aldrig kan förstås enbart som en medicinsk eller individuell fråga. Den formas i samspelet mellan biologiska förutsättningar, vardagliga levnadsvanor, miljö och samhällens ekonomiska och politiska strukturer. Att minska de globala hälsoklyftorna kräver därför både lokal kunskap och långsiktigt internationellt ansvar där vård, utbildning och rent vatten betraktas som grundläggande rättigheter för alla människor oavsett var de råkar vara födda.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_SCOPE_LEVELS",
+       "prompt": "Hur skiljer sig ett regionalt folkhälsoproblem från ett lokalt problem enligt textens inledning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Ett regionalt problem omfattar ett större geografiskt område, medan ett lokalt problem gäller ett avgränsat område som en enskild kommun"
+        },
+        {
+         "id": "b",
+         "text": "Ett regionalt problem drabbar alltid samtliga länder på jorden samtidigt, medan ett lokalt problem bara gäller en person"
+        },
+        {
+         "id": "c",
+         "text": "Ett regionalt problem handlar enbart om trafikolyckor, medan ett lokalt problem bara gäller ärftliga sjukdomar"
+        },
+        {
+         "id": "d",
+         "text": "Ett regionalt problem kräver aldrig någon vårdplanering, medan ett lokalt problem alltid styrs av FN"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_SCOPE_LEVELS",
+       "prompt": "Vilken resurs nämns i inledningen som exempel på något som kan förorenas vid ett lokalt hälsoproblem? Fyll i med ett ord från texten: (1p)\nDet kan handla om att _________________ förorenas i en enskild kommun.",
+       "points": 1,
+       "acceptedAnswers": [
+        "dricksvattnet"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_GLOBAL_DRIVERS",
+       "prompt": "Vad kännetecknar en global folkhälsobörda utöver att problemet förekommer i många länder samtidigt? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att det får allvarliga konsekvenser och påverkas av gränsöverskridande processer som handel, resor och migration"
+        },
+        {
+         "id": "b",
+         "text": "Att det enbart beror på lokala klimatförhållanden i en enda bergskedja"
+        },
+        {
+         "id": "c",
+         "text": "Att det aldrig påverkar icke-smittsamma sjukdomar eller läkemedelsanvändning"
+        },
+        {
+         "id": "d",
+         "text": "Att det alltid kan lösas helt av en enskild kommunal förvaltning utan utbyte med andra"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_GLOBAL_DRIVERS",
+       "prompt": "Vilket hot nämns i inledningen där bakterier utvecklar motståndskraft mot läkemedel och sprids via resande och livsmedelshandel? Fyll i med ett ord från texten: (1p)\nDet gäller bland annat _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "antibiotikaresistens"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Varför betonar inledningen behovet av gemensamma varningssystem och internationell samordning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Eftersom inget enskilt land kan skydda sin befolkning helt på egen hand när människor och varor rör sig över gränser"
+        },
+        {
+         "id": "b",
+         "text": "Eftersom nationella myndigheter helt har slutat ansvara för sjukvård inom sina egna länder"
+        },
+        {
+         "id": "c",
+         "text": "Eftersom smittsamma sjukdomar bara sprids i länder som saknar flygplatser och hamnar"
+        },
+        {
+         "id": "d",
+         "text": "Eftersom forskningsdata inte får delas mellan olika universitet och vårdorganisationer"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_ICEBERG_MEASUREMENT",
+       "prompt": "Vad syftar uttrycket 'den kliniska isbergseffekten' på i textens mittdel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att de sjukdomsfall som registreras i vården bara är en del av verkligheten medan mycket ohälsa förblir osynlig i statistiken"
+        },
+        {
+         "id": "b",
+         "text": "Att sjukhus i kalla klimatzoner har svårare att samla in patientdata än kliniker i varma länder"
+        },
+        {
+         "id": "c",
+         "text": "Att dödlighetsstatistik alltid är mindre tillförlitlig än muntliga rykten i en befolkning"
+        },
+        {
+         "id": "d",
+         "text": "Att enkäter om psykiskt välbefinnande helt har ersatt all medicinsk diagnosstatistik"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_ICEBERG_MEASUREMENT",
+       "prompt": "Vilken vetenskaplig disciplin beskrivs i början av mittdelen som ett centralt verktyg för att kartlägga hur sjukdomar fördelas i en befolkning? Fyll i med ett ord från texten: (1p)\nInom folkhälsovetenskapen utgör _________________ ett centralt verktyg.",
+       "points": 1,
+       "acceptedAnswers": [
+        "epidemiologin"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_DETERMINANTS",
+       "prompt": "Hur kan långvarig undernäring påverka ett barns immunförsvar enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Undernäring försvagar barnets immunförsvar och ökar risken att bli allvarligt sjukt i vanliga infektioner"
+        },
+        {
+         "id": "b",
+         "text": "God tillgång till näring gör att barnet aldrig behöver några vaccinationer under uppväxten"
+        },
+        {
+         "id": "c",
+         "text": "Ärftliga anlag avgör ensamma hur många skolor och vårdcentraler som byggs i regionen"
+        },
+        {
+         "id": "d",
+         "text": "Miljöfaktorer som luftföroreningar påverkar bara vuxna och aldrig barns motståndskraft"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_DETERMINANTS",
+       "prompt": "Vilka två sociala och ekonomiska faktorer lyfts fram i mittdelen som avgörande för möjligheten att ta till sig hälsoinformation och söka vård i tid? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Utbildning och inkomst"
+        },
+        {
+         "id": "b",
+         "text": "Bostadsortens höjd över havet och medeltemperatur"
+        },
+        {
+         "id": "c",
+         "text": "Antalet tv-kanaler och idrottsföreningar i kommunen"
+        },
+        {
+         "id": "d",
+         "text": "Vilket årtionde sjukhuset byggdes och hur många våningar det har"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_HEALTH_TRANSITION",
+       "prompt": "Vad innebär begreppet hälsotransition när ett land genomgår ekonomisk utveckling enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att de främsta orsakerna till ohälsa förskjuts från infektions- och bristsjukdomar mot kroniska, icke-smittsamma sjukdomar"
+        },
+        {
+         "id": "b",
+         "text": "Att alla smittsamma sjukdomar försvinner utan att några nya hälsoutmaningar uppstår"
+        },
+        {
+         "id": "c",
+         "text": "Att medellivslängden sjunker i takt med att sanitet och vaccinationer byggs ut"
+        },
+        {
+         "id": "d",
+         "text": "Att kroniska sjukdomar som diabetes och hjärt-kärlsjukdomar bara förekommer i låginkomstländer"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q011",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_HEALTH_TRANSITION",
+       "prompt": "Vilket begrepp används i slutet av mittdelen för att beskriva situationen i medelinkomstländer där infektioner och välfärdssjukdomar förekommer samtidigt? Fyll i med ett ord från texten: (1p)\nDessa länder möter en dubbel _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "sjukdomsbörda"
+       ]
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_PROGRESS_EXAMPLES",
+       "prompt": "Vilka konkreta insatser lyfts fram i slutdelen som exempel på framsteg som minskat dödligheten globalt? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Vaccinationsprogram, rent dricksvatten, bättre sanitet, myggnät mot malaria och behandling av hiv"
+        },
+        {
+         "id": "b",
+         "text": "Att man slutat använda diagnostiska verktyg och överlåtit all vård till frivilliga utan utbildning"
+        },
+        {
+         "id": "c",
+         "text": "Att alla länder infört identiska kostscheman och förbjudit internationella resor"
+        },
+        {
+         "id": "d",
+         "text": "Att klimatförändringarna helt har upphört i de mest utsatta regionerna"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_PROGRESS_EXAMPLES",
+       "prompt": "Vilken sjukdom nämns i slutdelen vid sidan av mässling som exempel på något vaccinationsprogram framgångsrikt bekämpat? Fyll i med ett ord från texten: (1p)\nVaccinationsprogram mot mässling och _________________ har räddat miljontals barnliv.",
+       "points": 1,
+       "acceptedAnswers": [
+        "polio"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_GLOBALIZATION_TENSION",
+       "prompt": "Vilket problem uppstår för låginkomstländer när utbildade läkare och sjuksköterskor rekryteras till rikare länder enligt slutdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Vårdsystemen försvagas i de länder där bristen på vårdpersonal redan är som störst"
+        },
+        {
+         "id": "b",
+         "text": "Det leder till att låginkomstländer får ett överskott på specialistläkare på landsbygden"
+        },
+        {
+         "id": "c",
+         "text": "Rikare länder slutar helt att utbilda egen vårdpersonal på sina universitet"
+        },
+        {
+         "id": "d",
+         "text": "Alla rekryterade läkare återvänder automatiskt efter två månader med ny utrustning"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_GLOBALIZATION_TENSION",
+       "prompt": "Vilken slutsats drar textens avslutande stycke om hur globala hälsoklyftor kan minskas? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att det krävs både lokal kunskap och långsiktigt internationellt ansvar där vård, utbildning och rent vatten ses som grundläggande rättigheter"
+        },
+        {
+         "id": "b",
+         "text": "Att hälsa i grunden enbart är en individuell fråga som inte påverkas av miljö eller samhällsstrukturer"
+        },
+        {
+         "id": "c",
+         "text": "Att tekniska framsteg inom läkemedel gör utbildning och sanitet överflödiga i framtiden"
+        },
+        {
+         "id": "d",
+         "text": "Att internationellt samarbete bör begränsas till akuta utbrott och inte omfatta förebyggande arbete"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Hur är artikeln som helhet uppbyggd från inledning till avslutning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den definierar globala hälsoproblem, förklarar mätmetoder och bestämningsfaktorer, och avslutar med framsteg samt globaliseringens möjligheter och spänningar"
+        },
+        {
+         "id": "b",
+         "text": "Den följer en enskild läkares arbetsdag från morgon till kväll på en svensk vårdcentral"
+        },
+        {
+         "id": "c",
+         "text": "Den argumenterar för att all internationell handel bör stoppas för att förhindra smittspridning"
+        },
+        {
+         "id": "d",
+         "text": "Den jämför två skönlitterära skildringar av pandemier under 1800-talet"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T002",
+     "blockId": "Block_2",
+     "title": "Social utsatthet, marginalisering och utanförskap",
+     "instructions": "Läs samhällstexten och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Sakprosa / Samhällstext",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Social utsatthet, marginalisering och utanförskap\" (bearbetad originaltext för SVA Nivå 1). Bakgrundsreferenser: Karlsson, L. B., Kuusela, K. & Rantakeisu, U. (red., 2013), Utsatthet, marginalisering och utanförskap (Studentlitteratur: Rantakeisu, Kuusela & Karlsson; Svedberg & Wollter; Starrin).",
+     "content": "I den svenska samhällsdebatten används ofta ord som utanförskap och social utsatthet för att beskriva grupper som hamnat vid sidan av samhällets gemenskap. Men vad innebär det egentligen att vara marginaliserad, och vilka krafter är det som gör att vissa människor får betydligt mindre inflytande över sina egna livsvillkor än andra? Inom samhällsvetenskapen beskrivs marginalisering inte som en tillfällig motgång, utan som en långvarig process där individer och grupper stegvis trängs undan från centrala arenor som arbetsmarknad, utbildning, bostadsmarknad och politiskt deltagande.\n\nFör att förstå varför marginalisering uppstår och lever kvar räcker det sällan att peka på en enda orsak. Forskare som studerar social utsatthet brukar i stället belysa hur flera olika dimensioner samverkar. Det handlar både om ekonomiska och geografiska strukturer i samhället och om hur sociala normer, jämförelser mellan människor och fördomar påverkar individens självbild och handlingsutrymme.\n\nGenom att skilja mellan sociokulturella, strukturella och relationella perspektiv blir det tydligare hur utanförskap formas – och varför ansvaret för att bryta det ofta blir föremål för diskussion i politiken och det offentliga samtalet. En sådan uppdelning hjälper också till att synliggöra varför lösningar som bara riktar in sig på en enskild faktor sällan räcker för att skapa varaktig förändring.\n\nEtt första perspektiv tar fasta på marginaliseringens sociokulturella och rumsliga dimension. Att tillhöra samhället handlar inte enbart om att ha en inkomst, utan också om att bli räknad som en fullvärdig medlem i gemenskapen. När bostadsområden präglas av segregation och fysiskt avstånd till arbetsplatser, service och mötesplatser förstärks det sociala avståndet till det övriga samhället. Människor som bor i områden med hög arbetslöshet och svagare resurser riskerar att mötas av schablonbilder och misstänksamhet utifrån sin adress eller bakgrund, vilket ytterligare försvårar möjligheterna att komma in på arbetsmarknaden och knyta nya kontakter. När vardagliga möten mellan olika grupper blir sällsynta växer också avståndet i förståelse mellan människor som lever i samma stad och borde dela samma offentliga rum.\n\nEtt andra perspektiv lyfter fram de strukturella förutsättningarna i ekonomin och välfärdssystemen. Arbetslöshet, otrygga anställningar, ökande inkomstskillnader och ojämlik tillgång till god utbildning och bostäder skapar ojämlika livschanser redan från unga år. När fattigdom och trångboddhet koncentreras till vissa stadsdelar samverkar bostadssegregation och ekonomisk ojämlikhet på ett sätt som gör det svårare för enskilda familjer att förbättra sin situation. Dessutom kan diskriminering på arbets- och bostadsmarknaden fungera som ett osynligt hinder som stänger ute personer med utländsk bakgrund även när de har rätt utbildning och kompetens. För den som gång på gång möter stängda dörrar blir det svårt att planera långsiktigt för sin egen och familjens framtid, och tilltron till att utbildning eller hårt arbete lönar sig riskerar att minska.\n\nEtt tredje perspektiv är det relationella, som sätter fokus på hur sociala jämförelser påverkar människors inre upplevelse av att höra till. I ett samhälle med hög allmän levnadsstandard handlar fattigdom ofta om relativ fattigdom – att inte ha råd att delta i det som omgivningen betraktar som en normal vardag, som att låta barnen vara med på fritidsaktiviteter, bjuda hem vänner eller köpa nödvändiga kläder. När en person ständigt påminns om att inte kunna leva upp till omgivningens förväntningar kan det väcka starka känslor av skam och stigma.\n\nBegreppet stigma beskriver hur en egenskap eller social position, som långvarig arbetslöshet eller beroende av ekonomiskt bistånd, stämplas som avvikande i samhällets ögon. Den som upplever sig bedömd och nedvärderad drar sig ofta undan sociala sammanhang för att slippa blickar och frågor. På så sätt uppstår en ond cirkel: den sociala isoleringen minskar nätverken och kontakterna som hade kunnat leda till ett arbete, samtidigt som långvarig stress och oro sliter på både den fysiska och den psykiska hälsan och försvårar vägen tillbaka in i samhällsgemenskapen.\n\nEn viktig fråga i samhällsdebatten är hur ansvaret för denna utsatthet fördelas mellan individen och samhället. I ett samhälle som starkt betonar individens eget ansvar och prestationer finns en tendens att tolka arbetslöshet eller fattigdom som ett tecken på personliga brister, såsom bristande ambition eller otillräcklig ansträngning. När sociala problem individualiseras på det sättet riskerar strukturella hinder som diskriminering, bostadsbrist och konjunkturnedgångar att hamna i skymundan. Den som redan befinner sig i en utsatt situation får då bära en dubbel börda: både de praktiska svårigheterna i vardagen och omgivningens föreställning om att situationen är självförvållad.\n\nSamtidigt pekar forskare på att marginalisering inte är ett fastlåst tillstånd utan en föränderlig process som påverkas av politiska beslut och gemensamma insatser. Genom satsningar på likvärdig skola, trygga bostadsområden, språk- och arbetsmarknadsstöd samt ett starkt socialt skyddsnät kan samhället motverka att tillfälliga motgångar växer till ett långvarigt utanförskap. Långsiktiga investeringar i utbildning, ungdomsverksamhet och lokala mötesplatser bidrar till att bygga tillit mellan olika grupper och stärka människors framtidstro i hela kommunen.\n\nLika viktigt är dock hur vi talar om och bemöter varandra i vardagen. Att bryta marginalisering kräver inte bara ekonomiska och bostadspolitiska reformer, utan också att samhällsklimatet utmanar fördomar och skam. Först när både de yttre strukturerna och de sociala attityderna förändras kan fler människor få reella möjligheter att delta på lika villkor i samhällslivet och bidra med sina erfarenheter och kunskaper.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_MARGINALIZATION_DEF",
+       "prompt": "Hur beskrivs marginalisering inom samhällsvetenskapen i textens första stycke? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Som en långvarig process där individer och grupper stegvis trängs undan från centrala samhällsarenor"
+        },
+        {
+         "id": "b",
+         "text": "Som en kortvarig motgång som alltid går över av sig själv inom några veckor"
+        },
+        {
+         "id": "c",
+         "text": "Som ett frivilligt val att avstå från arbete och utbildning under en period"
+        },
+        {
+         "id": "d",
+         "text": "Som ett tillstånd som enbart handlar om att bo långt från en stadskärna"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_MARGINALIZATION_DEF",
+       "prompt": "Vilket av de fyra samhällsområdena nämns i första stycket vid sidan av arbetsmarknad, utbildning och politiskt deltagande? Fyll i med ett ord från texten: (1p)\nDet handlar om arbetsmarknad, utbildning, _________________ och politiskt deltagande.",
+       "points": 1,
+       "acceptedAnswers": [
+        "bostadsmarknad"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_MULTI_DIMENSIONS",
+       "prompt": "Varför räcker det enligt inledningen sällan att peka på en enda orsak för att förklara social utsatthet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Eftersom ekonomiska och geografiska strukturer samverkar med sociala normer, jämförelser och fördomar"
+        },
+        {
+         "id": "b",
+         "text": "Eftersom forskare ännu inte har börjat studera hur olika stadsdelar hänger ihop"
+        },
+        {
+         "id": "c",
+         "text": "Eftersom social utsatthet bara beror på individers egna intressen och fritidsvanor"
+        },
+        {
+         "id": "d",
+         "text": "Eftersom politiska beslut aldrig påverkar livsvillkoren i olika stadsdelar"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_MULTI_DIMENSIONS",
+       "prompt": "Vilka tre perspektiv presenteras i slutet av inledningen som verktyg för att förstå hur de sociala klyftorna formas? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Sociokulturella, strukturella och relationella perspektiv"
+        },
+        {
+         "id": "b",
+         "text": "Biologiska, medicinska och tekniska perspektiv"
+        },
+        {
+         "id": "c",
+         "text": "Historiska, språkliga och juridiska perspektiv"
+        },
+        {
+         "id": "d",
+         "text": "Klimatmässiga, kulturella och religiösa perspektiv"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q005",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilket ord i inledningens andra stycke betecknar individens möjlighet att agera i vardagen? Fyll i med ett ord från texten: (1p)\nNormer och fördomar påverkar individens självbild och _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "handlingsutrymme"
+       ]
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_SPATIAL_SEGREGATION",
+       "prompt": "Hur kan ojämlika boendemönster förstärka den sociala marginaliseringen enligt textens mittdel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Genom att fysiskt avstånd till arbetsplatser och service kombineras med schablonbilder och misstänksamhet utifrån adress eller bakgrund"
+        },
+        {
+         "id": "b",
+         "text": "Genom att invånare i utsatta områden får betydligt högre löner än övriga invånare"
+        },
+        {
+         "id": "c",
+         "text": "Genom att kollektivtrafik och samhällsservice alltid byggs ut snabbast i områden med hög arbetslöshet"
+        },
+        {
+         "id": "d",
+         "text": "Genom att arbetsgivare enbart anställer personer som bor långt utanför stadskärnan"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_SPATIAL_SEGREGATION",
+       "prompt": "Vilket fenomen nämns tillsammans med fysiskt avstånd till arbetsplatser och service i första stycket av mittdelen? Fyll i med ett ord från texten: (1p)\nNär bostadsområden präglas av _________________ och fysiskt avstånd förstärks det sociala avståndet.",
+       "points": 1,
+       "acceptedAnswers": [
+        "segregation"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_STRUCTURAL_BARRIERS",
+       "prompt": "Vad lyfter det strukturella perspektivet i mittdelen fram som hinder i arbetslivet och boendet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att ekonomisk ojämlikhet, trångboddhet och diskriminering kan stänga ute personer trots rätt utbildning och kompetens"
+        },
+        {
+         "id": "b",
+         "text": "Att alla som har en gymnasieutbildning automatiskt får samma lön och bostadsstandard"
+        },
+        {
+         "id": "c",
+         "text": "Att inkomstskillnader och anställningsvillkor saknar betydelse för ungas livschanser"
+        },
+        {
+         "id": "d",
+         "text": "Att diskriminering bara förekommer i länder utan välfärdssystem"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_STRUCTURAL_BARRIERS",
+       "prompt": "Vad innebär 'relativ fattigdom' i det relationella perspektivet i textens mittdel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att inte ha råd att delta i det som omgivningen betraktar som en normal vardag"
+        },
+        {
+         "id": "b",
+         "text": "Att helt sakna tillgång till dricksvatten och tak över huvudet"
+        },
+        {
+         "id": "c",
+         "text": "Att tjäna mer än genomsnittet i kommunen men bo i en mindre lägenhet"
+        },
+        {
+         "id": "d",
+         "text": "Att frivilligt avstå från konsumtion för att spara pengar till resor"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_STIGMA_CYCLE",
+       "prompt": "Hur uppstår den 'onda cirkel' som beskrivs i slutet av mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Känslor av skam och nedvärdering gör att individen drar sig undan sociala sammanhang, vilket minskar kontakterna som kan leda till jobb"
+        },
+        {
+         "id": "b",
+         "text": "Ökat deltagande i föreningslivet leder till att individen förlorar sitt sociala skyddsnät"
+        },
+        {
+         "id": "c",
+         "text": "Arbetsgivare kontaktar främst personer som helt saknar vänner och nätverk"
+        },
+        {
+         "id": "d",
+         "text": "Långvarig arbetslöshet gör att omgivningen slutar ställa några förväntningar på levnadsstandard"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q011",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_STIGMA_CYCLE",
+       "prompt": "Vilket begrepp används i mittdelen för att beskriva att en social position stämplas som avvikande i samhällets ögon? Fyll i med ett ord från texten: (1p)\nBegreppet _________________ beskriver hur en belastande position stämplas som avvikande.",
+       "points": 1,
+       "acceptedAnswers": [
+        "stigma"
+       ]
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_INDIVIDUALIZATION",
+       "prompt": "Vad blir följden när arbetslöshet och fattigdom tolkas enbart som individuella brister enligt slutdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Strukturella hinder hamnar i skymundan och den utsatte får bära både vardagens svårigheter och omgivningens skuldbeläggande"
+        },
+        {
+         "id": "b",
+         "text": "Samhället ökar omedelbart resurserna till bostadsområden och vuxenutbildning"
+        },
+        {
+         "id": "c",
+         "text": "Den som är arbetslös slipper helt möta fördomar från sin omgivning"
+        },
+        {
+         "id": "d",
+         "text": "Konjunkturnedgångar och bostadsbrist upphör att påverka människors livsvillkor"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_INDIVIDUALIZATION",
+       "prompt": "Vilken typ av börda beskrivs den utsatte få bära i första stycket av slutdelen när problemen tolkas som självförvållade? Fyll i med ett ord från texten: (1p)\nDen utsatte får bära en _________________ börda.",
+       "points": 1,
+       "acceptedAnswers": [
+        "dubbel"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_BREAKING_EXCLUSION",
+       "prompt": "Vilka samhällsinsatser nämns i slutdelen för att motverka att tillfälliga motgångar blir långvariga? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Likvärdig skola, trygga bostadsområden, språk- och arbetsmarknadsstöd samt ett starkt socialt skyddsnät"
+        },
+        {
+         "id": "b",
+         "text": "Att flytta alla skolor och arbetsplatser till en enda central stadsdel"
+        },
+        {
+         "id": "c",
+         "text": "Att minska det ekonomiska stödet till familjer med låga inkomster"
+        },
+        {
+         "id": "d",
+         "text": "Att låta varje individ lösa bostads- och utbildningsfrågor utan offentligt stöd"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_BREAKING_EXCLUSION",
+       "prompt": "Vad krävs utöver ekonomiska och bostadspolitiska reformer för att bryta marginalisering enligt textens sista stycke? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att samhällsklimatet och de sociala attityderna förändras så att fördomar och skam utmanas"
+        },
+        {
+         "id": "b",
+         "text": "Att alla medborgare har exakt samma yrke och bostadsstorlek"
+        },
+        {
+         "id": "c",
+         "text": "Att man slutar diskutera ojämlikhet i medier och utbildningar"
+        },
+        {
+         "id": "d",
+         "text": "Att ekonomiska reformer genomförs utan någon kontakt med invånarna"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad är textens övergripande budskap som helhet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att marginalisering skapas i samspelet mellan samhällsstrukturer och sociala attityder, och därför kräver både politiska insatser och förändrat bemötande"
+        },
+        {
+         "id": "b",
+         "text": "Att social utsatthet beror på en enda ekonomisk faktor som lätt kan lösas utan att ändra attityder"
+        },
+        {
+         "id": "c",
+         "text": "Att ojämlikt boende och skamkänslor inte har något samband med psykisk eller fysisk hälsa"
+        },
+        {
+         "id": "d",
+         "text": "Att individer själva bär hela ansvaret för hur arbetsmarknaden utvecklas under en lågkonjunktur"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T003",
+     "blockId": "Block_3",
+     "title": "Språkets sociala och ekonomiska makt",
+     "instructions": "Läs texten och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Sakprosa / Språkvetenskaplig artikel",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Språkets sociala och ekonomiska makt\" (bearbetad originaltext för SVA Nivå 1). Bakgrundsreferenser: Bel Habib, I. (2012), \"Fler språk ger klirr i kassan\", Språktidningen 7/12; Bellander, T. (2010), Ungdomars dagliga interaktion (Uppsala universitet); Kotsinas, U.-B. (2003), \"Språkets uppkomlingar\", Språkvård 3/2003; Institutet för språk och folkminnen (Isof), Språken i Sverige.",
+     "content": "Språket är vårt främsta redskap för att tänka, samarbeta och göra oss förstådda i vardagen. Men språket är aldrig bara ett neutralt verktyg för att överföra information från en person till en annan. Genom hur vi talar, skriver och växlar mellan olika uttryckssätt visar vi vilka vi är, vilka sammanhang vi hör hemma i och vilket inflytande vi kan utöva. Språk och språklig variation hänger därför tätt samman med olika former av makt i samhället.\n\nEn första dimension är språkets ekonomiska makt i en globaliserad värld. I Sverige talas många olika språk vid sidan av svenskan, och många invånare har goda kunskaper i engelska. Ändå används engelska ofta som enda internationella affärsspråk i många företag. Språkforskare som studerat språkekonomi har pekat på att bredare språkkunskaper i exempelvis tyska, franska, spanska eller andra handelsspråk kan stärka både enskilda personers karriärmöjligheter och företags förmåga att bygga förtroende och nå nya kunder utomlands. Den som behärskar flera språk får därmed en konkret fördel på arbetsmarknaden.\n\nEn andra dimension är den sociala makt som uttrycks i vardagliga samtal och digitala miljöer. Unga människor använder ofta ett kreativt chattspråk med förkortningar, emojis och slangord för att visa samhörighet med sin egen åldersgrupp och markera avstånd till vuxenvärldens mer formella stil. Inom den egna kamratkretsen kan ett visst slanguttryck ge hög status och signalera att man hänger med, även om samma ord kan uppfattas som olämpligt eller stigmatiserat i en arbetsintervju eller i en myndighetskontakt.\n\nSamtidigt visar språkhistorien att språk ständigt förändras när nya ord lånas in, omformas och ibland smälter in i det allmänna språkbruket. Att förstå hur olika språkliga register fungerar innebär därför inte att man måste överge sitt eget vardagsspråk. Tvärtom ger språklig medvetenhet individen makt att medvetet anpassa sitt uttryckssätt efter situation, syfte och mottagare – och på så sätt ta plats både i sociala gemenskaper och i studie- och arbetslivet.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_LANGUAGE_NOT_NEUTRAL",
+       "prompt": "Vad framhåller inledningen om språkets roll utöver att överföra information mellan människor? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att språket visar vilka vi är, vilka sammanhang vi hör hemma i och vilken roll vi kan ta"
+        },
+        {
+         "id": "b",
+         "text": "Att språket fungerar exakt likadant oavsett vem som talar eller lyssnar"
+        },
+        {
+         "id": "c",
+         "text": "Att språklig variation bara förekommer i skönlitterära böcker och inte i vardagen"
+        },
+        {
+         "id": "d",
+         "text": "Att ordval saknar betydelse för hur vi uppfattas av andra i samhället"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_LANGUAGE_NOT_NEUTRAL",
+       "prompt": "Vilket ord i inledningen betecknar den påverkan eller tyngd en talare kan utöva genom språket? Fyll i med ett ord från texten: (1p)\nVi visar vilka sammanhang vi hör hemma i och vilket _________________ vi kan utöva.",
+       "points": 1,
+       "acceptedAnswers": [
+        "inflytande"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_EVERYDAY_USE",
+       "prompt": "Vilka tre grundläggande funktioner nämns i textens allra första mening om vad språket hjälper oss att göra i vardagen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att tänka, samarbeta och göra oss förstådda"
+        },
+        {
+         "id": "b",
+         "text": "Att räkna, resa och handla på internet"
+        },
+        {
+         "id": "c",
+         "text": "Att sjunga, måla och skriva poesi"
+        },
+        {
+         "id": "d",
+         "text": "Att översätta lagtexter, undervisa och forska"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_EVERYDAY_USE",
+       "prompt": "Vilket adjektiv används i inledningen för att förklara varför språket inte bara är ett redskap för informationsöverföring? Fyll i med ett ord från texten: (1p)\nSpråket är aldrig bara ett _________________ verktyg.",
+       "points": 1,
+       "acceptedAnswers": [
+        "neutralt"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad antyder inledningen om hur en talare kan påverka sin ställning i olika situationer? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Genom att växla mellan olika uttryckssätt beroende på sammanhang"
+        },
+        {
+         "id": "b",
+         "text": "Genom att alltid använda samma tonfall i varje samtal"
+        },
+        {
+         "id": "c",
+         "text": "Genom att undvika att lära sig nya uttryck i vuxen ålder"
+        },
+        {
+         "id": "d",
+         "text": "Genom att enbart kommunicera skriftligt i stället för muntligt"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_ECONOMIC_POWER",
+       "prompt": "Vilken begränsning hos många svenska företag pekar språkforskare på i mittdelens första stycke? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att de ofta använder ett enda internationellt affärsspråk trots att många fler språk talas i Sverige"
+        },
+        {
+         "id": "b",
+         "text": "Att de helt saknar anställda som kan kommunicera på främmande språk med utländska kunder"
+        },
+        {
+         "id": "c",
+         "text": "Att de enbart anställer personer som talar minst fyra olika europeiska språk flytande"
+        },
+        {
+         "id": "d",
+         "text": "Att de har slutat exportera varor till länder utanför Norden"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_ECONOMIC_POWER",
+       "prompt": "Vilket språk nämns i mittdelen som det språk många företag använder som enda internationella affärsspråk? Fyll i med ett ord från texten: (1p)\nOfta används _________________ som enda internationella affärsspråk.",
+       "points": 1,
+       "acceptedAnswers": [
+        "engelska"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_MULTILINGUAL_ADVANTAGE",
+       "prompt": "Hur kan kunskaper i fler handelsspråk gynna både individer och företag enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De ger individen fördelar på arbetsmarknaden och hjälper företag att bygga förtroende och nå nya kunder utomlands"
+        },
+        {
+         "id": "b",
+         "text": "De gör att företag slipper anpassa sina produkter efter lokala regler i andra länder"
+        },
+        {
+         "id": "c",
+         "text": "De ersätter behovet av yrkeskunskaper och samarbete inom företaget"
+        },
+        {
+         "id": "d",
+         "text": "De innebär att svenskan slutar användas på arbetsplatser i Sverige"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_MULTILINGUAL_ADVANTAGE",
+       "prompt": "Hur kan ett och samma slanguttryck fungera på olika sätt beroende på sammanhang enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det kan ge hög status i kamratkretsen men uppfattas som olämpligt i en arbetsintervju eller myndighetskontakt"
+        },
+        {
+         "id": "b",
+         "text": "Det används alltid i formella myndighetsbeslut men undviks helt i samtal mellan unga"
+        },
+        {
+         "id": "c",
+         "text": "Det har exakt samma värde och betydelse oavsett om man talar med vänner eller en arbetsgivare"
+        },
+        {
+         "id": "d",
+         "text": "Det gör att internationella företag slutar använda främmande affärsspråk i kundkontakter"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_SOCIAL_POWER_YOUTH",
+       "prompt": "Varför använder unga människor ofta förkortningar, emojis och vardagliga grupputtryck i digitala miljöer enligt mittdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "För att visa samhörighet med sin egen åldersgrupp och markera avstånd till vuxenvärldens mer formella stil"
+        },
+        {
+         "id": "b",
+         "text": "För att de inte känner till hur man skriver fullständiga meningar på svenska"
+        },
+        {
+         "id": "c",
+         "text": "För att myndigheter kräver att all digital kommunikation ska innehålla emojis"
+        },
+        {
+         "id": "d",
+         "text": "För att ungdomliga uttryck alltid ger högre status vid formella anställningsintervjuer"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q011",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_SOCIAL_POWER_YOUTH",
+       "prompt": "Vilken typ av ord nämns i mittdelen vid sidan av förkortningar och emojis som något som kan ge hög status i kamratkretsen? Fyll i med ett ord från texten: (1p)\nUnga använder ofta förkortningar, emojis och _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "slangord"
+       ]
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_LANGUAGE_CHANGE",
+       "prompt": "Vad visar språkhistorien om hur språk utvecklas över tid enligt slutdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att språk ständigt förändras när nya ord lånas in, omformas och ibland blir en del av det allmänna språkbruket"
+        },
+        {
+         "id": "b",
+         "text": "Att nya uttryck alltid försvinner inom ett år utan att påverka språket"
+        },
+        {
+         "id": "c",
+         "text": "Att språket bara förändras när riksdagen fattar beslut om nya ordböcker"
+        },
+        {
+         "id": "d",
+         "text": "Att lånord från andra språk aldrig kan smälta in i svenskan"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_LANGUAGE_CHANGE",
+       "prompt": "Vilken egenskap lyfts fram i slutdelen som det som ger individen förmåga att anpassa sitt uttryckssätt efter situationen? Fyll i med ett ord från texten: (1p)\nSpråklig _________________ ger individen möjlighet att anpassa sitt uttryckssätt.",
+       "points": 1,
+       "acceptedAnswers": [
+        "medvetenhet"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_REGISTER_AWARENESS",
+       "prompt": "Innebär språklig anpassning att man måste överge sitt eget vardagsspråk enligt slutdelen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Nej, man behåller sitt vardagsspråk men kan medvetet välja register utifrån situation, syfte och mottagare"
+        },
+        {
+         "id": "b",
+         "text": "Ja, den som vill lyckas i arbetslivet måste helt sluta använda vardagliga uttryck även privat"
+        },
+        {
+         "id": "c",
+         "text": "Ja, eftersom olika språkliga register inte går att kombinera hos en och samma talare"
+        },
+        {
+         "id": "d",
+         "text": "Nej, eftersom formellt och informellt språk i dag är helt identiska i alla sammanhang"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_REGISTER_AWARENESS",
+       "prompt": "Vilka tre faktorer avgör hur man bör anpassa sitt uttryckssätt enligt textens avslutning? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Situation, syfte och mottagare"
+        },
+        {
+         "id": "b",
+         "text": "Ålder, bostadsort och inkomst"
+        },
+        {
+         "id": "c",
+         "text": "Tidpunkt på dygnet, väder och resväg"
+        },
+        {
+         "id": "d",
+         "text": "Antal sidor, typsnitt och papperskvalitet"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad är textens övergripande slutsats som helhet? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att flerspråkighet och förmågan att växla mellan olika språkliga stilar ger både social och ekonomisk handlingskraft"
+        },
+        {
+         "id": "b",
+         "text": "Att ett enda internationellt språk bör ersätta alla andra i både skola och näringsliv"
+        },
+        {
+         "id": "c",
+         "text": "Att ungdomars chattspråk är ett hot mot svenskans överlevnad som skriftspråk"
+        },
+        {
+         "id": "d",
+         "text": "Att endast personer med akademisk utbildning kan använda språket för att påverka sin omgivning"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Level1_Reading_P001-P003.xlsx"
+}

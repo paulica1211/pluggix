@@ -1,0 +1,361 @@
+{
+ "subject": "sva",
+ "level": "gy25_level_2",
+ "skill": "speaking",
+ "schemaVersion": "v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "Fullbokat – men varför står stolar tomma?",
+   "taskType": "presentation",
+   "instruction": {
+    "title": "Fullbokat – men varför står stolar tomma?",
+    "content": "Uppgift\nHåll ett utredande anförande på cirka 4–5 minuter på ett möte med volontärer som driver en gratis nybörjarworkshop i foto på en mötesplats.\nVolontärerna har inte läst bokningsanteckningen eller meddelandena i Material A och B. De vill förstå varför ett fullbokat tillfälle ändå hade tomma stolar.\n\nFörklara först hur det kan finnas tomma stolar trots att alla platser är bokade när workshopen börjar. Använd sedan bokningsanteckningen och de två meddelandena för att undersöka vad som hände just den kvällen. Runda av med en slutsats som underlaget faktiskt ger stöd för, och lyft fram en sak som arrangörerna skulle behöva ta reda på för att förstå de tomma stolarna bättre.\n\nDu väljer själv upplägg och slutsats. Håll fokus på att förklara vad som hände vid just det här tillfället – du behöver inga externa källor och inga andra siffror än dem som finns i materialen.\n\n1. Förbered dig\n• Läs Material A och Material B.\n• Skriv några stödord på papper eller i mobilen.\n• Bestäm hur du ska förklara siffrorna så att någon som hör dem för första gången lätt hänger med.\n\n2. Öva högt\n• Lägg undan materialen. Öva högt med stödorden som hjälp, som om du talade inför volontärerna.\n• Sikta på cirka 4–5 minuter.\n• Övningen fungerar helt på egen hand och offline – du behöver ingen mikrofon, inspelning eller uppladdning.\n• Om någon lyssnar, fråga efteråt: ”Vad vet vi fortfarande inte efter att ha hört ditt anförande?”\n\n3. Finslipa och prova igen\n• Öppna självgranskningen och gör omtagningen: Välj en mening där du berättar vad ett av meddelandena förklarar. Säg den igen så att lyssnaren hör vem uppgiften kommer från och vad du kan dra för slutsats av den.\n• Jämför sedan med det kommenterade exemplet."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Bokningsanteckning – Nybörjarworkshop i foto (Fiktivt Pluggix-exempel)",
+     "content": "Tillfälle: Torsdag 14 november, kl. 18.00–20.00 (kostnadsfri workshop på mötesplatsen).\nBokningsläge vid start kl. 18.00: Samtliga 20 platser var bokade.\nNärvaro under kvällen: Av de 20 bokade deltagarna kom 13 personer.\nFrånvaro: 7 av de bokade deltagarna uteblev.",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix booking note (community-centre beginner photography workshop) written for SVA Gy25 Level 2 Speaking P001 (2026)."
+    },
+    {
+     "id": "S002",
+     "mediaType": "text",
+     "title": "Material B: Två meddelanden efter workshopen (Fiktivt Pluggix-exempel)",
+     "content": "Sju personer uteblev. Efter workshopen fick arrangörerna meddelanden från två av dem. Här är deras meddelanden.\n\nMeddelande 1 (skickat fredag förmiddag)\n”Hej! Ber verkligen om ursäkt för att jag inte dök upp på fotoworkshopen i går kväll. Jag såg för sent att mitt arbetspass på restaurangen hade ändrats, så jag kunde inte komma. Hoppas ni hade en bra kväll ändå!”\n\nMeddelande 2 (skickat torsdag kväll kl. 20.45)\n”Hej, jag hade bokat plats i kväll men visste redan i onsdags att jag inte skulle kunna komma. Jag öppnade bokningsbekräftelsen i mejlen för att avboka så att någon annan kunde få platsen, men jag hittade inte hur man gjorde. Tråkigt att stolen blev tom.”",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix follow-up messages from two absent workshop participants written for SVA Gy25 Level 2 Speaking P001 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter första försöket",
+    "intro": "Gå igenom punkterna nedan när du har övat ditt anförande högt en gång.\nBocka av det som fungerade bra, gör omtagningen av en källhänvisning högt och öppna sedan det kommenterade exemplet för att jämföra.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Förklarade du tidigt hur det kan finnas tomma stolar trots att alla platser var bokade, så att volontärer som inte har sett materialen direkt hänger med?"
+     },
+     {
+      "id": "C002",
+      "label": "Presenterade du siffrorna ur bokningsanteckningen tydligt en gång utan att upprepa dem i onödan?"
+     },
+     {
+      "id": "C003",
+      "label": "Använde du båda meddelandena i Material B och gjorde det tydligt hur de skiljer sig åt i vad de faktiskt förklarar?"
+     },
+     {
+      "id": "C004",
+      "label": "Märker lyssnaren skillnad på vad deltagarna själva skriver och vad som fortfarande är okänt – till exempel om de övriga fem eller om själva bekräftelsemejlet?"
+     },
+     {
+      "id": "C005",
+      "label": "Omtagning (källhänvisning i tal): Välj en mening där du berättar vad ett av meddelandena förklarar. Säg den igen så att lyssnaren hör vem uppgiften kommer från och vad du kan dra för slutsats av den."
+     },
+     {
+      "id": "C006",
+      "label": "Landade du i en slutsats som underlaget faktiskt ger stöd för, utan att dra för stora växlar på två meddelanden?"
+     },
+     {
+      "id": "C007",
+      "label": "Lyfte du fram en konkret sak som arrangörerna behöver ta reda på härnäst och förklarade vad svaret skulle hjälpa dem att förstå? (Med lyssnare: stämde svaret på ”Vad vet vi fortfarande inte efter att ha hört ditt anförande?” med din egen bild?)"
+     },
+     {
+      "id": "C008",
+      "label": "Talade du fritt utifrån dina stödord i ett lugnt tempo runt 4–5 minuter, med tydliga övergångar mellan fakta, tolkning och slutsats?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempel: Fullbokat – men varför står stolar tomma?",
+    "content": "Exempel på utredande anförande (transkript)\n\nHej allihopa. Tänk er att ni står vid dörren till mötesplatsen på torsdagskvällen. På bokningslistan finns det inte en enda ledig plats till fotoworkshopen. Ändå ser ni tomma stolar när ni tittar in i rummet. I dag vill jag gå igenom vad bokningsanteckningen och två meddelanden efteråt faktiskt kan säga oss om varför det blev så – och lika viktigt, vad vi fortfarande inte vet.\n\nLåt oss börja med själva bilden av kvällen. Enligt bokningsanteckningen var alla tjugo platser bokade när workshopen startade klockan sex. Under kvällen var det tretton personer som kom. Det betyder att sju personer som hade en plats aldrig dök upp. Det i sig kan låta enkelt, men siffrorna berättar bara att stolarna var tomma – inte varför.\n\nFör att komma lite närmare en förklaring har vi två meddelanden från personer som hörde av sig efteråt. Och de två svaren pekar åt olika håll. En deltagare skriver att jobbet kom emellan. I meddelandet som kom på fredagen står det att ett arbetspass på restaurangen hade ändrats. Deltagaren såg det för sent för att kunna komma till workshopen. Vi vet alltså när personen upptäckte ändringen i förhållande till sina planer, men ingenting om när själva schemat ändrades.\n\nDet andra meddelandet beskriver en helt annan situation. En annan visste redan på onsdagen att det inte skulle gå att komma. Varför får vi inte veta. Det vi får veta är att deltagaren försökte avboka men inte hittade hur man gjorde i mejlet. Tänk er att vi hade frågat deltagaren två saker: ”Varför kunde du inte komma?” och ”Vad hände när du försökte lämna tillbaka din plats?” Det är den andra frågan som meddelandet ger oss ett svar på. Det visar att just den här personen inte hittade någon avbokningsmöjlighet i bokningsbekräftelsen. Men utifrån det här enda meddelandet vet vi ännu inte om instruktionen helt saknas i mejlet, eller om den finns där men är svår att upptäcka. Vi vet inte heller om någon annan säkert hade hunnit ta platsen ifall avbokningen hade gått igenom.\n\nSedan kommer den kanske viktigaste begränsningen i vårt underlag. De här två meddelandena gäller bara två av de sju personer som uteblev. De övriga fem har inte hört av sig. Vi har ingen uppgift om vad som hindrade dem från att komma eller om någon av dem försökte avboka. Därför skulle det bli fel att peka ut en enda orsak till alla tomma platser.\n\nVad kan vi då säga till den som undrar varför det såg fullt ut på listan? I ett fall vet vi varför deltagaren uteblev. I ett annat vet vi varför en person som ville lämna tillbaka sin plats ändå stod kvar på listan. Det är två olika pusselbitar. Hur vanligt något av det här var den kvällen kan vi inte avgöra.\n\nJag skulle börja med en fråga som ni faktiskt kan undersöka: Vilka besked om avbokning fick deltagarna i mejlet inför just den här workshopen? Ta fram det mejl som skickades ut och läs det som om ni själva hade blivit tvungna att lämna återbud. Då ser ni vilken hjälp deltagaren kunde få av mejlet. Även om ni hittar en tydlig instruktion där har ni fortfarande bara ett meddelande från någon som försökte använda den. Det är en bra utgångspunkt för att granska informationen inför nästa workshop. Varför de övriga stolarna stod tomma är fortfarande en öppen fråga. Tack för att ni lyssnade.\n\n---\n\nExempel på stödordskort (till modellpresentationen)\n• Inledning: fullbokat på mötesplatsen, ändå tomma stolar – vad vet vi / vad vet vi inte?\n• Bokningsanteckning: 20 bokade kl. 18.00 – 13 kom – 7 borta (siffror förklarar inte varför)\n• Meddelande 1: restaurangpass ändrat, såg ändringen för sent\n• Meddelande 2: visste redan onsdag (okänt varför) – hittade inte hur man avbokar i mejlet\n• Försiktighet: oklart om länk saknas/är dold + oklart om någon annan hade tagit platsen\n• Kunskapslucka: 5 av 7 har inte hört av sig – deras skäl är okända\n• Slutsats + nästa fråga: frånvaro och avbokning – granska mejlet från just den kvällen",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "I dag vill jag gå igenom vad bokningsanteckningen och två meddelanden efteråt faktiskt kan säga oss om varför det blev så – och lika viktigt, vad vi fortfarande inte vet.",
+      "label": "Sätter en utredande ram från start",
+      "explanation": "Talaren talar direkt om för volontärerna vad anförandet ska undersöka och förbereder dem på att materialet också har luckor."
+     },
+     {
+      "id": "A002",
+      "anchor": "Det i sig kan låta enkelt, men siffrorna berättar bara att stolarna var tomma – inte varför.",
+      "label": "Går vidare från siffror till förklaring",
+      "explanation": "Efter att ha redovisat talen en enda gång markerar talaren tydligt att siffrorna i sig inte räcker, vilket skapar en naturlig brygga till meddelandena."
+     },
+     {
+      "id": "A003",
+      "anchor": "En deltagare skriver att jobbet kom emellan.",
+      "label": "Visar vem uppgiften kommer från",
+      "explanation": "Med en kort och tydlig referatmarkör (”En deltagare skriver att”) hör lyssnaren direkt att förklaringen bygger på ett av meddelandena och inte på talarens egen gissning."
+     },
+     {
+      "id": "A004",
+      "anchor": "En annan visste redan på onsdagen att det inte skulle gå att komma. Varför får vi inte veta. Det vi får veta är att deltagaren försökte avboka men inte hittade hur man gjorde i mejlet.",
+      "label": "Skiljer tydligt på vad källan säger och utelämnar",
+      "explanation": "Korta, talnära meningar gör det lätt att höra gränsen mellan känt och okänt. Som framförandeförslag kan talaren göra en kort paus efter ”Varför får vi inte veta.” för att låta poängen landa."
+     },
+     {
+      "id": "A005",
+      "anchor": "Men utifrån det här enda meddelandet vet vi ännu inte om instruktionen helt saknas i mejlet, eller om den finns där men är svår att upptäcka.",
+      "label": "Undviker att övertolka en enskild upplevelse",
+      "explanation": "Talaren håller öppet vad som faktiskt stod i bekräftelsemejlet och visar hur en utredande talare prövar alternativa förklaringar i stället för att slå fast ett tekniskt fel."
+     },
+     {
+      "id": "A006",
+      "anchor": "De övriga fem har inte hört av sig. Vi har ingen uppgift om vad som hindrade dem från att komma eller om någon av dem försökte avboka.",
+      "label": "Tydliggör kunskapsluckan i underlaget",
+      "explanation": "Genom att lyfta fram de fem tysta deltagarna motiverar talaren varför det vore fel att generalisera utifrån bara två svar."
+     },
+     {
+      "id": "A007",
+      "anchor": "I ett fall vet vi varför deltagaren uteblev. I ett annat vet vi varför en person som ville lämna tillbaka sin plats ändå stod kvar på listan.",
+      "label": "Drar en avgränsad slutsats med stöd i källorna",
+      "explanation": "Talaren sammanfattar vad varje meddelande förklarar och avgränsar varje uppgift till en person."
+     },
+     {
+      "id": "A008",
+      "anchor": "Ta fram det mejl som skickades ut och läs det som om ni själva hade blivit tvungna att lämna återbud. Då ser ni vilken hjälp deltagaren kunde få av mejlet.",
+      "label": "Förklarar nyttan med nästa fråga för publiken",
+      "explanation": "Talaren föreslår en konkret kontroll och förklarar vad den kan visa om informationen som deltagarna fick."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P002",
+   "title": "Ska poetens ord stå kvar på väggen?",
+   "taskType": "presentation",
+   "instruction": {
+    "title": "Ska poetens ord stå kvar på väggen?",
+    "content": "Uppgift\nHåll ett argumenterande anförande på cirka 4–5 minuter inför kommunens kulturutskott. Utskottet har bjudit in kommuninvånare att yttra sig innan utskottet fattar beslut om vad som ska målas på väggen i gångtunneln efter renoveringen (se Material A och B).\n\nUtskottet känner redan till de två alternativen, så en kort påminnelse räcker innan du kommer till din sak. Rekommendera ett av alternativen, använd en relevant detalj ur materialet, utveckla dina egna skäl och bemöt en invändning som någon i utskottet skulle kunna ta upp. Du får gärna bygga vidare på någon av rösterna i Material B eller lyfta ett eget argument. Du väljer själv inledning, ordning och avslutning – tala till lyssnare som fortfarande går att övertyga.\n\n1. Förbered dig\n• Läs Material A och Material B.\n• Bestäm vilket alternativ du rekommenderar och vilka skäl som väger tyngst för dig.\n• Ställ dig frågan: Vilken invändning skulle kunna få någon i utskottet att tveka inför ditt förslag?\n• Skriv några stödord på papper eller i mobilen.\n\n2. Öva högt\n• Lägg undan texterna. Öva högt i cirka 4–5 minuter med stödorden som hjälp, som om du talade inför utskottet.\n• Övningen fungerar helt på egen hand – du behöver ingen mikrofon, inspelning eller uppladdning.\n• Valfritt med en lyssnare: Fråga efteråt: Vilken invändning hörde du, och hur uppfattade du mitt svar?\n\n3. Finslipa och prova igen\n• Öppna självgranskningen och gör en riktad omtagning: Säg invändningen högt så att någon som tycker så skulle känna igen sitt argument. Svara sedan med dina egna ord. Vad väger tyngst för dig just här, och varför?\n• Jämför sedan med det kommenterade exemplet."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Kungörelse – väggen i gångtunneln efter renoveringen (Fiktivt Pluggix-exempel)",
+     "content": "I femton år har en dikt av en lokal poet funnits målad på betongväggen i den centrala gångtunneln. Under vårens renovering måste väggen blästras och lagas, vilket innebär att den gamla målningen försvinner.\n\nEfter renoveringen har kommunens kulturutskott budget för ett av två alternativ på samma vägg:\n• Alternativ 1: Måla upp den befintliga dikten på nytt.\n• Alternativ 2: Ge en lokal konstnär eller författare i uppdrag att skapa ett nytt verk för väggen.\n\nBåda alternativen ryms inom samma budget. Beslutet är ännu öppet, och utskottet vill höra hur invånarna ser på vad just den här platsen ska erbjuda.",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix municipal notice (pedestrian underpass wall decision) written for SVA Gy25 Level 2 Speaking P002 (2026)."
+    },
+    {
+     "id": "S002",
+     "mediaType": "text",
+     "title": "Material B: Två röster inför mötet (Fiktivt Pluggix-exempel)",
+     "content": "Röst 1 – Nabila, bosatt i området\n”Jag har gått genom den där tunneln sedan jag var sju år. Jag minns fortfarande hur pappa stannade med mig en höstmorgon och hjälpte mig att ljuda den längsta raden i dikten på väg till skolan. För många av oss är väggen inte bara färg på betong, utan en del av hur kvarteret känns igen. Om dikten försvinner tappar platsen något som binder ihop olika generationer.”\n\nRöst 2 – Tomas, medarrangör för lokala poesikvällar\n”Jag har hjälpt till att ordna poesikvällar på biblioteket i flera år, och det är nästan alltid samma tjugo personer som dyker upp. Den som går genom tunneln på väg till jobbet behöver varken känna till våra poesikvällar eller boka in en kväll för att upptäcka det som finns på väggen. När väggen ändå måste göras om har vi en sällsynt chans att låta en ny lokal röst möta dem som går förbi.”",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix resident comments (Nabila and Tomas) written for SVA Gy25 Level 2 Speaking P002 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter första försöket",
+    "intro": "Gå igenom punkterna nedan när du har övat ditt anförande högt en gång.\nBocka av det som fungerade bra, gör omtagningen av invändningen och ditt svar högt och öppna sedan det kommenterade exemplet för att jämföra.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Hör en ledamot i kulturutskottet tydligt vilket alternativ du rekommenderar, och använder du minst en konkret detalj ur Material A eller B för att stödja dina skäl?"
+     },
+     {
+      "id": "C002",
+      "label": "Höll du påminnelsen om själva beslutet kort så att du snabbt kom in på dina egna argument för lyssnare som redan känner till de två alternativen?"
+     },
+     {
+      "id": "C003",
+      "label": "Utvecklade du dina egna skäl för vad just den här väggen i gångtunneln bör erbjuda, utan att bara återberätta rösterna i Material B?"
+     },
+     {
+      "id": "C004",
+      "label": "Om du hänvisade till Nabila, Tomas eller kungörelsen, hör lyssnaren tydligt vem uppgiften eller erfarenheten kommer från?"
+     },
+     {
+      "id": "C005",
+      "label": "Tog du upp en invändning som någon i utskottet skulle kunna känna igen sig i, i stället för att göra motståndarsidan lätt att avfärda?"
+     },
+     {
+      "id": "C006",
+      "label": "Omtagning (invändning och svar): Säg invändningen högt så att någon som tycker så skulle känna igen sitt argument. Svara sedan med dina egna ord. Vad väger tyngst för dig just här, och varför?"
+     },
+     {
+      "id": "C007",
+      "label": "Hade du en saklig och övertygande ton som passar inför ett utskott som fortfarande kan påverkas? (Med lyssnare: stämde svaret på ”Vilken invändning hörde du, och hur uppfattade du mitt svar?” med det du ville få fram?)"
+     },
+     {
+      "id": "C008",
+      "label": "Talade du fritt utifrån dina stödord i cirka 4–5 minuter med tydliga övergångar mellan dina skäl, invändningen och avslutningen?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempel: Ska poetens ord stå kvar på väggen?",
+    "content": "Exempel på argumenterande anförande (transkript)\n\nHej och tack för att jag får tala inför utskottet i dag. Ni ska snart besluta vad som ska målas på väggen i den centrala gångtunneln efter vårens renovering, och jag vill i dag rekommendera alternativ två: att ge en annan lokal konstnär eller författare uppdraget.\n\nFörst vill jag säga något som gäller båda förslagen. Oavsett vilket av de två alternativen ni väljer kommer väggen att nå människor som går förbi på väg någonstans. Det är just det som gör beslutet om den här väggen så viktigt. En målning i en gångtunnel möter människor som är på väg till skolan, till jobbet eller hem från affären – mitt i en vanlig dag.\n\nNär jag läser vad andra har lyft fram inför mötet fastnar jag särskilt vid det som Tomas säger. Tomas, som har varit med och ordnat poesikvällar på biblioteket i flera år, pekar på att det nästan alltid är samma lilla grupp som dyker upp där. På den här väggen möter konst och text i stället människor på väg till jobbet eller skolan, utan att de behöver boka in en kulturkväll i förväg. Om vi nu ändå måste göra om väggen efter blästringen har utskottet en konkret möjlighet att använda just den här vardagsplatsen för att lyfta fram en ny lokal röst.\n\nSamtidigt förstår jag mycket väl varför flera invånare vill behålla den gamla dikten. Nabila berättar hur hennes pappa stannade i tunneln på väg till skolan och hjälpte henne att ljuda den längsta raden. Om ni målar upp dikten igen kan någon stanna där med sitt barn och läsa just de orden. Ett foto skulle spara texten, men den stunden på väg till skolan går inte att lägga i ett arkiv. Det tycker jag är ett starkt skäl att behålla dikten.\n\nJag skulle ändå rösta för ett nytt verk. Det som fastnar hos mig i Nabilas berättelse är att hon kunde upptäcka en lokal poet bara genom att gå sin vanliga väg. I femton år har människor kunnat möta den poeten där. Nu tycker jag att en annan lokal konstnär eller författare ska få samma chans. Tänk på ett barn som kommer att gå genom tunneln på väg till skolan nästa höst. För det barnet kan också den gamla dikten vara alldeles ny. Så varför skulle jag ändå ge uppdraget till någon annan? Jo, när ni väljer vad barnet ska få upptäcka väljer ni också vem som får tilltala barnet. Kanske finns det en författare här i kommunen som hittills bara har läst sina texter för dem som redan har hittat till biblioteket. På väggen skulle en rad ur den författarens allra första verk kunna bli den som barnet frågar sin pappa om.\n\nJag kan förstås inte lova att det blir så. Vi känner redan till en berättelse om vad den gamla dikten har betytt. Den nya har ingen sådan historia ännu. För mig är det ett skäl att ta valet på allvar, och jag tycker att möjligheten är värd att ge någon.\n\nBåda alternativen ryms inom budgeten, och båda har goda skäl bakom sig. Men eftersom den gamla målningen ändå försvinner i renoveringen är det här ett ovanligt bra tillfälle att låta platsen utvecklas vidare. Därför hoppas jag att kulturutskottet väljer att beställa ett nytt lokalt verk till gångtunneln. Tack för att ni lyssnade.\n\n---\n\nExempel på stödordskort (till modellpresentationen)\n• Inledning: påminn om beslutet efter renoveringen → rekommenderar alternativ 2 (nytt lokalt verk)\n• Gemensamt för båda: väggen når förbipasserande i vardagen\n• Tomas: poesikvällar på biblioteket når ofta samma lilla grupp; tunneln når folk utan att de bokar en kväll\n• Invändning (Nabila): pappa hjälpte henne ljuda längsta raden → foto sparar texten, inte stunden\n• Svar: 15 år för samma poet → låt en ny lokal röst få samma chans att upptäckas längs vägen\n• Slutsats: budgeten klarar båda; bra läge när väggen ändå görs om → välj nytt verk",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Ni ska snart besluta vad som ska målas på väggen i den centrala gångtunneln efter vårens renovering, och jag vill i dag rekommendera alternativ två: att ge en annan lokal konstnär eller författare uppdraget.",
+      "label": "Kort påminnelse och tydlig rekommendation",
+      "explanation": "Eftersom utskottet redan känner till ärendet räcker en snabb påminnelse innan talaren tydligt anger vilket alternativ som rekommenderas."
+     },
+     {
+      "id": "A002",
+      "anchor": "Oavsett vilket av de två alternativen ni väljer kommer väggen att nå människor som går förbi på väg någonstans.",
+      "label": "Ger båda alternativen rättvisa från början",
+      "explanation": "Talaren slår fast en gemensam utgångspunkt för båda förslagen, vilket skapar trovärdighet inför lyssnare som ännu inte har bestämt sig."
+     },
+     {
+      "id": "A003",
+      "anchor": "Tomas, som har varit med och ordnat poesikvällar på biblioteket i flera år, pekar på att det nästan alltid är samma lilla grupp som dyker upp där.",
+      "label": "Tydlig källhänvisning i tal",
+      "explanation": "Genom att nämna Tomas vid namn och kort berätta vem han är hör lyssnarna direkt var iakttagelsen om poesikvällarna kommer ifrån."
+     },
+     {
+      "id": "A004",
+      "anchor": "På den här väggen möter konst och text i stället människor på väg till jobbet eller skolan, utan att de behöver boka in en kulturkväll i förväg.",
+      "label": "Håller argumentet förankrat i just denna vägg",
+      "explanation": "Talaren bygger vidare på Tomas erfarenhet och visar konkret varför just den här gångtunneln fungerar annorlunda än en planerad kväll på biblioteket."
+     },
+     {
+      "id": "A005",
+      "anchor": "Nabila berättar hur hennes pappa stannade i tunneln på väg till skolan och hjälpte henne att ljuda den längsta raden.",
+      "label": "Återger motpartens exempel med precision",
+      "explanation": "Genom att återge Nabilas minne noggrant visar talaren respekt för den andra sidans starkaste skäl innan svaret kommer."
+     },
+     {
+      "id": "A006",
+      "anchor": "Ett foto skulle spara texten, men den stunden på väg till skolan går inte att lägga i ett arkiv. Det tycker jag är ett starkt skäl att behålla dikten.",
+      "label": "Ärligt medgivande till invändningen",
+      "explanation": "Här medger talaren tydligt vad som går förlorat med ett tänkt foto i ett arkiv. Som framförandeförslag kan en kort paus efter ”behålla dikten” markera att talaren verkligen menar medgivandet."
+     },
+     {
+      "id": "A007",
+      "anchor": "Jag skulle ändå rösta för ett nytt verk. Det som fastnar hos mig i Nabilas berättelse är att hon kunde upptäcka en lokal poet bara genom att gå sin vanliga väg.",
+      "label": "Skiljer på medgivandet och det egna svaret",
+      "explanation": "Med en ny mening och ordet ”ändå” svänger talaren tillbaka till sin linje och vänder själva kärnan i Nabilas berättelse till ett skäl för förnyelse."
+     },
+     {
+      "id": "A008",
+      "anchor": "I femton år har människor kunnat möta den poeten där. Nu tycker jag att en annan lokal konstnär eller författare ska få samma chans.",
+      "label": "Lyfter fram det som väger tyngst i beslutet",
+      "explanation": "Två korta, tydliga meningar sammanfattar avvägningen i klartext. En lätt betoning på ”femton år” och ”samma chans” kan hjälpa poängen att landa hos utskottet."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P003",
+   "title": "Vad hör du i slutrepliken?",
+   "taskType": "discussion",
+   "instruction": {
+    "title": "Vad hör du i slutrepliken?",
+    "content": "Uppgift\nNi ska öva på muntlig tolkning och samtal (cirka 4–5 minuter totalt, inklusive läsningen och omtagningen).\nTänk er att ni förbereder den korta scenen i Material A för en radiopublik. Lyssnarna kan bara höra era röster – de ser inga ansiktsuttryck.\nEr praktiska fråga är: ”Hur vill vi att lyssnaren ska uppfatta den här repliken, och vad i samtalet gör vår tolkning rimlig?”\nNi behöver ingen skådespelartalang – era vanliga talröster räcker gott. Övningen fungerar utan ljuduppspelning, inspelning eller externa verktyg.\n\n1. Samtala och pröva tillsammans (två och två, cirka 4–5 minuter)\n• Fördela rollerna i Material A och läs scenen högt en gång.\n• Peka ut varsin konkret detalj i texten som påverkade hur ni hörde slutrepliken ”Du hann ju ändå.”\n• Fråga varandra hur detaljen ni valt påverkar tolkningen. Följ upp något som den andra faktiskt säger.\n• Låt en av er säga ”Du hann ju ändå.” två gånger. Behåll orden och ändra bara en sak, till exempel vilket ord som får mest betoning. Berätta för varandra vad ni hörde.\n• Bestäm vilken tolkning ni skulle välja för en radiopublik och förklara varför – eller sätt ord på vad ni fortfarande hör olika. Ni behöver inte bli överens.\n\n2. Öva själv inför ett samtal (soloförberedelse)\nHar du ingen samtalspartner just nu? Då kan du göra övningen högt på egen hand med mobilen:\n• Läs hela scenen i Material A.\n• Prova slutrepliken ”Du hann ju ändå.” högt två gånger på två olika sätt.\n• Förklara kort högt vilken tolkning du skulle välja för en radiopublik och vilken annan replik i scenen som ger stöd åt den.\n• Omtagning: Säg repliken igen. Ändra bara en sak, till exempel pausen före ”ändå” eller vilket ord du betonar. Förklara sedan vad du ville att lyssnaren skulle uppfatta.\n\n3. Granska och jämför\n• Öppna självgranskningen för att kolla ditt samtal eller din soloförberedelse.\n• Jämför sedan med exempelsamtalet."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Sista stolen mot väggen (Fiktivt Pluggix-exempel)",
+     "content": "Sista stolen mot väggen\n\n(Replokalen efter sista genrepet. Hanna ställer undan den sista hopfällda stolen mot väggen när dörren öppnas.)\n\nViktor: Oj, förlåt. Bussen fastnade vid korsningen. Jag sa ju att jag skulle vara här klockan fem.\nHanna: Det är lugnt. Jag ställde precis undan den sista stolen.\nViktor: Alla trettio? Det skulle ju vi göra ihop.\nHanna: Ja, jag började efter tjugo minuter. Golvet är sopat också.\nViktor: Då kommer jag helt i onödan, alltså.\nHanna: Nej, titta där borta vid scenkanten. Den stora högtalaren ska ner i förrådet, och den orkar jag inte bära ensam.\nViktor: Den väger ju bly. Ska jag ta andra sidan?\nHanna: Gärna. Och nyckeln ska lämnas i receptionen innan sex.\nViktor: Då har vi tio minuter på oss.\nHanna: Du hann ju ändå.",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix dialogue (\"Sista stolen mot väggen\") written for SVA Gy25 Level 2 Speaking P003 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter samtalet",
+    "intro": "Gå igenom punkterna nedan efter ert samtal (eller efter din soloförberedelse).\nChecklista och omtagning fungerar oavsett om du hör lättnad, irritation, en blandning eller en annan tolkning som du kan stödja i texten.\nÖppna sedan exempelsamtalet för att jämföra.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Vilken annan replik i scenen stöder din tolkning? Förklara sambandet högt."
+     },
+     {
+      "id": "C002",
+      "label": "Två och två: Vilken fråga ställde du för att förstå hur din partner tänkte om en detalj i scenen?"
+     },
+     {
+      "id": "C003",
+      "label": "Sa samma person slutrepliken två gånger med samma ord? Vad ändrades i rösten mellan försöken?"
+     },
+     {
+      "id": "C004",
+      "label": "Vad ville du att en radiolyssnare skulle höra i din version? Vilket ord, vilken paus eller vilken ton hjälpte dig att få fram det?"
+     },
+     {
+      "id": "C005",
+      "label": "Omtagning (gäller både två och två och solo): Säg repliken igen. Ändra bara en sak, till exempel pausen före ”ändå” eller vilket ord du betonar. Förklara sedan vad du ville att lyssnaren skulle uppfatta."
+     },
+     {
+      "id": "C006",
+      "label": "Två och två: Tog du din partners textbelägg på allvar – genom att justera, skärpa eller tydligt motivera varför du ändå hör repliken annorlunda?"
+     },
+     {
+      "id": "C007",
+      "label": "Vilken känsla tycker du hörs i din version av slutrepliken? Vad i Hannas och Viktors samtal talar för den tolkningen?"
+     },
+     {
+      "id": "C008",
+      "label": "Vilken version skulle du välja för radio, och varför? Om ni övade tillsammans och valde olika, vad hörde ni olika i repliken?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempelsamtal: Vad hör du i slutrepliken?",
+    "content": "Exempelsamtal (Elin och Sam diskuterar scenen)\n\nSam: När vi läste scenen hörde jag först en lätt irritation i slutrepliken. Viktor säger ju att de skulle ta stolarna ihop. När han kommer har Hanna precis ställt undan den sista.\nElin: Jag fattar varför du fastnade för det. Det är mycket jobb hon hann göra ensam. Men hur hör du slutet då? Hon behöver ju hans hjälp med högtalaren, och nyckeln ska tillbaka om tio minuter.\nSam: Bra poäng. När du nämner högtalaren och tidsgränsen blir det svårare att höra henne som bara irriterad. Hon säger ju rakt ut att hon inte orkar bära den ensam.\nElin: Precis, det var därför jag hörde mer lättnad. Fast ska vi prova vad som händer om du säger slutrepliken på två olika sätt? Byt bara vilket ord du betonar.\nSam: Okej, jag testar med betoning på olika ord och exakt samma text.\n[Första försöket – betoning på ”ändå”]\nSam: Du hann ju ändå.\n[Andra försöket – betoning på ”hann”]\nSam: Du hann ju ändå.\nElin: Oj, jag hörde det på två olika sätt. På första försöket lät det lite vasst, som om hon ville påminna honom om stolarna han hade lovat att hjälpa till med. På andra försöket hörde jag direkt lättnad – som att hon tänker på högtalaren och hoppas att de ska hinna lämna nyckeln före sex.\nSam: Jag hörde samma sak när jag sa dem efter varandra. För en radiopublik som inte ser Hannas ansikte skulle jag nog välja andra varianten, eller en försiktig blandning där man anar att hon är lite trött men mest glad att han kom.\nElin: Jag håller med om andra varianten för radio. När du betonar ”hann” hör jag nästan ett tyst ”vad bra, nu kan vi ta högtalaren”. Det skulle jag vilja få fram i radio.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Viktor säger ju att de skulle ta stolarna ihop. När han kommer har Hanna precis ställt undan den sista.",
+      "label": "Stödjer första tolkningen med konkreta repliker",
+      "explanation": "Sam motiverar varför han först hörde irritation genom att peka på tydliga detaljer i Material A, inte bara en magkänsla."
+     },
+     {
+      "id": "A002",
+      "anchor": "Men hur hör du slutet då? Hon behöver ju hans hjälp med högtalaren, och nyckeln ska tillbaka om tio minuter.",
+      "label": "Följdfråga som lyfter ett annat textbelägg",
+      "explanation": "Elin lyssnar på Sam och ställer en äkta motfråga som pekar på ett nytt skäl i scenen – utan att påstå något som inte står i texten."
+     },
+     {
+      "id": "A003",
+      "anchor": "När du nämner högtalaren och tidsgränsen blir det svårare att höra henne som bara irriterad.",
+      "label": "Tar partnerns belägg på allvar",
+      "explanation": "Sam visar att han har lyssnat och börjar ompröva sin första tolkning utifrån det Elin pekade på."
+     },
+     {
+      "id": "A004",
+      "anchor": "Fast ska vi prova vad som händer om du säger slutrepliken på två olika sätt? Byt bara vilket ord du betonar.",
+      "label": "Bjuder in till ett tydligt betoningsexperiment",
+      "explanation": "Elin föreslår ett konkret test där bara en sak ändras åt gången, vilket gör det lätt att höra hur betoningen styr betydelsen."
+     },
+     {
+      "id": "A005",
+      "anchor": "På första försöket lät det lite vasst, som om hon ville påminna honom om stolarna han hade lovat att hjälpa till med.",
+      "label": "Beskriver effekten av första betoningen",
+      "explanation": "Elin berättar vad hon faktiskt hörde i rösten och kopplar det direkt till en konkret detalj i scenen (stolarna)."
+     },
+     {
+      "id": "A006",
+      "anchor": "På andra försöket hörde jag direkt lättnad – som att hon tänker på högtalaren och hoppas att de ska hinna lämna nyckeln före sex.",
+      "label": "Kopplar andra försöket till ett annat skäl i scenen",
+      "explanation": "Genom att binda lättnaden till högtalaren och nyckeltiden visar Elin varför samma ord kan ge två helt rimliga tolkningar."
+     },
+     {
+      "id": "A007",
+      "anchor": "För en radiopublik som inte ser Hannas ansikte skulle jag nog välja andra varianten, eller en försiktig blandning där man anar att hon är lite trött men mest glad att han kom.",
+      "label": "Anpassar valet till radiopubliken",
+      "explanation": "Sam utgår från villkoren i uppgiften – att lyssnarna bara hör rösten – och visar att även en blandad tolkning kan fungera bra."
+     },
+     {
+      "id": "A008",
+      "anchor": "När du betonar ”hann” hör jag nästan ett tyst ”vad bra, nu kan vi ta högtalaren”. Det skulle jag vilja få fram i radio.",
+      "label": "Avslutar med ett tydligt skäl för valet",
+      "explanation": "Elin sammanfattar varför tolkningen håller ihop med resten av scenen, vilket ger ett tydligt och välmotiverat avslut på samtalet."
+     }
+    ]
+   }
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Level2_Speaking_P001-P003.xlsx"
+}

@@ -1,0 +1,336 @@
+{
+ "subject": "sva",
+ "level": "gy25_level_1",
+ "skill": "speaking",
+ "schemaVersion": "v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "Vad lämnar stjärnorna utanför?",
+   "taskType": "presentation",
+   "instruction": {
+    "title": "Vad lämnar stjärnorna utanför?",
+    "content": "Uppgift\nHåll en förberedd, muntlig presentation (cirka 4 minuter) för dina klasskamrater eller kursdeltagare som inte har läst Material A.\nUtgå från de två recensionerna av samma kafé.\nIntroducera kort situationen, lyft fram minst en konkret detalj ur varje recension och utveckla en egen poäng om hur man kan tolka betyg och stjärnor.\nDu bestämmer själv vad du vill att lyssnarna ska ta med sig – till exempel att betyg är användbara, begränsade eller bara hjälper under vissa villkor.\nDu väljer själv inledning och upplägg.\n\n1. Förbered dig\n• Läs båda recensionerna i Material A.\n• Bestäm vilken huvudpoäng du vill att lyssnarna ska minnas efteråt.\n• Skriv några stödord på ett kort eller i mobilen.\n\n2. Öva högt\n• Lägg undan recensionerna. Öva högt med stödorden som hjälp, som om du talade inför gruppen.\n• Sikta på cirka 4 minuter.\n• Övningen fungerar helt på egen hand – du behöver ingen mikrofon, inspelning eller uppladdning.\n• Om någon lyssnar, fråga efteråt: ”Vilken tanke tog du med dig?” Jämför svaret med det du ville få fram.\n\n3. Finslipa och prova igen\n• Öppna självgranskningen.\n• Säg den del där du jämför de två recensionerna högt två gånger, och ändra en sak på andra försöket: lägg in en tydlig paus, betona ett nyckelord eller ändra hur du presenterar den andra recensenten.\n• Jämför sedan med det kommenterade exemplet."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Två recensioner av Kafé Hörnet (Fiktivt Pluggix-exempel)",
+     "content": "Recension 1 – 4 av 5 stjärnor (Maja, tisdag eftermiddag)\nJag gick till Kafé Hörnet för att plugga ett par timmar inför en inlämning. Kaffet var riktigt gott och kanelbullen kändes nybakad. Däremot var det svårt att koncentrera sig. Borden står ganska tätt, och medan jag satt där var musiken så hög att jag fick läsa om samma stycke flera gånger. Dessutom fanns det bara två eluttag längs fönsterväggen, och båda var redan upptagna när jag kom. Efter knappt en timme gav jag upp och packade ihop. För fikat kommer jag gärna tillbaka. Nästa gång jag ska plugga väljer jag nog ett lugnare ställe.\n\nRecension 2 – 4 av 5 stjärnor (Henrik, torsdag lunch)\nJag hade en halvtimmes lunchrast mellan två möten och slank in på Kafé Hörnet. Trots att det var kö fram till kassan gick det snabbt att beställa, och min varma macka kom ut på bara några minuter. Det var precis den snabba service jag behövde när jag hade bråttom. Jag gillade också den pigga musiken i bakgrunden – den gav lite extra energi mitt på dagen. Det som drog ner betyget lite var att salladen bredvid mackan var ganska liten för priset. Jag kommer absolut tillbaka på lunchen.",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix material (two café reviews of Kafé Hörnet) written for SVA Gy25 Level 1 Speaking P001 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter första försöket",
+    "intro": "Gå igenom punkterna nedan när du har övat din presentation högt en gång.\nBocka av det som fungerade bra, gör omtagningen av jämförelsen högt och öppna sedan det kommenterade exemplet för att jämföra.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Började du på ett sätt som fångar gruppens intresse och ger lyssnare som inte har läst Material A en snabb bild av de två recensionerna?"
+     },
+     {
+      "id": "C002",
+      "label": "Lyfte du fram minst en konkret detalj ur varje recension, och stod det klart för lyssnaren vem som tyckte vad?"
+     },
+     {
+      "id": "C003",
+      "label": "Hör lyssnaren skillnad på vad Maja och Henrik faktiskt skriver och vad som är din egen tolkning av betygen?"
+     },
+     {
+      "id": "C004",
+      "label": "Utvecklade du en tydlig egen poäng om hur man kan tolka betyg – till exempel med ett eget exempel eller en ny situation – i stället för att bara återberätta recensionerna?"
+     },
+     {
+      "id": "C005",
+      "label": "Omtagning (säg högt två gånger): Säg den del där du jämför de två recensionerna två gånger i rad. Ändra en konkret sak på andra försöket: lägg in en kort paus mellan recensenterna, betona ett nyckelord eller ändra hur du presenterar den andra recensenten."
+     },
+     {
+      "id": "C006",
+      "label": "Talade du fritt i korta, tydliga meningar med hjälp av ditt stödordskort i stället för att läsa innantill från recensionerna?"
+     },
+     {
+      "id": "C007",
+      "label": "Höll du en röd tråd från inledning till slutsats, så att lyssnaren lätt kan säga vilken huvudtanke den tar med sig? (Med lyssnare: stämde svaret på din fråga efteråt med det du ville få fram?)"
+     },
+     {
+      "id": "C008",
+      "label": "Tog presentationen ungefär fyra minuter? Talade du i ett tempo som gjorde jämförelsen lätt att följa?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempel: Vad lämnar stjärnorna utanför?",
+    "content": "Exempel på muntlig presentation (transkript)\n\nHej allihopa. Hur många av er brukar kolla på stjärnbetyget innan ni väljer ett kafé eller en restaurang? Om det står fyra av fem stjärnor tänker man ju ofta: perfekt, dit kan jag gå. Men i dag vill jag prata om vad de där fyra stjärnorna faktiskt lämnar utanför.\n\nJag utgår från två recensioner av samma kafé, Kafé Hörnet. Båda besökarna ger stället fyra av fem stjärnor. På ytan ser det alltså ut som att de har haft liknande upplevelser. Men när man läser vad de faktiskt skriver märker man att de var där av helt olika anledningar.\n\nDen första recensenten heter Maja. Hon gick dit en tisdagseftermiddag för att plugga ett par timmar inför en inlämning. Hon ger högt betyg för fikat – kaffet var riktigt gott och kanelbullen kändes nybakad. Samtidigt skriver hon att borden stod tätt och att båda eluttagen vid fönstret var upptagna. Efter knappt en timme packade hon ihop, och hon avslutar med att hon gärna kommer tillbaka för fikat men väljer ett lugnare ställe nästa gång hon ska plugga.\n\nDen andra recensenten är Henrik, som kom dit på en torsdag. Han hade bara en halvtimmes lunchrast mellan två möten. Han lyfter fram att servicen gick snabbt trots kön, och att hans varma macka kom ut på bara några minuter. Det enda han var lite missnöjd med var att salladen bredvid mackan kändes liten för priset.\n\nDet som jag fastnade mest för är att båda nämner musiken. Maja berättar att hon fick läsa om samma stycke flera gånger när musiken var hög. Henrik gillade däremot musiken under sin lunchrast. Jag tänker att de där fyra stjärnorna blir lättare att förstå när man vet vad var och en kom dit för. För Maja blev musiken ett hinder i plugget. Henrik beskriver i stället hur den pigga musiken gav honom energi.\n\nDet här blir ännu tydligare om man tänker på en helt ny situation. Säg att en kompis frågar om Kafé Hörnet är ett bra ställe att ses på för att sitta ner och prata i lugn och ro. Om jag bara tittar på betyget fyra av fem skulle jag kanske säga ja direkt. Men läser jag detaljerna i recensionerna tvekar jag. Tätt placerade bord och musik som fick Maja att tappa fokus låter inte som den bästa platsen för ett långt samtal – även om kaffet är gott och personalen är snabb.\n\nMin poäng är inte att stjärnbetyg är värdelösa. För mig är fyra stjärnor ett skäl att titta närmare på ett ställe. Men stjärnorna talar aldrig om ifall platsen passar just det du ska göra. Så nästa gång du ser en fyra på nätet: läs ett par rader i texten också, och fråga dig själv vad personen som skrev faktiskt var ute efter. Tack för att ni lyssnade.\n\n---\n\nExempel på stödordskort (till modellpresentationen)\n• Inledning: kolla stjärnor på nätet – vad lämnar 4 av 5 utanför?\n• Läget: Kafé Hörnet, två recensioner, båda 4 stjärnor\n• Maja (tisdag, plugga): gott kaffe/bulle – tätt, 2 eluttag upptagna – gick efter knappt 1 timme\n• Henrik (torsdag, 30 min lunch): snabb service trots kö, varm macka – liten sallad\n• Jämförelse (musiken): Maja tappar fokus / Henrik får energi → syftet styr upplevelsen\n• Ny situation: tipsa kompis som vill sitta och prata? 4 stjärnor räcker inte\n• Slutsats: bra som första koll, men läs texten utifrån ditt eget behov",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Hur många av er brukar kolla på stjärnbetyget innan ni väljer ett kafé eller en restaurang?",
+      "label": "Inledningsfråga som vänder sig till gruppen",
+      "explanation": "En enkel fråga direkt till klasskamraterna eller kursdeltagarna gör ämnet igenkännbart. Som framförandeförslag kan talaren stanna upp en kort sekund efter frågan och möta blickarna i rummet."
+     },
+     {
+      "id": "A002",
+      "anchor": "Båda besökarna ger stället fyra av fem stjärnor. På ytan ser det alltså ut som att de har haft liknande upplevelser.",
+      "label": "Sätter scenen för lyssnare utan texten",
+      "explanation": "Talaren sammanfattar den gemensamma siffran snabbt så att alla hänger med, samtidigt som ”På ytan” väcker nyfikenhet inför kontrasten som kommer."
+     },
+     {
+      "id": "A003",
+      "anchor": "Den första recensenten heter Maja. Hon gick dit en tisdagseftermiddag för att plugga ett par timmar inför en inlämning.",
+      "label": "Tydlig struktur och hänvisning till första källan",
+      "explanation": "Genom att presentera namn, dag och syfte i korta meningar blir det lätt att följa presentationen enbart med örat. Ett bra framförandeknep är en liten paus innan man går vidare till Henrik."
+     },
+     {
+      "id": "A004",
+      "anchor": "Han lyfter fram att servicen gick snabbt trots kön, och att hans varma macka kom ut på bara några minuter.",
+      "label": "Kort och konkret detalj från andra recensionen",
+      "explanation": "Med referatmarkören ”Han lyfter fram att” hör lyssnaren direkt att detta kommer från Henriks text och inte från talarens egen gissning."
+     },
+     {
+      "id": "A005",
+      "anchor": "Maja berättar att hon fick läsa om samma stycke flera gånger när musiken var hög. Henrik gillade däremot musiken under sin lunchrast.",
+      "label": "Två korta meningar gör jämförelsen tydlig",
+      "explanation": "I stället för en lång mening delar talaren upp jämförelsen i två korta meningar som passar att säga högt. Som framförandeförslag kan man lägga en liten paus före ”Henrik” och betona ”däremot” för att lyfta kontrasten."
+     },
+     {
+      "id": "A006",
+      "anchor": "Jag tänker att de där fyra stjärnorna blir lättare att förstå när man vet vad var och en kom dit för.",
+      "label": "Markerar övergången till egen tolkning",
+      "explanation": "Orden ”Jag tänker att” visar tydligt var referatet slutar och talarens egen slutsats tar vid – ett effektivt sätt att skilja källa från tolkning i tal."
+     },
+     {
+      "id": "A007",
+      "anchor": "Säg att en kompis frågar om Kafé Hörnet är ett bra ställe att ses på för att sitta ner och prata i lugn och ro.",
+      "label": "Lyfter presentationen med en ny tillämpning",
+      "explanation": "Genom att testa recensionerna mot en helt ny situation visar talaren hur man kan använda insikten i praktiken, vilket tar presentationen längre än ett rent återberättande."
+     },
+     {
+      "id": "A008",
+      "anchor": "Så nästa gång du ser en fyra på nätet: läs ett par rader i texten också, och fråga dig själv vad personen som skrev faktiskt var ute efter.",
+      "label": "Tydlig slutpoäng för lyssnarna att ta med sig",
+      "explanation": "Avslutningen vänder sig direkt till lyssnaren och knyter tillbaka till inledningsfrågan. Ett sänkt tempo på sista meningen hjälper publiken att känna att huvudpoängen landar."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P002",
+   "title": "Var tappade du tråden?",
+   "taskType": "discussion",
+   "instruction": {
+    "title": "Var tappade du tråden?",
+    "content": "Uppgift\nNi ska öva på att ge och ta emot muntlig respons i ett kort samtal (cirka 3–5 minuter).\nEn av er läser ett välkomsttal för förstagångsbesökare på en klädbytardag utifrån Material A.\nDen andra lyssnar ur en besökares perspektiv och ger konkret respons som talaren kan använda direkt.\nNi behöver ingen mikrofon, inspelning eller uppladdning.\n\n1. Förbered dig och börja (två och två)\n• Bestäm vem som börjar som talare och vem som lyssnar.\n• Talare: Läs Material A för dig själv. Läs sedan välkomstorden högt för din partner så som de står i utkastet.\n• Lyssnare: Lyssna första gången utan att läsa på skärmen. Föreställ dig att du kommer in med en påse kläder. Vad skulle du göra först? Berätta vad du uppfattade innan ni tittar på texten tillsammans.\n\n2. Ge respons och prova igen (cirka 3–5 minuter)\n• Lyssnaren börjar med att nämna något i välkomsttalet som hjälpte.\n• Lyssnare: Välj ett ställe där du blev osäker. Berätta hur du uppfattade det. Om allt kändes tydligt för dig kan du i stället välja ett ställe som en annan besökare skulle kunna tolka annorlunda och förklara varför.\n• Talaren får gärna fråga vad lyssnaren hörde och provar sedan bara det avsnittet högt igen med egna ord.\n• Lyssnaren berättar vad som blev tydligare på andra försöket.\n• Byt gärna roller och kör en omgång till.\n\n3. Öva själv inför ett samtal (soloförberedelse)\nHar du ingen samtalspartner just nu? Då kan du öva på båda rollerna högt på egen hand med mobilen:\n• Läs arrangörsanteckningen för dig själv och välkomstorden högt. Lägg sedan ifrån dig mobilen.\n• Ta lyssnarens roll: säg högt vad som fungerade bra, vilket ställe som riskerar att bli oklart för en ny besökare och vad man skulle kunna uppfatta där.\n• Ta sedan talarens roll och säg en förbättrad version av det avsnittet högt med egna ord.\n\n4. Granska och jämför\n• Öppna självgranskningen för att kolla ditt samtal eller din soloförberedelse.\n• Jämför sedan med exempelsamtalet."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Klädbytardagen – arrangörsanteckning och välkomsttal (Fiktivt Pluggix-exempel)",
+     "content": "Arrangörsanteckning (så fungerar rutinen)\n• Besökare lämnar in hela och rena kläder vid inlämningsbordet precis innanför entrén.\n• Vid inlämningsbordet tar volontärer emot plaggen och delar ut en biljett per godkänt plagg.\n• Längre in i lokalen står klädställningarna, sorterade efter storlek. Där byter besökaren sina biljetter mot nya plagg (en biljett per plagg).\n\nUtkast till välkomsttal (för förstagångsbesökare)\nHej och välkommen till dagens klädbytardag! Så kul att du är här. Om det är första gången du är med fungerar det väldigt enkelt. Precis innanför entrén hittar du vårt inlämningsbord, och längre in i lokalen står klädställningarna uppdelade efter storlek. Där får du en biljett för varje helt och rent plagg som tas emot. Sedan är det bara att gå runt bland ställningarna, prova i lugn och ro och byta varje biljett mot ett nytt plagg som du vill ta med dig hem. Säg gärna till oss i gula västar om du undrar något!",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix material (clothes-swap organiser note and draft welcome) written for SVA Gy25 Level 1 Speaking P002 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter samtalet",
+    "intro": "Gå igenom punkterna nedan efter ert samtal (eller efter din soloförberedelse).\nVälj de punkter som hör till din roll. Om du övar själv kan du använda punkterna om din respons och din omformulering och sedan prova solopunkten.\nÖppna sedan exempelsamtalet för att jämföra.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Lyssnare: Lyssnade du första gången utan att läsa på skärmen och utgick från vad en ny besökare faktiskt behöver veta direkt innanför dörren?"
+     },
+     {
+      "id": "C002",
+      "label": "Lyssnare: Började du din respons med att lyfta fram något konkret i välkomsttalet som fungerade bra och hjälpte besökaren?"
+     },
+     {
+      "id": "C003",
+      "label": "Lyssnare: Pekade du på ett särskilt ställe och berättade hur du uppfattade det? Om allt var tydligt för dig, förklarade du hur någon annan skulle kunna tolka det?"
+     },
+     {
+      "id": "C004",
+      "label": "Talare: Lyssnade du på responsen och ställde vid behov en följdfråga för att förstå exakt vad din partner hörde innan du ändrade?"
+     },
+     {
+      "id": "C005",
+      "label": "Talare: Provade du bara det oklara avsnittet högt igen med egna, tydligare ord – så som du faktiskt skulle säga det i dörren?"
+     },
+     {
+      "id": "C006",
+      "label": "Lyssnare: Berättade du konkret efter andra försöket vad som blev tydligare i den nya versionen jämfört med den första?"
+     },
+     {
+      "id": "C007",
+      "label": "Båda: Hade ni en vänlig och saklig ton där båda hjälptes åt att göra välkomsttalet lättare att förstå för en förstagångsbesökare?"
+     },
+     {
+      "id": "C008",
+      "label": "Solo: Säg den första versionen och din nya version högt. Vilka ord i den nya versionen gör det lättare att förstå vad besökaren ska göra?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempelsamtal: Var tappade du tråden?",
+    "content": "Exempelsamtal (Sara övar talet, Amir lyssnar och ger respons)\n\nSara: Okej, då har jag läst välkomsttalet som det står i utkastet. Hur lät det om du tänker dig att du just kom in genom dörren med en påse kläder?\nAmir: Först och främst kändes det välkomnande. Jag gillade att du sa direkt att det är enkelt för nya besökare, och det med gula västar i slutet var jättebra – då vet man vem man ska fråga.\nSara: Skönt att höra! Var det något ställe där du blev osäker på vad du skulle göra?\nAmir: Ja, precis i mitten tappade jag tråden lite. När du sa ”där” tänkte jag på klädställningarna. Är det vid inlämningsbordet jag får biljetterna?\nSara: Vänta, sa jag bara ”där”? Menade du direkt efter att jag nämnde både bordet och klädställningarna?\nAmir: Ja, precis. Du nämnde ju klädställningarna sist. Då tänkte jag att det var där jag skulle hämta biljetterna.\nSara: Aha, nu ser jag vad du menar när vi tittar på texten. Jag hör ju själv att det blir snurrigt när båda platserna kommer i samma mening. Jag provar bara den biten igen med egna ord: ”Börja vid bordet precis innanför entrén. Där lämnar du in kläderna och får en biljett för varje plagg vi tar emot. Ta sedan med biljetterna till klädställningarna längre in.”\nAmir: Mycket bättre! Nu vet jag att jag får biljetterna redan vid bordet. Första gången trodde jag att jag skulle hämta dem vid klädställningarna.\nSara: Toppen, då nämner jag bordet innan jag pratar om biljetterna. Ska vi byta roller så får du testa också?\nAmir: Ja, gärna!",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Hur lät det om du tänker dig att du just kom in genom dörren med en påse kläder?",
+      "label": "Bjuder in respons ur besökarens perspektiv",
+      "explanation": "Sara öppnar samtalet med en konkret fråga som hjälper Amir att svara utifrån situationen, i stället för att bara säga ”det var bra”."
+     },
+     {
+      "id": "A002",
+      "anchor": "Jag gillade att du sa direkt att det är enkelt för nya besökare, och det med gula västar i slutet var jättebra – då vet man vem man ska fråga.",
+      "label": "Börjar med specifik positiv respons",
+      "explanation": "Amir pekar ut två konkreta saker som faktiskt hjälper en förstagångsbesökare. Det gör responsen balanserad och visar vad Sara bör behålla."
+     },
+     {
+      "id": "A003",
+      "anchor": "När du sa ”där” tänkte jag på klädställningarna. Är det vid inlämningsbordet jag får biljetterna?",
+      "label": "Pekar ut exakt var lyssnaren tappade tråden",
+      "explanation": "I stället för ett allmänt omdöme citerar Amir ordet som skapade förvirring och ställer en klar fråga. Det ger Sara något konkret att arbeta med direkt."
+     },
+     {
+      "id": "A004",
+      "anchor": "Vänta, sa jag bara ”där”? Menade du direkt efter att jag nämnde både bordet och klädställningarna?",
+      "label": "Talaren stämmer av vad lyssnaren hörde",
+      "explanation": "Genom att fråga tillbaka innan hon ändrar visar Sara att hon verkligen vill förstå var missförståndet uppstod."
+     },
+     {
+      "id": "A005",
+      "anchor": "Du nämnde ju klädställningarna sist. Då tänkte jag att det var där jag skulle hämta biljetterna.",
+      "label": "Förklarar orsaken till missförståndet",
+      "explanation": "Amir visar hur ordföljden påverkade vad han hörde när han bara lyssnade. Den förklaringen hjälper Sara att se precis hur hon kan strukturera om meningen."
+     },
+     {
+      "id": "A006",
+      "anchor": "Börja vid bordet precis innanför entrén. Där lämnar du in kläderna och får en biljett för varje plagg vi tar emot. Ta sedan med biljetterna till klädställningarna längre in.",
+      "label": "Tydlig omtagning i korta, talnära steg",
+      "explanation": "Sara delar upp rutinen i två klara steg i rätt ordning (först bordet, sedan klädställningarna) och använder korta meningar som är lätta att uppfatta vid entrén."
+     },
+     {
+      "id": "A007",
+      "anchor": "Nu vet jag att jag får biljetterna redan vid bordet. Första gången trodde jag att jag skulle hämta dem vid klädställningarna.",
+      "label": "Konkret återkoppling på andra försöket",
+      "explanation": "Amir bekräftar inte bara att det blev ”bättre”, utan sätter ord på exakt vad som förändrades för honom som lyssnare."
+     },
+     {
+      "id": "A008",
+      "anchor": "Toppen, då nämner jag bordet innan jag pratar om biljetterna. Ska vi byta roller så får du testa också?",
+      "label": "Avslutar konstruktivt och lämnar över rollen",
+      "explanation": "Sara visar att responsen var användbar och bjuder naturligt in Amir att pröva talarrollen i nästa omgång."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P003",
+   "title": "Vad är värt att kunna utantill?",
+   "taskType": "presentation",
+   "instruction": {
+    "title": "Vad är värt att kunna utantill?",
+    "content": "Uppgift\nHåll en muntlig presentation på cirka fyra minuter för din grupp. Välj något som människor ibland lär sig utantill. När är det användbart att kunna det, och när går det lika bra att slå upp det? Välj det du vill lyfta fram och använd en konkret vardagssituation för att visa hur du tänker.\n\nDu får gärna hitta på situationen. Du behöver inga externa källor och väljer själv hur du börjar och avslutar.\n\n1. Förbered dig\n• Bestäm din huvudtanke och ditt vardagsexempel.\n• Fråga dig själv: Vad behöver just dina lyssnare veta för att förstå varför ditt exempel spelar roll?\n• Skriv ner några korta stödord på ett papper eller i mobilen.\n\n2. Öva högt\n• Tala högt utifrån dina stödord i cirka 4 minuter, som om du stod framför gruppen.\n• Övningen fungerar helt på egen hand – du behöver ingen mikrofon, inspelning eller uppladdning.\n• Valfritt med en lyssnare: Fråga efteråt: ”Vad tyckte du att mitt exempel visade?”\n\n3. Prova övergången igen och jämför\n• Öppna självgranskningen och prova övergången från ditt exempel till din poäng högt en gång till: Säg först vad som hände. Säg sedan vad det fick dig att tänka. Fråga dig efteråt: Vilka ord hjälpte dig att gå från exemplet till din poäng?\n• Jämför sedan med det kommenterade exemplet."
+   },
+   "materials": [],
+   "checklist": {
+    "title": "Självgranskning efter första försöket",
+    "intro": "Gå igenom punkterna nedan när du har övat din presentation högt en gång.\nBocka av det som fungerade bra, gör omtagningen av övergången högt och öppna sedan det kommenterade exemplet för att jämföra.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Började du på ett sätt som fångar gruppens intresse och gör det tydligt vad du har valt att prata om?"
+     },
+     {
+      "id": "C002",
+      "label": "Tänk på en lyssnare i gruppen som inte känner till din situation sedan tidigare. Fick personen veta tillräckligt för att förstå varför ditt exempel spelar roll?"
+     },
+     {
+      "id": "C003",
+      "label": "Var din vardagssituation konkret och lätt att följa enbart med örat, steg för steg?"
+     },
+     {
+      "id": "C004",
+      "label": "Visade du tydligt när det är användbart att kunna något utantill, när det går lika bra att slå upp det, eller var du själv drar gränsen?"
+     },
+     {
+      "id": "C005",
+      "label": "Omtagning (prova övergången igen högt): Säg först vad som hände. Säg sedan vad det fick dig att tänka. Fråga dig efter andra försöket: Vilka ord hjälpte dig att gå från exemplet till din poäng?"
+     },
+     {
+      "id": "C006",
+      "label": "Talade du fritt utifrån dina stödord i korta, naturliga meningar i stället för att läsa innantill?"
+     },
+     {
+      "id": "C007",
+      "label": "Rundade du av med en tydlig huvudpoäng som lyssnarna lätt kan minnas? (Med lyssnare: stämde svaret på ”Vad tyckte du att mitt exempel visade?” med det du ville få fram?)"
+     },
+     {
+      "id": "C008",
+      "label": "Tog presentationen ungefär fyra minuter? Hann du göra paus där lyssnarna behövde tid att tänka?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempel: Vad är värt att kunna utantill?",
+    "content": "Exempel på muntlig presentation (transkript)\n\nHej allihopa. I dag har vi nästan allt i fickan – telefonnummer, recept och kartor över hela världen. Så jag har funderat på en enkel fråga: finns det egentligen någon poäng med att lära sig saker utantill längre, eller kan man lika gärna slå upp allt?\n\nJag tänker på en väg som jag går varje vecka med folk från min kurs. Vi brukar ses på kvartersgården på andra sidan kanalen. Från stationen kan jag vägen utantill. Jag svänger vid det röda tegelhuset och går över den lilla gångbron. Första gången fick jag stanna vid tegelhuset och vrida på mobilen för att se åt vilket håll jag skulle gå. Efter några veckor märkte jag att jag redan hade svängt innan jag ens hann tänka på att ta fram kartan.\n\nFör några veckor sedan gick jag den där sträckan tillsammans med en kurskamrat som inte hade varit på kvartersgården förut. Eftersom jag redan hade riktmärkena i huvudet behövde jag inte ta upp mobilen en enda gång. Den låg kvar i jackfickan hela vägen. När vi kom till tegelhuset höll hon precis på att berätta om sin första dag på det nya jobbet. Jag kunde svänga och fortsätta lyssna utan att avbryta henne mitt i en mening. Vid bron frågade hon: ”Ska vi verkligen åt det här hållet?” Jag pekade på de upplysta fönstren på andra sidan. Där satt redan ett par av de andra från kursen. Hon vinkade till dem och fortsatte berätta. När vi hängde av oss jackorna hade jag fortfarande inte kollat mobilen.\n\nEn vecka senare gick jag samma väg igen. Jag kom av tåget på samma station, svängde som vanligt vid det röda tegelhuset och gick ner mot kanalen. Men den här kvällen stod det rödvita avspärrningar framför den lilla gångbron. De höll på att laga plankorna, så bron var helt avstängd.\n\nJag såg kvartersgården på andra sidan precis som vanligt. Den låg så nära att jag kunde ha ropat till någon vid dörren. Men hur skulle jag ta mig dit? Jag hade aldrig behövt fundera på om nästa bro låg till höger eller vänster. Jag kunde ha chansat och gått på känn längs vattnet, men då hade jag riskerat att komma sent. I stället tog jag upp mobilen och öppnade kartan. Den behövde inte göra något märkvärdigt – den behövde bara visa var nästa bro över kanalen låg. På trettio sekunder såg jag en ny väg och hann fram i tid.\n\nNär jag jämför de där två promenaderna blir gränsen ganska tydlig för mig. Den vanliga vägen vill jag gärna kunna utantill. Då kan jag lyssna på den jag går med. Men jag tänker knappast öva in alla broar längs kanalen ifall en av dem skulle stänga. Den dagen tar jag gärna fram kartan igen. Tack för att ni lyssnade.\n\n---\n\nExempel på stödordskort (till modellpresentationen)\n• Inledning: allt finns i mobilen – värt att kunna något utantill?\n• Platsen: kvartersgården på andra sidan kanalen, från stationen (rött tegelhus → lilla gångbron)\n• Promenad 1: gick med kurskamrat – mobilen i fickan → samtalet fortsätter vid tegelhuset\n• Promenad 2: veckan efter – gångbron avstängd → kartan visar bara var nästa bro ligger → framme i tid\n• Slutsats: lär dig grunden som frigör fokus i vardagen, slå upp när något ändras",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "finns det egentligen någon poäng med att lära sig saker utantill längre, eller kan man lika gärna slå upp allt?",
+      "label": "Öppen inledningsfråga till gruppen",
+      "explanation": "Talaren ställer en igenkännbar fråga direkt i början som sätter ramen för presentationen och bjuder in lyssnarna att tänka med."
+     },
+     {
+      "id": "A002",
+      "anchor": "Vi brukar ses på kvartersgården på andra sidan kanalen. Från stationen kan jag vägen utantill. Jag svänger vid det röda tegelhuset och går över den lilla gångbron.",
+      "label": "Två riktmärken hjälper lyssnaren att följa vägen",
+      "explanation": "Korta meningar och två tydliga riktmärken (tegelhuset och gångbron) gör att lyssnarna snabbt kan följa vägen utan att behöva se en karta."
+     },
+     {
+      "id": "A003",
+      "anchor": "När vi kom till tegelhuset höll hon precis på att berätta om sin första dag på det nya jobbet. Jag kunde svänga och fortsätta lyssna utan att avbryta henne mitt i en mening.",
+      "label": "Konkret detalj visar vinsten i vardagen",
+      "explanation": "Talaren nöjer sig inte med att säga att det var ”skönt” att kunna vägen, utan visar precis vad som blev bättre i mötet med kurskamraten."
+     },
+     {
+      "id": "A004",
+      "anchor": "En vecka senare gick jag samma väg igen.",
+      "label": "Tydlig muntlig övergång till nästa scen",
+      "explanation": "En enkel tidssignal hjälper lyssnaren att höra att ett nytt moment börjar. Som framförandeförslag fungerar en kort paus före meningen bra."
+     },
+     {
+      "id": "A005",
+      "anchor": "Men den här kvällen stod det rödvita avspärrningar framför den lilla gångbron.",
+      "label": "Återknyter till samma riktmärke för att skapa kontrast",
+      "explanation": "Genom att använda samma gångbro som nyss var en trygg punkt blir det omedelbart begripligt varför den inlärda vägen inte längre räcker."
+     },
+     {
+      "id": "A006",
+      "anchor": "Den behövde inte göra något märkvärdigt – den behövde bara visa var nästa bro över kanalen låg.",
+      "label": "Håller exemplet enkelt och realistiskt",
+      "explanation": "Här visar talaren exakt vad kartan bidrar med i den nya situationen, utan att överdriva tekniken."
+     },
+     {
+      "id": "A007",
+      "anchor": "När jag jämför de där två promenaderna blir gränsen ganska tydlig för mig.",
+      "label": "Tydlig brygga från exempel till egen poäng",
+      "explanation": "Orden ”När jag jämför de där två promenaderna” binder ihop berättelsen med slutsatsen så att lyssnaren hör att huvudpoängen kommer nu."
+     },
+     {
+      "id": "A008",
+      "anchor": "Den vanliga vägen vill jag gärna kunna utantill. Då kan jag lyssna på den jag går med. Men jag tänker knappast öva in alla broar längs kanalen ifall en av dem skulle stänga. Den dagen tar jag gärna fram kartan igen.",
+      "label": "Samlar huvudpoängen en gång i slutet",
+      "explanation": "I stället för att upprepa slutsatsen efter varje stycke låter talaren de två promenaderna bära resonemanget och formulerar sin gränsdragning en enda gång i avslutningen."
+     }
+    ]
+   }
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Level1_Speaking_P001-P003.xlsx"
+}

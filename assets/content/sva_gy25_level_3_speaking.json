@@ -1,0 +1,361 @@
+{
+ "subject": "sva",
+ "level": "gy25_level_3",
+ "skill": "speaking",
+ "schemaVersion": "v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "Vem ryms i talarens ”vi”?",
+   "taskType": "presentation",
+   "instruction": {
+    "title": "Vem ryms i talarens ”vi”?",
+    "content": "Uppgift\nHåll ett förberett seminarieanförande på cirka 5 minuter inför din seminariegrupp. Gruppen känner till tillfället – att en lokal biograf öppnar igen efter att ha varit stängd – men har inte läst de två talutdragen i Material A och Material B.\n\nVälj ett kort citat ur varje tal. Berätta kort vem som talar och i vilket sammanhang. Läs citatet högt och förklara vilka talaren verkar räkna in när hen säger vi eller använder ord som oss och vårt. Vad i orden runt omkring stöder din tolkning? Fundera också på vad en volontär som hjälpt till att öppna biografen skulle kunna höra annorlunda jämfört med en besökare som kommer dit för första gången.\n\nAvsluta med vad jämförelsen mellan talen har visat dig. Du väljer själv dina citat och din slutsats. Var noga med att skilja på tolkningar som stöds av själva orden och gissningar om talarnas privata avsikter eller publikens faktiska reaktioner.\n\n1. Förbered dig\n• Läs Material A och Material B och välj ett kort citat ur varje tal.\n• Fråga dig själv: Vad behöver gruppen höra precis före citatet för att förstå din poäng?\n• Skriv stödord för din analys. Skriv också av dina två citat ordagrant så att du kan läsa dem högt.\n\n2. Öva högt\n• Lägg undan texterna (utom dina två avskrivna citat). Öva högt i cirka 5 minuter med stödorden som hjälp, som om du talade inför seminariegruppen.\n• Övningen fungerar helt på egen hand – du behöver ingen ljuduppspelning, mikrofon, inspelning eller uppladdning.\n• Valfritt med en lyssnare: Fråga efteråt: ”Vilka ord i talet minns du som stöd för min tolkning?”\n\n3. Finslipa och prova igen\n• Öppna självgranskningen och gör omtagningen: Välj ett av dina citat. Säg citatet och din tolkning högt. Prova igen och peka ut vilka ord som får dig att tolka ’vi’ just så.\n• Jämför sedan med det kommenterade exemplet."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Utdrag ur tal av en volontär vid återöppningen (Fiktivt Pluggix-exempel)",
+     "content": "Talare: Karin, volontär i arbetsgruppen som ställt i ordning lokalerna.\n\n”Välkomna in i värmen, allihopa. För tre månader sedan stod det målarburkar precis där ni sitter nu, och det luktade mest damm och gammal källare. Under hösten har vi skrapat flagnande färg från foajédörrarna, burit in nya rader med röda stolar och suttit sena tisdagskvällar för att få ljudanläggningen att sluta brumma. Flera gånger undrade vi faktiskt om vi skulle hinna klart före november. Men i kväll lyser skylten ovanför entrén igen, och nu öppnar vi dörrarna för er. Det är stort att se salongen full. När man har kämpat så länge för en plats vill man ju bara att den ska leva vidare. Så känn er som hemma – från och med i kväll är det här vårt rum igen.”",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix speech excerpt (cinema reopening, volunteer Karin) written for SVA Gy25 Level 3 Speaking P001 (2026)."
+    },
+    {
+     "id": "S002",
+     "mediaType": "text",
+     "title": "Material B: Utdrag ur tal av programansvarig vid återöppningen (Fiktivt Pluggix-exempel)",
+     "content": "Talare: David, ansvarig för biografens filmprogram.\n\n”Tack, Karin, och tack till alla er som har tagit er hit i regnet i kväll. Under hösten har vi lagt många timmar på att sätta ihop ett program som både blickar bakåt och framåt. Vi börjar med några äldre favoriter som många här i stadsdelen har frågat efter, men redan nästa vecka visar vi nya dokumentärer och söndagsmatinéer för yngre besökare. Det viktiga för oss har varit att biografen inte ska bli ett museum, utan en plats man faktiskt återvänder till. För hur bra skärmar vi än har hemma i soffan är det något annat när ljuset i salongen släcks och vi sitter här tillsammans i mörkret. Då delar vi samma upplevelse i två timmar, och just det är anledningen till att vi behöver den här biografen.”",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix speech excerpt (cinema reopening, programme lead David) written for SVA Gy25 Level 3 Speaking P001 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter första försöket",
+    "intro": "Gå igenom punkterna nedan när du har övat ditt seminarieanförande högt en gång.\nBocka av det som fungerade bra, gör omtagningen högt med ett av dina citat och öppna sedan det kommenterade exemplet för att jämföra.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Berättade du kort vem som talar och i vilket sammanhang precis före varje citat, så att en seminariegrupp som inte har läst texterna lätt hänger med?"
+     },
+     {
+      "id": "C002",
+      "label": "Läste du ett kort, ordagrant citat ur varje tal och lät sedan dina egna ord föra analysen framåt?"
+     },
+     {
+      "id": "C003",
+      "label": "Förklarade du tydligt vilka talaren verkar räkna in i ”vi”, ”oss” eller ”vårt” – och pekade du på konkreta ord runt omkring som stöder din tolkning?"
+     },
+     {
+      "id": "C004",
+      "label": "Lyfte du fram hur en volontär och en förstagångsbesökare skulle kunna höra minst en formulering på olika sätt?"
+     },
+     {
+      "id": "C005",
+      "label": "Omtagning (citat och ordstöd): Välj ett av dina citat. Säg citatet och din tolkning högt. Prova igen och peka ut vilka ord som får dig att tolka ’vi’ just så."
+     },
+     {
+      "id": "C006",
+      "label": "Höll du isär tolkningar som stöds av själva orden och gissningar om talarnas privata avsikter eller publikens faktiska reaktioner?"
+     },
+     {
+      "id": "C007",
+      "label": "Jämförde du de två talen så att seminariegruppen hör din egen huvudpoäng i slutet? (Med lyssnare: stämde svaret på ”Vilka ord i talet minns du som stöd för min tolkning?” med det du ville visa?)"
+     },
+     {
+      "id": "C008",
+      "label": "Talade du fritt utifrån ditt stödordskort (utom vid de avskrivna citaten) i ett lugnt tempo runt 5 minuter, med tydliga övergångar mellan citat och analys?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempel: Vem ryms i talarens ”vi”?",
+    "content": "Exempel på seminarieanförande (transkript)\n\nHej allihopa. Tänk er att ni sitter i biosalongen den här kvällen. Några av er har ägnat hösten åt att ställa lokalen i ordning. Andra har just gått in genom dörren för allra första gången. När någon på scenen säger vi, hur vet ni då om ni är inräknade? Det är den frågan jag har med mig när jag lyssnar på Karin och David.\n\nDet första talet hålls av Karin, en av volontärerna. Hon börjar med färgen som gruppen har skrapat bort, stolarna som de har burit in och ljudanläggningen som de har arbetat med på kvällarna. Där är det lätt att höra vilka hon talar om. För att räknas in här behöver man ha varit med och gjort jobbet. Det räcker alltså inte att sitta i salongen och höra talet. När Karin sedan välkomnar publiken är det fortfarande arbetsgruppen som öppnar dörrarna. De som öppnar dörrarna och de som blir tilltalade har alltså olika roller i rummet.\n\nLyssna nu på Karins sista mening: ”Så känn er som hemma – från och med i kväll är det här vårt rum igen.” Här blir ”vårt” mycket mer mångtydigt. Orden ”känn er som hemma” och ”från och med i kväll” stöder en läsning där hon nu bjuder in hela publiken – även en helt ny besökare – i det gemensamma rummet. Samtidigt lägger sista ordet, ”igen”, till en blick bakåt. För en volontär eller stammis kan ”vårt rum igen” låta som en självklar återkomst till något bekant. För någon som sätter sin fot i biografen för första gången är rummet däremot nytt, även om personen kan känna sig delaktig i ett ”vi” som har en historia före den här kvällen. Vi kan inte veta vad Karin tänkte inom sig, men själva ordvalen rymmer båda de här läsningarna samtidigt.\n\nDirekt efter Karin tar David över. Han ansvarar för filmprogrammet. När han berättar om hösten är det lätt att följa hans vi: det är några som har suttit och valt vilka filmer som ska visas. Som besökare behöver jag inte ha deltagit i ett enda sådant möte. Ändå kan jag känna mig tilltalad en stund senare, när han jämför att se film hemma med att sitta i en biosalong.\n\nLyssna på hur David går från det ena till det andra: ”när ljuset i salongen släcks och vi sitter här tillsammans i mörkret. Då delar vi samma upplevelse”. Här vidgas hans vi. Man behöver varken ha burit stolar eller valt filmerna för att kunna sitta med när ljuset släcks. För den som just kommit in är det ett ganska litet steg att tänka: ja, där sitter ju jag också.\n\nMen vad betyder det att dela en upplevelse? Lägg märke till orden ”här tillsammans”. Dem kan man nästan peka ut på en karta över salongen: samma plats, samma kväll, samma film. Sedan kommer orden ”samma upplevelse”. En lyssnare kan höra det som att David bara beskriver den gemensamma visningen. En annan kan höra en förväntan på att publiken också ska känna något gemensamt. För en volontär kan det vara stort att äntligen se bilder på duken efter alla arbetskvällar. Personen i stolen bredvid kanske är mest nyfiken på hur filmen slutar. Båda kan alltså känna igen sig i Davids beskrivning utan att uppleva kvällen likadant.\n\nHos Karin hör jag gemenskapen tydligast i ordet ”vårt”. Ordet ”igen” påminner mig samtidigt om att andra kan ha en historia här som jag själv saknar. David börjar också hos dem som har arbetat bakom kulisserna, men för hans publik räcker det till slut att vara där när filmen börjar. När jag lyssnar på talen tillsammans blir min fråga därför mer precis: vad behöver jag ha gjort, eller vad behöver jag dela med de andra, för att ordet vi ska kunna gälla också mig? Tack för att ni lyssnade.\n\n---\n\nExempel på stödordskort (till modellpresentationen)\n• Inledning: vem räknas in när talaren säger vi?\n• Karin: arbetsgruppen öppnar för publiken. Slutmeningen: ”Så känn er som hemma – från och med i kväll är det här vårt rum igen.”\n• Inbjudan nu – gemensam historia? Volontär / förstagångsbesökare\n• David: vilka valde filmerna? Vilka ser filmen? ”när ljuset i salongen släcks och vi sitter här tillsammans i mörkret. Då delar vi samma upplevelse”\n• Samma visning – olika känslor inför kvällen\n• Avslutning: vad behöver lyssnaren ha gjort eller dela för att ingå?",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "När någon på scenen säger vi, hur vet ni då om ni är inräknade?",
+      "label": "Presenterar syfte och fokus för seminariet",
+      "explanation": "Talaren slår fast en tydlig och avgränsad fråga direkt i inledningen, vilket gör det lätt för seminariegruppen att veta vad de ska lyssna efter."
+     },
+     {
+      "id": "A002",
+      "anchor": "Hon börjar med färgen som gruppen har skrapat bort, stolarna som de har burit in och ljudanläggningen som de har arbetat med på kvällarna.",
+      "label": "Ger bakgrund till arbetsgruppens vi",
+      "explanation": "Exemplen gör det lätt att höra vilka som ingår i gruppen innan Karin vänder sig till dem som kommit till biografen."
+     },
+     {
+      "id": "A003",
+      "anchor": "De som öppnar dörrarna och de som blir tilltalade har alltså olika roller i rummet.",
+      "label": "Tydlig analys av ett kort citat",
+      "explanation": "I stället för att stapla retoriska termer förklarar talaren rakt och precist vad pronomenparet ”vi” och ”er” gör i situationen."
+     },
+     {
+      "id": "A004",
+      "anchor": "Orden ”känn er som hemma” och ”från och med i kväll” stöder en läsning där hon nu bjuder in hela publiken – även en helt ny besökare – i det gemensamma rummet. Samtidigt lägger sista ordet, ”igen”, till en blick bakåt.",
+      "label": "Pekar ut de ord som skapar mångtydighet",
+      "explanation": "Här ser man hur analysen vilar på exakta ord i slutmeningen. Talaren visar hur en nykomling både kan bjudas in och samtidigt påminnas om att platsen har en historia sedan tidigare."
+     },
+     {
+      "id": "A005",
+      "anchor": "Vi kan inte veta vad Karin tänkte inom sig, men själva ordvalen rymmer båda de här läsningarna samtidigt.",
+      "label": "Skiljer textstöd från gissningar om avsikter",
+      "explanation": "Genom att markera att talarens inre tankar är okända håller analysen sig sakligt till vad språket faktiskt gör."
+     },
+     {
+      "id": "A006",
+      "anchor": "Man behöver varken ha burit stolar eller valt filmerna för att kunna sitta med när ljuset släcks.",
+      "label": "Förklarar hur Davids vi vidgas",
+      "explanation": "Talaren visar konkret varför ”vi sitter här tillsammans i mörkret” fungerar annorlunda än planeringsarbetet tidigare i talet – och knyter samtidigt tillbaka till frågan om förstagångsbesökaren."
+     },
+     {
+      "id": "A007",
+      "anchor": "En lyssnare kan höra det som att David bara beskriver den gemensamma visningen. En annan kan höra en förväntan på att publiken också ska känna något gemensamt.",
+      "label": "Fördjupar med kritisk granskning av retoriken",
+      "explanation": "Talaren prövar två sätt att förstå upplevelsen som David beskriver. Båda tolkningarna går att följa tillbaka till hans ord."
+     },
+     {
+      "id": "A008",
+      "anchor": "David börjar också hos dem som har arbetat bakom kulisserna, men för hans publik räcker det till slut att vara där när filmen börjar.",
+      "label": "Samlar jämförelsen mellan båda talen i slutet",
+      "explanation": "Efter poängen om Karins ord ”igen” visar talaren hur David knyter gemenskapen till själva visningen. En kort paus mellan de två talarna kan göra jämförelsen lättare att följa."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P002",
+   "title": "Vems ord står inom citattecknen?",
+   "taskType": "presentation",
+   "instruction": {
+    "title": "Vems ord står inom citattecknen?",
+    "content": "Uppgift\nHåll ett förberett, argumenterande anförande på cirka 5 minuter på ett redaktionsmöte för en lokal tidskrift. Redaktionen känner redan till intervjun i Material A och behöver nu ditt råd om hur intervjupersonens uttalande ska publiceras i en kort faktaruta (se Material B).\n\nRekommendera ett av de två utkasten i Material B – eller föreslå en egen, exakt tredje formulering. Läs upp den del av intervjun och det publiceringsförslag som är viktigast för ditt val. Förklara vad en läsare rimligen kan uppfatta av respektive version, bemöt det starkaste redaktionella skälet för att välja annorlunda och ge redaktionen ett tydligt råd om vad som bör tryckas.\n\nDu väljer själv vad som väger tyngst för dig – till exempel ordagrann noggrannhet, sammanhang, intervjupersonens egen röst eller läsbarhet. Du behöver inga förkunskaper om pressetik eller medielagstiftning.\n\n1. Förbered dig\n• Läs Material A och Material B.\n• Bestäm vilken lösning du rekommenderar (Utkast 1, Utkast 2 eller en egen tredje formulering).\n• Skriv stödord för dina argument. Anteckna också exakt hur ditt publiceringsförslag ska lyda och vilka ord ur intervjun du tänker läsa högt.\n\n2. Öva högt\n• Lägg undan materialen (utom ditt publiceringsförslag och dina utvalda ord ur intervjun). Öva högt i cirka 5 minuter med stödorden som hjälp, som om du talade inför redaktionen.\n• Övningen fungerar helt på egen hand och offline – du behöver ingen mikrofon, inspelning eller uppladdning.\n• Om någon lyssnar, fråga efteråt: ”Vad uppfattade du att jag rekommenderade redaktionen att trycka, och vilket skäl fastnade hos dig?”\n\n3. Finslipa och prova igen\n• Öppna självgranskningen och gör omtagningen: Läs ditt publiceringsförslag högt. Välj sedan några ord ur intervjun som har behållits, ändrats eller lämnats utanför. Förklara vad just det valet kan betyda för läsaren.\n• Jämför sedan med det kommenterade exemplet."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Utdrag ur intervju vid en tyst läskväll (Fiktivt Pluggix-exempel)",
+     "content": "Sammanhang: En reporter från den lokala tidskriften pratar med besökaren Sanna direkt efter en ”tyst läskväll” på biblioteket, där deltagarna läser egna böcker tillsammans i samma rum utan att prata.\n\nReportern: Hur var det att sitta här och läsa i tystnad tillsammans med andra?\n\nSanna: Jag var faktiskt lite skeptisk innan jag kom hit. Hemma blir jag lätt störd av mobilen eller disken, så jag tänkte att – nej, jag behövde väl mest en anledning att komma hemifrån. Men just i kväll hjälpte den gemensamma tystnaden mig att verkligen landa i boken. Det var skönt att se andra sitta kvar med sina böcker, även om jag i vanliga fall gillar att prata om en bok medan jag läser den.",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix interview excerpt (silent reading evening, Sanna) written for SVA Gy25 Level 3 Speaking P002 (2026)."
+    },
+    {
+     "id": "S002",
+     "mediaType": "text",
+     "title": "Material B: Redaktionens två utkast inför publicering (Fiktivt Pluggix-exempel)",
+     "content": "Redaktionen behöver korta ner uttalandet så att det får plats i en kort faktaruta om läskvällen. Här är två utkast som diskuteras:\n\nUtkast 1 – Kortare ordagrant citat\nSanna beskriver kvällens läsning så här: ”Men just i kväll hjälpte den gemensamma tystnaden mig att verkligen landa i boken.”\n\nUtkast 2 – Referat utan citattecken\nSanna berättar att hon var skeptisk före besöket och mest behövde komma hemifrån. Under läskvällen hjälpte tystnaden henne att komma in i boken.",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix editorial publication drafts (fact box) written for SVA Gy25 Level 3 Speaking P002 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter första försöket",
+    "intro": "Gå igenom punkterna nedan när du har övat ditt anförande högt en gång.\nBocka av det som fungerade bra, gör omtagningen högt utifrån ditt eget publiceringsförslag och öppna sedan det kommenterade exemplet för att jämföra.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Framgår det vilket förslag du rekommenderar redaktionen att trycka?"
+     },
+     {
+      "id": "C002",
+      "label": "Läste du upp ditt publiceringsförslag och de viktigaste orden ur intervjun så att redaktionen lätt kunde jämföra dem enbart med örat?"
+     },
+     {
+      "id": "C003",
+      "label": "Förklarade du konkret vad en läsare kan uppfatta olika beroende på vilka ord som behålls, ändras eller stryks?"
+     },
+     {
+      "id": "C004",
+      "label": "Lyfte du fram det starkaste redaktionella skälet för att välja annorlunda och bemötte det sakligt utifrån vad som väger tyngst för dig?"
+     },
+     {
+      "id": "C005",
+      "label": "Omtagning (gäller alla tre vägval): Läs ditt publiceringsförslag högt. Välj sedan några ord ur intervjun som har behållits, ändrats eller lämnats utanför. Förklara vad just det valet kan betyda för läsaren."
+     },
+     {
+      "id": "C006",
+      "label": "Vad får läsaren med sig från din version? Finns det något i Sannas svar som får mindre plats eller mindre tyngd?"
+     },
+     {
+      "id": "C007",
+      "label": "Avslutade du med en konkret formulering som en redaktör faktiskt skulle kunna skicka direkt till tryck? (Med lyssnare: stämde svaret på vad du rekommenderade och vilket skäl som fastnade med din egen avsikt?)"
+     },
+     {
+      "id": "C008",
+      "label": "Talade du fritt utifrån dina stödord (utom vid själva formuleringarna du läste upp) i ett lugnt tempo runt 5 minuter?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempel: Vems ord står inom citattecknen?",
+    "content": "Exempel på argumenterande anförande (transkript)\n\nHej allihopa. Vi ska bestämma hur vi återger Sannas svar från den tysta läskvällen i vår korta faktaruta. Båda förslagen ger plats åt något viktigt i Sannas svar. Frågan är vad vi vill att läsaren ska få med sig från just faktarutan. Mitt råd till redaktionen är ändå tydligt: vi bör trycka Utkast 1.\n\nLåt oss först höra hur Utkast 1 faktiskt låter i jämförelse med intervjun. I Utkast 1 står det: Sanna beskriver kvällens läsning så här: ”Men just i kväll hjälpte den gemensamma tystnaden mig att verkligen landa i boken.” Här är det alltså en hel, sammanhängande mening direkt ur intervjun, utan att vi har stuvat om orden. För mig finns det två starka skäl att välja just den här versionen i en kort faktaruta.\n\nDet första skälet är avgränsningen i orden. Jag skulle behålla orden ”just i kväll”. Då hör läsaren hur försiktigt Sanna uttrycker sig. Hon berättar vad som hjälpte henne den här gången. Hur hon helst läser annars får vi faktiskt inte veta av det korta citatet. Även referatet håller sig till den kvällen. Lyssna på hur det börjar: ”Under läskvällen”. Där får läsaren veta när det hände. När Sanna själv säger ”just i kväll” hör jag dessutom hur hon lägger tonvikten på tillfället. Det är en liten skillnad som jag gärna vill att läsaren ska få höra.\n\nDet andra skälet handlar om hennes egen röst. I intervjun säger Sanna att tystnaden hjälpte henne att ”verkligen landa i boken”. Det är ett levande uttryck som känns personligt och konkret. I Utkast 2 har det bytts ut mot ”komma in i boken”. Det är helt korrekt svenska, men det låter mer som en redaktörs sammanfattning än som en besökare som precis lagt ifrån sig boken på biblioteket. I en liten faktaruta gör ett enda personligt uttryck stor skillnad för att texten ska kännas nära läsarna.\n\nSamtidigt behöver vi vara ärliga med vad Utkast 1 inte får med – och där har Utkast 2 faktiskt en tydlig styrka. I Utkast 2 står det att ”hon var skeptisk före besöket och mest behövde komma hemifrån”. Där får läsaren följa en liten vändning: först tvekade hon inför att gå dit, sedan upptäckte hon att tystnaden hjälpte henne att läsa. Den rörelsen går förlorad om vi trycker Utkast 1 ensamt, och för en läsare som själv är skeptisk till tysta läskvällar kan det sammanhanget absolut väga tungt.\n\nDessutom bör vi notera en begränsning som gäller båda utkasten. I slutet av intervjun gör Sanna ett viktigt tillägg när hon säger ”även om jag i vanliga fall gillar att prata om en bok medan jag läser den”. Ingen av de två versionerna tar med det tillägget. Den som bara läser faktarutan får alltså aldrig veta att Sanna också uppskattar att prata om en bok medan hon läser den. Just därför tycker jag att orden ”just i kväll” i Utkast 1 blir ännu viktigare – de ger läsaren en anledning att stanna upp innan en enda lyckad kväll blir en slutsats om hur Sanna brukar läsa.\n\nNär jag väger sammanhanget i Utkast 2 mot rösten och precisionen i Utkast 1 väger Utkast 1 tyngst för just en kort faktaruta. Resten av artikeln kan ge bakgrunden till vad en tyst läskväll är, medan faktarutan vinner på en äkta besökarröst som är ordagrant återgiven. Mitt konkreta förslag är därför att redaktionen trycker Utkast 1 exakt som det står: Sanna beskriver kvällens läsning så här: ”Men just i kväll hjälpte den gemensamma tystnaden mig att verkligen landa i boken.” Tack för ordet.\n\n---\n\nExempel på stödordskort (till modellpresentationen)\n• Råd direkt: tryck Utkast 1 i faktarutan\n• Utkast 1 (exakt): Sanna beskriver kvällens läsning så här: ”Men just i kväll hjälpte den gemensamma tystnaden mig att verkligen landa i boken.”\n• Skäl 1 (avgränsning): ”just i kväll” visar försiktighet → gäller den här gången\n• Skäl 2 (röst): ”verkligen landa i boken” (personligt) vs. ”komma in i boken” (mer redaktionellt)\n• Medgivande till Utkast 2: visar vändningen från skeptisk/komma hemifrån till positiv upplevelse\n• Gemensam begränsning: inget av utkasten tar med att hon i vanliga fall gillar att prata om böcker\n• Slutsats: artikeln ger bakgrund, faktarutan behöver en äkta röst → tryck Utkast 1 ordagrant",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Båda förslagen ger plats åt något viktigt i Sannas svar. Frågan är vad vi vill att läsaren ska få med sig från just faktarutan. Mitt råd till redaktionen är ändå tydligt: vi bör trycka Utkast 1.",
+      "label": "Saklig inledning med tydligt råd",
+      "explanation": "Talaren erkänner direkt att valet inte är självklart och ger sedan redaktionen sitt besked utan omsvep, vilket skapar en tydlig ram för resten av anförandet."
+     },
+     {
+      "id": "A002",
+      "anchor": "Här är det alltså en hel, sammanhängande mening direkt ur intervjun, utan att vi har stuvat om orden.",
+      "label": "Markerar vad som gör citatet ordagrant",
+      "explanation": "Efter att ha läst upp Utkast 1 förklarar talaren direkt vad redaktionen ska fästa sig vid: att orden inom citattecknen är oförändrade och sammanhängande."
+     },
+     {
+      "id": "A003",
+      "anchor": "Jag skulle behålla orden ”just i kväll”. Då hör läsaren hur försiktigt Sanna uttrycker sig. Hon berättar vad som hjälpte henne den här gången. Hur hon helst läser annars får vi faktiskt inte veta av det korta citatet.",
+      "label": "Kopplar enskilda ord till läsarens uppfattning",
+      "explanation": "Med korta, talnära meningar visar talaren exakt vad uttrycket ”just i kväll” gör – och är samtidigt ärlig med vad det korta citatet lämnar utanför. Som framförandeförslag kan en kort paus före ”Hur hon helst läser annars” framhäva nyansen."
+     },
+     {
+      "id": "A004",
+      "anchor": "Det är ett levande uttryck som känns personligt och konkret. I Utkast 2 har det bytts ut mot ”komma in i boken”.",
+      "label": "Gör skillnaden i ordval hörbar",
+      "explanation": "Genom att ställa ”verkligen landa i boken” mot ”komma in i boken” gör talaren skillnaden mellan besökarens egen röst och ett neutralt referat omedelbart hörbar."
+     },
+     {
+      "id": "A005",
+      "anchor": "Där får läsaren följa en liten vändning: först tvekade hon inför att gå dit, sedan upptäckte hon att tystnaden hjälpte henne att läsa.",
+      "label": "Ger motalternativet dess starkaste skäl",
+      "explanation": "Talaren ger Utkast 2 ett ärligt erkännande och förklarar varför just sammanhanget kan betyda mycket för läsare som själva tvekar inför en tyst läskväll."
+     },
+     {
+      "id": "A006",
+      "anchor": "Ingen av de två versionerna tar med det tillägget. Den som bara läser faktarutan får alltså aldrig veta att Sanna också uppskattar att prata om en bok medan hon läser den.",
+      "label": "Visar vad båda utkasten utelämnar",
+      "explanation": "Talaren går tillbaka till intervjun och visar vad läsaren skulle behöva läsa där för att få veta mer om Sannas läsvanor."
+     },
+     {
+      "id": "A007",
+      "anchor": "Resten av artikeln kan ge bakgrunden till vad en tyst läskväll är, medan faktarutan vinner på en äkta besökarröst som är ordagrant återgiven.",
+      "label": "Väger skälen mot just faktarutans funktion",
+      "explanation": "Talaren knyter sitt avgörande till själva texttypen (en kort faktaruta), vilket gör slutsatsen praktiskt användbar på ett redaktionsmöte."
+     },
+     {
+      "id": "A008",
+      "anchor": "Mitt konkreta förslag är därför att redaktionen trycker Utkast 1 exakt som det står:",
+      "label": "Avslutar med ett beslutsklart förslag",
+      "explanation": "Genom att avsluta med en exakt publiceringsformulering får redaktionen ett färdigt underlag att ta ställning till direkt."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P003",
+   "title": "Vad tar frågan för givet?",
+   "taskType": "discussion",
+   "instruction": {
+    "title": "Vad tar frågan för givet?",
+    "content": "Uppgift\nNi sitter i arbetsgruppen för en ny utställning på ett museum och ska ta fram ett råd till museet om vilken inledningsfråga som ska stå på inbjudan till invånarna (se Material A).\nSamtalet är ett sakligt arbetsmöte på cirka 5–6 minuter totalt, inklusive att ni läser upp och prövar formuleringen högt. Ni behöver ingen inspelning, ljuduppspelning eller externa verktyg.\n\n1. Förbered dig och börja (två och två)\n• Båda läser arbetsanteckningen i Material A.\n• Den ena läser upp museets ursprungliga fråga högt för den andra.\n• Den andra berättar direkt vilket svar som först dök upp i huvudet.\n• Den första frågar vilka ord i frågan som ledde till just det svaret och ger sedan en annan möjlig tolkning.\n\n2. Undersök och pröva ett förslag (cirka 5–6 minuter totalt)\n• Välj ett ordval i utkastet och undersök det lite närmare utifrån museets syfte i Material A.\n• Bestäm om ni vill behålla originalfrågan, byta ut den mot en ny formulering eller behålla den och lägga till en kort följdfråga.\n• Prova hur frågan låter högt. Den ena läser upp den föreslagna inbjudan, och den andra svarar kort som en tänkbar invånare och förklarar sedan hur själva ordvalen styrde svaret.\n• Använd svaret för att slipa vidare på eller försvara ert förslag. Båda ska bidra med skäl, ställa minst en äkta fråga och svara på något som den andra faktiskt sa.\n• Om ni inte blir överens kan ni avsluta med att ge museet två exakta alternativ och förklara vad respektive formulering prioriterar.\n\n3. Öva själv inför ett samtal (soloförberedelse)\nHar du ingen samtalspartner just nu? Då kan du göra övningen högt på egen hand med mobilen:\n• Läs Material A och din kollegas kommentar nedan:\n  ”Jag skulle behålla frågan. När jag läste ’sparat’ tänkte jag direkt på min gamla matlåda. Jag visste genast vad jag kunde berätta om.”\n• Svara kollegan högt: bemöt skälet och föreslå eller försvara en exakt formulering för inbjudan.\n• Prova att svara på din valda fråga högt med ett konkret exempel.\n• Omtagning: Läs frågan högt en gång till. Vilket svar kom först för dig? Peka ut de ord som kan ha lett dig dit.\n\n4. Granska och jämför\n• Öppna självgranskningen för att kolla ert samtal eller din soloförberedelse.\n• Jämför sedan med exempelsamtalet."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Arbetsanteckning – Inbjudan till ny vardagsutställning (Fiktivt Pluggix-exempel)",
+     "content": "Bakgrund och syfte\nMuseet planerar en ny utställning som ska dokumentera vardagslivet i dag. I det här första skedet vill vi samla in berättelser och förslag från människor som bor här.\n\nVad invånarna kan bidra med\n• Deltagarna kan berätta om något de äger, minns, lånar eller förbrukar i vardagen.\n• Ingen behöver skänka eller lämna in ett fysiskt föremål i det här skedet.\n\nKrav på inbjudan\nInbjudan ska sitta på affischer i kollektivtrafiken och delas i lokala kanaler. Vi behöver därför en kort och konkret inledningsfråga som fångar intresset direkt och som människor känner lust att svara på.\n\nNuvarande utkast till inledningsfråga\n”Vad har du sparat som nästa generation borde få se?”",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix working note (museum exhibition invitation draft) written for SVA Gy25 Level 3 Speaking P003 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter samtalet",
+    "intro": "Gå igenom punkterna nedan efter ert arbetsmöte (eller efter din soloförberedelse).\nChecklistan fungerar oavsett om ni valde att behålla originalfrågan, skriva om den eller lägga till en följdfråga.\nÖppna sedan exempelsamtalet för att jämföra.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Två och två: Läste en av er museets ursprungliga fråga högt så att den andra fick ge sitt spontana första svar och peka ut vilka ord som styrde det?"
+     },
+     {
+      "id": "C002",
+      "label": "Undersökte ni (eller du i soloförberedelsen) minst ett konkret ordval i utkastet och kopplade det tydligt till museets syfte i Material A?"
+     },
+     {
+      "id": "C003",
+      "label": "Höll ni isär vad ni själva faktiskt hörde i formuleringen och vad andra invånare eventuellt skulle kunna uppfatta, utan att påstå hur de flesta tänker?"
+     },
+     {
+      "id": "C004",
+      "label": "Två och två: Bidrog båda med egna skäl, ställde minst en äkta följdfråga och svarade på något som den andra faktiskt sa?"
+     },
+     {
+      "id": "C005",
+      "label": "Provade ni hur ert förslag låter högt – genom att en läste inbjudan och den andra svarade kort som en tänkbar invånare – och använde svaret för att slipa eller försvara rådet?"
+     },
+     {
+      "id": "C006",
+      "label": "Oavsett om ni behöll utkastet, skrev om det eller lade till en följdfråga: vägde ni både fördelen och en möjlig nackdel med er lösning?"
+     },
+     {
+      "id": "C007",
+      "label": "Solo (omtagning): Läs frågan högt en gång till. Vilket svar kom först för dig? Peka ut de ord som kan ha lett dig dit. Bemötte du också kollegans matlådeexempel sakligt?"
+     },
+     {
+      "id": "C008",
+      "label": "Avslutade ni med en exakt formulering som museet faktiskt kan trycka på affischen – eller två exakta alternativ med tydliga skäl för vad respektive val prioriterar?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempelsamtal: Vad tar frågan för givet?",
+    "content": "Exempelsamtal (Nadia och Oskar i utställningens arbetsgrupp)\n\nNadia: Ska vi börja med att höra hur museets utkast faktiskt låter? Jag läser det precis som det står: ”Vad har du sparat som nästa generation borde få se?” Vad var det första du kom att tänka på?\nOskar: Jag tänkte direkt på min morfars gamla armbandsur som ligger i en låda hemma. En sådan där sak man verkligen är rädd om.\nNadia: Vilka ord i frågan fick dig att tänka på just klockan?\nOskar: Framför allt ordet ”sparat”, ihop med ”nästa generation”. Det fick mig att leta efter ett minnesföremål man behåller i många år – inte något man använder till vardags.\nNadia: Precis det reagerade jag på också. I arbetsanteckningen står det ju att folk kan berätta om något de lånar eller förbrukar, och att ingen behöver lämna in ett föremål. Om en affisch frågar vad man har ”sparat” finns risken att en del läsare tänker att vardagssaker som tar slut inte räknas – även om vi förstås inte kan veta hur alla skulle tolka ordet.\nOskar: Samtidigt gjorde ”sparat” att jag fick en konkret bild i huvudet på en sekund. Jag undrar om en mer allmän fråga tappar det drivet. Har du något förslag på hur vi skulle kunna formulera om den?\nNadia: Om vi frågar så här: ”Vad i din vardag säger något om hur vi lever i dag?” Vad skulle du svara om du såg det på bussen?\nOskar: Att jag kollar mobilen så fort jag får en minut över.\nNadia: Vad i frågan fick dig att tänka på just det?\nOskar: När du sa ”hur vi lever” började jag leta efter något som gäller nästan alla. Jag hade aldrig kommit på att berätta om borrmaskinen jag lånar av min granne.\nNadia: Då fick du faktiskt ett svar direkt. Och mobilvanor hör ju till vardagen. Men jag ville också få fram sådana små berättelser som den om din granne. Hur kan vi fråga så att den också får plats?\nOskar: Så reagerade jag när jag hörde din fråga. Någon annan på bussen kanske hade tänkt på något mer personligt. Men om vi vill styra bort från stora samhällstrender kan vi kanske behålla det konkreta, fast utan ”sparat” och utan ”hur vi lever”. Till exempel: ”Vilken sak i din vardag – som du äger, lånar eller använder upp – borde finnas med i en utställning om i dag?”\nNadia: Får jag höra hur den låter om vi kortar den lite för en affisch? Vad säger du om: ”Vilken sak i din vardag – något du äger, lånar eller gör slut på – borde nästa generation få höra om?”\nOskar: Om jag svarar spontant på den tänker jag faktiskt på busskortet eller den där borrmaskinen jag lånar. Och ”få höra om” gör det tydligare att det är en berättelse vi vill ha, inte att folk ska skänka bort sina grejer.\nNadia: Ja, den håller kvar ett tydligt fokus på en konkret sak, samtidigt som den öppnar för mer än det man sparat i en låda. Den är några ord längre än museets utkast. För mig är exemplen värda den extra raden, men jag skulle vilja se hur frågan ser ut på själva affischen.\nOskar: Då tycker jag att vi har ett tydligt råd till museet. Vårt förslag till ny affischfråga är: ”Vilken sak i din vardag – något du äger, lånar eller gör slut på – borde nästa generation få höra om?”\nNadia: Perfekt. Då skriver vi in den formuleringen och förklarar kort vad vi vann och vad den kostar i längd.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Framför allt ordet ”sparat”, ihop med ”nästa generation”. Det fick mig att leta efter ett minnesföremål man behåller i många år – inte något man använder till vardags.",
+      "label": "Kopplar första svaret till exakta ord",
+      "explanation": "Oskar stannar inte vid att nämna klockan, utan pekar ut precis vilka två uttryck i originalfrågan som styrde hans tanke mot ett minnesföremål."
+     },
+     {
+      "id": "A002",
+      "anchor": "Om en affisch frågar vad man har ”sparat” finns risken att en del läsare tänker att vardagssaker som tar slut inte räknas – även om vi förstås inte kan veta hur alla skulle tolka ordet.",
+      "label": "Kopplar ordval till syfte utan att övertolka",
+      "explanation": "Nadia prövar ordet ”sparat” mot museets uppdrag i Material A och markerar samtidigt nyanserat att det handlar om en risk, inte en säker kunskap om alla läsare."
+     },
+     {
+      "id": "A003",
+      "anchor": "Samtidigt gjorde ”sparat” att jag fick en konkret bild i huvudet på en sekund. Jag undrar om en mer allmän fråga tappar det drivet.",
+      "label": "Lyfter originalets styrka med en äkta fråga",
+      "explanation": "Oskar visar vad som kan gå förlorat om man ändrar för snabbt och bjuder in Nadia att testa ett konkret motförslag."
+     },
+     {
+      "id": "A004",
+      "anchor": "När du sa ”hur vi lever” började jag leta efter något som gäller nästan alla. Jag hade aldrig kommit på att berätta om borrmaskinen jag lånar av min granne.",
+      "label": "Förklarar hur en ny formulering styrde svaret",
+      "explanation": "Efter att ha svarat spontant på Nadias testfråga pekar Oskar ut precis vilket uttryck som drog honom mot en allmän vana i stället för en liten vardagsberättelse."
+     },
+     {
+      "id": "A005",
+      "anchor": "Då fick du faktiskt ett svar direkt. Och mobilvanor hör ju till vardagen. Men jag ville också få fram sådana små berättelser som den om din granne. Hur kan vi fråga så att den också får plats?",
+      "label": "Omprövar sitt eget förslag utifrån partnerns svar",
+      "explanation": "Nadia tar Oskars reaktion på allvar, ger hans svar rätt och använder insikten för att föra samtalet vidare mot en skarpare formulering."
+     },
+     {
+      "id": "A006",
+      "anchor": "Så reagerade jag när jag hörde din fråga. Någon annan på bussen kanske hade tänkt på något mer personligt.",
+      "label": "Skiljer egen reaktion från andra invånares",
+      "explanation": "Oskar påminner om att en persons reaktion inte bevisar hur de flesta skulle svara, men ändå räcker som ett sakligt skäl att pröva ett annat ordval."
+     },
+     {
+      "id": "A007",
+      "anchor": "Och ”få höra om” gör det tydligare att det är en berättelse vi vill ha, inte att folk ska skänka bort sina grejer.",
+      "label": "Stämmer av effekten av en justerad detalj",
+      "explanation": "När Nadia prövar den kortade affischfrågan visar Oskar hur ett enskilt uttryck löser ett konkret krav i Material A – att ingen behöver lämna in ett fysiskt föremål."
+     },
+     {
+      "id": "A008",
+      "anchor": "Den är några ord längre än museets utkast. För mig är exemplen värda den extra raden, men jag skulle vilja se hur frågan ser ut på själva affischen.",
+      "label": "Väger vinst mot kostnad innan slutrådet",
+      "explanation": "Nadia väger exemplens värde mot frågans längd. Hon föreslår att gruppen tittar på affischen för att bedöma hur formuleringen fungerar där."
+     }
+    ]
+   }
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Level3_Speaking_P001-P003.xlsx"
+}

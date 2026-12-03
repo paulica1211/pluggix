@@ -1,0 +1,345 @@
+{
+ "subject": "sva",
+ "level": "lgr22_year_9",
+ "skill": "speaking",
+ "schemaVersion": "v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "Vad får någon att känna sig välkommen?",
+   "taskType": "presentation",
+   "instruction": {
+    "title": "Vad får någon att känna sig välkommen?",
+    "content": "Uppgift\nHåll en kort, muntlig presentation (2–3 minuter) för dina klasskamrater utifrån scenen i Material A. Dina lyssnare har inte läst texten. Berätta kort vad som händer. Välj sedan en detalj och förklara hur du tror att den kan påverka någon som är ny i gruppen.\n\n1. Förbered dig\n• Läs Material A en gång i lugn och ro.\n• Skriv ner några korta stödord på ett papper eller i mobilen för tre saker:\n  – Vad som händer i scenen (så att en klasskamrat som inte har läst texten hänger med).\n  – Den detalj du väljer att lyfta fram.\n  – Vad du tycker att detaljen visar om att ta emot någon som är ny.\n• Om du vill utveckla din tanke: hade samma handling kunnat kännas annorlunda för någon annan? Förklara varför.\n\n2. Prova högt\n• Lägg undan texten och tala med hjälp av dina stödord.\n• Tala högt för dig själv i 2–3 minuter, som om du stod framför klassen.\n• Du behöver ingen kompis, mikrofon eller inspelning för att genomföra övningen.\n\n3. Välj en sak att förbättra\n• Öppna självgranskningen, välj en sak att öva på och prova den delen högt igen. Sedan kan du jämföra med det kommenterade exemplet och prova en gång till om du vill."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Första kvällen i hallen (Originalscen av Pluggix)",
+     "content": "Första kvällen i hallen\n\nRami stod innanför dörren till idrottshallen med gympapåsen i handen. Det var hans första kväll i bordtennisklubben. Bollar smattrade mot borden och flera ungdomar skrattade vid väggen.\n\nTränaren Sandra fick syn på honom direkt. Hon klappade i händerna tills det blev tyst i hela hallen och vinkade fram honom bredvid sig.\n\n– Hörni, alla! ropade hon glatt. Det här är Rami. Han är här och tränar med oss för första gången i dag. Nu säger vi ett stort hej!\n\nFemton personer vände sig om och sade hej i kör. Rami log snabbt och tittade ner på sina skor.\n\nEn minut senare, när alla skulle para ihop sig, gick en tjej som hette Alva förbi. Hon stannade inte för att fråga om hans skola eller var han bodde. Hon räckte bara fram ett extra racket och nickade mot det bortersta bordet.\n\n– Vill du slå lite vid bord fyra? Jag missar ändå varannan serve i början.\n\nRami tog emot racketet och gick efter henne.",
+     "mediaRef": "",
+     "citation": "Original Pluggix Swedish scene (\"Första kvällen i hallen\") written for SVA Lgr22 Year 9 Speaking P001 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter första försöket",
+    "intro": "Välj en sak som du vill pröva igen. Säg den delen av presentationen högt och bocka av punkten när du har övat på den. Du kan sedan öppna exemplet och jämföra med ditt eget sätt att berätta.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Tänk på en klasskamrat som inte har läst Material A. Fick lyssnaren veta tillräckligt om platsen och situationen i början för att förstå din detalj?"
+     },
+     {
+      "id": "C002",
+      "label": "Prova meningen där du går från att berätta om scenen till att lyfta fram din detalj. Hörs det vilken detalj du vill prata mer om?"
+     },
+     {
+      "id": "C003",
+      "label": "Gå tillbaka till din detalj och säg två meningar högt. Berätta först vad personen gjorde. Säg sedan vad det kan ha betytt för Rami och varför du tänker så."
+     },
+     {
+      "id": "C004",
+      "label": "Kontrollera att du skiljer på vad som faktiskt händer i scenen och vad du själv gissar att Rami eller någon annan känner."
+     },
+     {
+      "id": "C005",
+      "label": "Prova övergången från scenen till din egen tanke högt. Var kan du göra en kort paus så att en lyssnare hinner följa med?"
+     },
+     {
+      "id": "C006",
+      "label": "Testade du att utveckla din tanke, till exempel genom att fundera på om samma handling hade kunnat kännas annorlunda för någon annan?"
+     },
+     {
+      "id": "C007",
+      "label": "Titta på ett av dina stödord. Kan du lyfta blicken och säga nästa tanke med egna ord?"
+     },
+     {
+      "id": "C008",
+      "label": "Säg din sista mening högt igen. Vilken tanke vill du att klasskamraterna ska ta med sig? Hörs den i avslutningen?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempel: Vad får någon att känna sig välkommen?",
+    "content": "Exempel på muntlig presentation (transkript)\n\nHej allihopa. I dag ska jag prata om vad som egentligen får någon att känna sig välkommen när man kommer till en ny plats.\n\nJag utgår från en kort scen som heter ”Första kvällen i hallen”. Den handlar om Rami, som kommer till en bordtennisklubb för att träna där för första gången. När han står innanför dörren är hallen full av ljud och bollar som studsar. Då får tränaren Sandra syn på honom. Hon klappar i händerna tills det blir helt tyst, vinkar fram Rami och ber gruppen att säga hej. Femton personer vänder sig om och hälsar. Rami ler snabbt och tittar ner på sina skor. En minut senare kommer en tjej som heter Alva förbi. Hon räcker fram ett extra racket och frågar om han vill spela vid bord fyra. Sedan skojar hon om att hon själv brukar missa varannan serve i början.\n\nJag fastnade för att hela hallen blir tyst. Sandra vill nog att alla ska veta vem Rami är. Det kanske är skönt att alla redan kan ens namn när man ska hitta någon att spela med. Fast tänk att stå där just när femton personer vänder sig om. Vi vet ju inte säkert vad Rami tänker när han tittar ner på skorna – han kan vara blyg, eller bara lite överraskad. Men för mig visar ögonblicket hur starkt det känns att plötsligt få allas blickar på sig.\n\nSamtidigt tror jag att samma hälsning hade kunnat kännas helt annorlunda för någon annan. Tänk om det jobbigaste för mig som ny är att behöva gå fram till var och en och säga vad jag heter. Då skulle jag nog bli lättad om Sandra tog första steget. Men jag kan också tänka mig en kväll när jag helst bara skulle vilja börja spela. Då hade Alvas fråga passat mig. Det enda jag hade behövt svara på var om jag ville följa med till bord fyra.\n\nDet får mig att tänka att ett bra välkomnande inte alltid handlar om att höras mest. Ibland räcker det att någon ser dig, visar att du har en plats och gör det lätt att komma igång. Tack för att ni lyssnade.\n\n---\n\nExempel på stödord (till modellpresentationen)\n• Situationen: Rami, första kvällen i bordtennisklubben, tränaren Sandra + Alva\n• Min detalj: Sandra klappar i händerna – tyst i hallen – 15 personer vänder sig om – Rami tittar ner på skorna\n• Min tanke: menar väl – alla lär sig hans namn – många blickar på en gång\n• Annan person: slippa presentera sig – eller hellre börja spela direkt\n• Slutsats: bli sedd – få en plats – komma i gång",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Hej allihopa. I dag ska jag prata om vad som egentligen får någon att känna sig välkommen när man kommer till en ny plats.",
+      "label": "Vänder sig direkt till klasskamraterna",
+      "explanation": "Talaren hälsar på lyssnarna och berättar direkt vad presentationen handlar om, vilket gör det lätt att hänga med från första sekunden."
+     },
+     {
+      "id": "A002",
+      "anchor": "Den handlar om Rami, som kommer till en bordtennisklubb för att träna där för första gången.",
+      "label": "Kort sammanhang för den som inte har läst texten",
+      "explanation": "På en enda mening får klasskamraterna veta vem Rami är och var scenen utspelar sig, utan att bakgrunden blir för lång."
+     },
+     {
+      "id": "A003",
+      "anchor": "Jag fastnade för att hela hallen blir tyst. Sandra vill nog att alla ska veta vem Rami är. Det kanske är skönt att alla redan kan ens namn när man ska hitta någon att spela med. Fast tänk att stå där just när femton personer vänder sig om.",
+      "label": "Korta tankeenheter som passar örat",
+      "explanation": "Korta, talnära meningar gör det lättare att både tala med pauser och lyssna. Talaren väger Sandras goda avsikt mot hur ögonblicket kan kännas för Rami."
+     },
+     {
+      "id": "A004",
+      "anchor": "Vi vet ju inte säkert vad Rami tänker när han tittar ner på skorna – han kan vara blyg, eller bara lite överraskad.",
+      "label": "Skiljer på fakta i scenen och egen tolkning",
+      "explanation": "Genom att säga ”Vi vet ju inte säkert” visar talaren att leendet och blicken ner mot skorna går att tolka på mer än ett sätt."
+     },
+     {
+      "id": "A005",
+      "anchor": "Samtidigt tror jag att samma hälsning hade kunnat kännas helt annorlunda för någon annan.",
+      "label": "Tydlig muntlig övergång till nytt perspektiv",
+      "explanation": "Ordet ”Samtidigt” hjälper lyssnaren att höra att talaren nu breddar resonemanget och prövar hur en annan person hade reagerat."
+     },
+     {
+      "id": "A006",
+      "anchor": "Tänk om det jobbigaste för mig som ny är att behöva gå fram till var och en och säga vad jag heter. Då skulle jag nog bli lättad om Sandra tog första steget.",
+      "label": "Utvecklar tanken med ett konkret exempel",
+      "explanation": "Talaren visar ett rimligt skäl till varför Sandras hälsning faktiskt kan kännas hjälpsam, vilket gör presentationen mer nyanserad."
+     },
+     {
+      "id": "A007",
+      "anchor": "Men jag kan också tänka mig en kväll när jag helst bara skulle vilja börja spela. Då hade Alvas fråga passat mig. Det enda jag hade behövt svara på var om jag ville följa med till bord fyra.",
+      "label": "Ställer två sätt att välkomna bredvid varandra",
+      "explanation": "Genom att knyta tillbaka till Alva skapar talaren en tydlig kontrast som leder fram till den egna slutsatsen."
+     },
+     {
+      "id": "A008",
+      "anchor": "Ibland räcker det att någon ser dig, visar att du har en plats och gör det lätt att komma igång. Tack för att ni lyssnade.",
+      "label": "Tydlig slutsats och naturligt avslut",
+      "explanation": "Avslutningen sammanfattar huvudtanken i en enkel mening och rundar av på ett sätt som låter naturligt inför en skolklass."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P002",
+   "title": "Vem får välja musiken?",
+   "taskType": "discussion",
+   "instruction": {
+    "title": "Vem får välja musiken?",
+    "content": "Uppgift\nNi är två klasskamrater som hjälper till att planera en skolaktivitet.\nLäs planeringslappen i Material A tillsammans.\nEr uppgift är att diskutera hur låtarna ska väljas ut – inte vilka specifika låttitlar ni vill höra.\nNi behöver inga låtnamn, inga externa källor och ingen inspelning.\n\n1. Förbered dig (cirka 1 minut)\n• Läs Material A på skärmen.\n• Hur skulle du välja ut ungefär sex låtar? Fundera på varför du tycker att ditt sätt fungerar.\n\n2. Samtala två och två (cirka 3–5 minuter)\n• Ni har samma roll i samtalet och utgår från era egna åsikter.\n• Berätta hur du skulle välja låtarna och varför.\n• Lyssna på den andras förslag.\n• Välj något som personen faktiskt sa och fråga vidare om just det.\n• Låt samtalet utvecklas fritt så att båda får föreslå, lyssna, ställa följdfrågor och svara.\n• Avsluta gärna med att säga vad ni är överens om – eller vilken fråga ni fortfarande ser olika på.\n\n3. Prova igen och jämför\n• Öppna självgranskningen, gör en kort omtagning av en del av samtalet och jämför sedan med exempelsamtalet.\n\nÖva själv inför ett samtal (soloförberedelse)\nHar du ingen samtalspartner just nu? Då kan du använda övningen som förberedelse på egen hand, helt utan mikrofon eller inspelning:\n• Läs klasskamratens inlägg nedan:\n  ”Jag skulle låta klassen rösta och ta de sex låtar som får flest röster. Då får alla vara med och välja.”\n• Säg en relevant följdfråga högt utifrån något som personen faktiskt sa.\n• Prova direkt en helt annan följdfråga högt till samma inlägg – till exempel om hur förslaget skulle fungera i praktiken."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Planeringslapp – musik till skolaktiviteten (Fiktivt Pluggix-exempel)",
+     "content": "Inför fredagens skolaktivitet i aulan ska ni hjälpa till att planera pausmusiken.\n\nDet har kommit in tolv låtförslag från elever i årskurs 9. Pausen är 20 minuter, så ungefär sex låtar får plats.\n\nElevrådet vill veta hur ni tycker att urvalet ska gå till.",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix planning note (school event break music) written for SVA Lgr22 Year 9 Speaking P002 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter samtalet",
+    "intro": "Välj de punkter som passar hur du har övat. Bocka av det du har provat. Gör sedan ett kort omtag, två och två eller på egen hand, och jämför med exempelsamtalet.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Började du med att tydligt berätta hur du skulle välja låtarna och varför? (Övar du själv? Utgick du direkt från det som står i det skrivna inlägget?)"
+     },
+     {
+      "id": "C002",
+      "label": "Vilka ord i din partners svar fick dig att ställa just din nästa fråga? (Övar du själv? Vilka ord i det skrivna inlägget fick dig att ställa din följdfråga?)"
+     },
+     {
+      "id": "C003",
+      "label": "Höll ni er till en fråga i taget, så att ni hann reda ut en detalj innan ni bytte spår? (Övar du själv? Fokuserade varje följdfråga på en tydlig sak åt gången?)"
+     },
+     {
+      "id": "C004",
+      "label": "Fick båda komma med egna förslag, lyssna och svara på frågor? (Övar du själv? Provade du två tydligt olika följdfrågor högt till samma inlägg?)"
+     },
+     {
+      "id": "C005",
+      "label": "Omtagning (två och två): Be din partner upprepa ett förslag. Ta fasta på en detalj och ställ en fråga som hjälper dig att förstå hur förslaget skulle fungera. Låt partnern svara. Lyssna på svaret. Säg sedan vad det fick dig att vilja fråga, förtydliga eller ändra."
+     },
+     {
+      "id": "C006",
+      "label": "Omtagning (öva själv): Läs inlägget igen. Välj något som klasskamraten säger om röstningen och ställ en ny följdfråga högt. Vad skulle du vilja veta om förslaget?"
+     },
+     {
+      "id": "C007",
+      "label": "Hände det någon gång att du förtydligade, ändrade eller byggde vidare på din egen idé efter det som den andra sa? (Övar du själv? Märkte du skillnad på hur dina två följdfrågor skulle kunna styra ett samtal?)"
+     },
+     {
+      "id": "C008",
+      "label": "Avslutade ni med att sätta ord på vad ni var överens om eller vilken fråga ni fortfarande ser olika på? (Övar du själv? Kändes dina frågor naturliga att säga högt till en klasskamrat?)"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempelsamtal: Vem får välja musiken?",
+    "content": "Exempelsamtal (Linnea och Karim)\n\nLinnea: Okej, vi ska alltså komma på hur vi ska välja ut ungefär sex låtar bland de tolv förslagen. Jag tycker att vi ska lotta. Då har varje låt lika stor chans att komma med.\nKarim: Varje låt, ja. Men om jag har skickat in tre och du bara en, har jag ju tre chanser. Tycker du fortfarande att det är rättvist?\nLinnea: Aha, jag tänkte på låtarna. Du tänker på dem som skickade in dem. Då skulle var och en kunna välja ett av sina förslag först.\nKarim: Ja, då blir det mer lika från början. Fast jag är ändå lite tveksam till att bara lotta efter det. Tänk om vi råkar få sex jättelugna låtar i rad när det är paus i aulan.\nLinnea: Vad skulle du hellre göra då?\nKarim: Jag tycker att elevrådet kan lyssna igenom förslagen och sätta ihop en blandning, så att det blir både lugnare och lite piggare musik under de tjugo minuterna.\nLinnea: Men om elevrådet får välja, tänk om folk tror att de bara tar sina favoritlåtar?\nKarim: Jo, det är sant. Så långt tänkte jag inte. Då kanske de bara kan dela in förslagen i två grupper – typ lugna och snabba – utan att se vem som skickat in vad, och så lottar man tre från varje grupp.\nLinnea: Smart att ta bort namnen! Men vad gör vi om det bara finns två lugna låtar kvar när alla har valt ett förslag var?\nKarim: Då får man väl ta de två lugna och lotta resten, eller låta klasserna rösta på de sista platserna. Fast jag vet inte om röstning hinner bli klar innan fredag.\nLinnea: Nej, det känns stressigt med en omröstning på så kort tid. Jag tycker fortfarande att ren lottning efter att alla valt en egen låt är enklast.\nKarim: Och jag tycker ändå att det är värt att dela upp efter tempo först, så att stämningen i aulan blir bra.\nLinnea: Då kan vi ju säga till elevrådet att vi är helt överens om max ett förslag per person och att namnen bör tas bort, men att vi ser olika på om man ska lotta direkt eller dela in låtarna i grupper först.\nKarim: Ja, precis. Då får de höra varför vi tänker olika.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Jag tycker att vi ska lotta. Då har varje låt lika stor chans att komma med.",
+      "label": "Tydligt startförslag med kort motivering",
+      "explanation": "Linnea ger direkt ett konkret förslag och ett tydligt skäl, vilket gör det lätt för Karim att haka på och svara."
+     },
+     {
+      "id": "A002",
+      "anchor": "Varje låt, ja. Men om jag har skickat in tre och du bara en, har jag ju tre chanser. Tycker du fortfarande att det är rättvist?",
+      "label": "Tar fasta på partnerns exakta ord",
+      "explanation": "Karim plockar upp orden ”varje låt” och ställer en enda tydlig följdfråga som testar om förslaget verkligen blir rättvist i praktiken."
+     },
+     {
+      "id": "A003",
+      "anchor": "Aha, jag tänkte på låtarna. Du tänker på dem som skickade in dem. Då skulle var och en kunna välja ett av sina förslag först.",
+      "label": "Justerar förslaget utifrån det partnern sa",
+      "explanation": "Här visar Linnea att hon har lyssnat på riktigt. Hon sätter ord på skillnaden i deras synsätt och föreslår att varje elev får en chans i lottningen."
+     },
+     {
+      "id": "A004",
+      "anchor": "Vad skulle du hellre göra då?",
+      "label": "Kort fråga som bjuder in partnerns eget förslag",
+      "explanation": "En enkel, naturlig fråga ger Karim utrymme att ta över bollen och lägga fram sin egen lösning, så att båda har samma roll i samtalet."
+     },
+     {
+      "id": "A005",
+      "anchor": "Men om elevrådet får välja, tänk om folk tror att de bara tar sina favoritlåtar?",
+      "label": "Linneas följdfråga prövar Karims idé",
+      "explanation": "Nu är det Linnea som lyssnar aktivt och ställer en saklig motfråga om hur Karims förslag kan uppfattas av andra elever."
+     },
+     {
+      "id": "A006",
+      "anchor": "Jo, det är sant. Så långt tänkte jag inte. Då kanske de bara kan dela in förslagen i två grupper – typ lugna och snabba – utan att se vem som skickat in vad, och så lottar man tre från varje grupp.",
+      "label": "Karim förtydligar och bygger om sitt förslag",
+      "explanation": "Precis som Linnea tidigare tar Karim in invändningen och ändrar sitt eget förslag genom att kombinera anonym uppdelning med lottning."
+     },
+     {
+      "id": "A007",
+      "anchor": "Jag tycker fortfarande att ren lottning efter att alla valt en egen låt är enklast.",
+      "label": "Visar att oenighet får finnas kvar",
+      "explanation": "Ett bra samtal behöver inte sluta i total enighet. Linnea håller fast vid sin bedömning på ett lugnt sätt efter att ha prövat båda idéerna."
+     },
+     {
+      "id": "A008",
+      "anchor": "Då kan vi ju säga till elevrådet att vi är helt överens om max ett förslag per person och att namnen bör tas bort, men att vi ser olika på om man ska lotta direkt eller dela in låtarna i grupper först.",
+      "label": "Sammanfattar både enighet och kvarstående fråga",
+      "explanation": "Avslutningen knyter ihop samtalet tydligt och svarar direkt på elevrådets fråga, samtidigt som båda åsikterna får följa med."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P003",
+   "title": "Ska vinnaren alltid få priset?",
+   "taskType": "discussion",
+   "instruction": {
+    "title": "Ska vinnaren alltid få priset?",
+    "content": "Uppgift\nNi ska öva på att leda och delta i ett samtal utifrån situationen i Material A.\nEn av er leder samtalet, introducerar dilemmat med egna ord och ser till att båda får komma till tals.\nNi behöver ingen inspelning och inga externa källor.\n\n1. Förbered dig (cirka 1 minut)\n• Läs Material A på skärmen.\n• Bestäm vem som leder samtalet först.\n• Samtalsledaren funderar på en kort inledning och en öppen fråga att börja med.\n• Partnern funderar kort på vilket lag som borde få presentkortet och varför.\n\n2. Samtala två och två (cirka 3–5 minuter)\n• Samtalsledaren beskriver kort dilemmat med egna ord, ställer en öppen fråga och ger partnern utrymme att svara.\n• Lyssna noga. Samtalsledaren följer upp något som partnern faktiskt sa och lägger till en egen tanke.\n• Avsluta med att samtalsledaren sammanfattar partnerns resonemang och ger partnern chansen att förtydliga eller rätta om något blev fel.\n• Ni får gärna sluta med olika råd till elevrådet.\n• Byt roller och kör en andra omgång om ni har tid.\n\n3. Prova igen och jämför\n• Öppna självgranskningen, gör en kort omtagning av sammanfattningen och jämför sedan med exempelsamtalet.\n\nÖva själv inför ett samtal (soloförberedelse)\nHar du ingen samtalspartner just nu? Då kan du öva på att leda samtalet på egen hand, direkt på mobilen utan mikrofon eller inspelning:\n• Säg en kort inledning och en öppen startfråga högt utifrån Material A.\n• Läs klasskamratens svar nedan:\n  ”Jag tycker att lag Grön ska få presentkortet. Alla visste ju att det gällde att lösa flest kluringar. Ingen hade lovat något pris, men jag tycker ändå att det känns rättvist att ge det till laget som vann.”\n• Säg högt en följdfråga som tar fasta på något personen faktiskt sa.\n• Sammanfatta sedan personens resonemang högt i en enda mening, som om du kollade att du hade förstått rätt."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Klurighetsdagen – vem ska få priset? (Fiktivt Pluggix-exempel)",
+     "content": "Inför skolans klurighetsdag i aulan var reglerna tydliga: det lag som löser flest kluringar vinner. Inget pris hade utlovats i förväg.\n\nNär tiden gick ut hade lag Grön löst flest uppgifter och vann utmaningen. Under tävlingen lade lag Gul i stället en del av sin tid på att hjälpa andra deltagare att förstå de krångliga instruktionerna, så att de inte skulle köra fast.\n\nEfter tävlingen skänkte en lokal bokhandel ett presentkort som pris till skolan. Nu ska elevrådet bestämma vilket lag som ska få priset.",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix dilemma (school puzzle challenge prize) written for SVA Lgr22 Year 9 Speaking P003 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning efter samtalet",
+    "intro": "Gå igenom punkterna nedan efter ert första samtal (eller efter din soloförberedelse).\nBocka av det som fungerade bra, gör en kort omtagning av sammanfattningen och öppna sedan exempelsamtalet för att jämföra.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Började samtalsledaren med att kort beskriva dilemmat med egna ord och ställa en öppen fråga? (Gäller även soloförberedelse.)"
+     },
+     {
+      "id": "C002",
+      "label": "Fick partnern utrymme att svara färdigt innan samtalsledaren följde upp eller la till en egen tanke? (Två och två.)"
+     },
+     {
+      "id": "C003",
+      "label": "Byggde din följdfråga på något konkret som partnern faktiskt sa – eller hade du kunnat ställa samma fråga oavsett svar? (Övar du själv? Utgick din följdfråga från ett tydligt skäl i det skrivna svaret?)"
+     },
+     {
+      "id": "C004",
+      "label": "Vilka skäl gav ni för era förslag? Fick båda förklara hur ni tänkte? (Två och två.)"
+     },
+     {
+      "id": "C005",
+      "label": "Sammanfattade samtalsledaren partnerns resonemang med egna ord i slutet och gav utrymme för ett förtydligande? (Övar du själv? Sammanfattade du klasskamratens svar högt i en enda mening med egna ord?)"
+     },
+     {
+      "id": "C006",
+      "label": "Omtagning (två och två): Be din partner säga vad du fick med och om du missade något viktigt. Prova sedan att sammanfatta igen."
+     },
+     {
+      "id": "C007",
+      "label": "Omtagning (öva själv): Läs klasskamratens svar igen. Fick du med både vilket lag personen valde och varför? Prova igen med egna ord."
+     },
+     {
+      "id": "C008",
+      "label": "Vilken del av din inledning var lättast att följa när du sa den högt? Finns det något du vill säga enklare? (Gäller även när du övar själv.)"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempelsamtal: Ska vinnaren alltid få priset?",
+    "content": "Exempelsamtal (Nora leder samtalet, Isak är partner)\n\nNora: Okej, vi ska ju prata om klurighetsdagen och presentkortet som bokhandeln skänkte efteråt. Lag Grön vann eftersom de löste flest uppgifter, men lag Gul lade tid på att hjälpa andra att förstå instruktionerna. Hur tänker du – vilket lag tycker du att elevrådet borde ge priset till?\nIsak: Jag lutar åt lag Gul faktiskt. Det som jag fastnade för är att de valde att stanna upp och förklara instruktionerna för andra lag, trots att klockan tickade. Jag hade nog varit rätt tacksam om jag satt där och inte fattade vad vi skulle göra.\nNora: Du nämnde att klockan tickade medan de hjälpte till. Vad spelar det för roll för dig att de tog sig tid mitt under tävlingen?\nIsak: De försökte ju också hinna lösa så många uppgifter som möjligt. Ändå tog de sig tid för de andra. Det tycker jag att skolan borde uppmärksamma.\nNora: Jag fattar hur du tänker. Själv skulle jag nog ge presentkortet till lag Grön. De löste ju flest kluringar. Det känns tydligast när man ändå har haft en tävling.\nIsak: Jo, det är sant att det blir tydligt. Men eftersom inget pris var lovat från början har ju lag Grön inte blivit lurade på något. De fick redan äran att vinna.\nNora: Vi verkar ju landa i olika råd till elevrådet, men innan vi slutar vill jag kolla att jag har förstått dig. Så du vill ge presentkortet till lag Gul för att de hjälpte de andra lagen. Har jag fattat dig rätt?\nIsak: Ja, delvis. För mig spelar det också roll att presentkortet kom efteråt. Hade de lovat vinnarna ett pris från början hade jag tyckt annorlunda.\nNora: Aha, så om vinnarna hade blivit lovade priset från början skulle du ha gett det till lag Grön?\nIsak: Precis. Men nu tycker jag att lag Gul kan få det för hjälpen.\nNora: Då fattar jag. Lag Grön vann tävlingen. Men eftersom ingen hade lovat dem något pris tycker du att elevrådet kan ge presentkortet till lag Gul som tack för hjälpen.\nIsak: Ja, precis.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Hur tänker du – vilket lag tycker du att elevrådet borde ge priset till?",
+      "label": "Öppen startfråga från samtalsledaren",
+      "explanation": "Efter en kort sammanfattning av läget öppnar Nora samtalet med en fråga som inte styr svaret, så att Isak själv får lägga fram sin syn."
+     },
+     {
+      "id": "A002",
+      "anchor": "Det som jag fastnade för är att de valde att stanna upp och förklara instruktionerna för andra lag, trots att klockan tickade.",
+      "label": "Konkret skäl som går att följa upp",
+      "explanation": "Isak säger inte bara vilket lag han väljer, utan pekar på en tydlig handling i Material A som Nora kan haka på."
+     },
+     {
+      "id": "A003",
+      "anchor": "Du nämnde att klockan tickade medan de hjälpte till. Vad spelar det för roll för dig att de tog sig tid mitt under tävlingen?",
+      "label": "Följdfråga byggd på partnerns egna ord",
+      "explanation": "Nora plockar upp Isaks exakta uttryck (”klockan tickade”) och ställer en fråga som hjälper honom att fördjupa vad han egentligen värderar."
+     },
+     {
+      "id": "A004",
+      "anchor": "Själv skulle jag nog ge presentkortet till lag Grön. De löste ju flest kluringar.",
+      "label": "Samtalsledaren bidrar med en egen tanke",
+      "explanation": "När Isak har fått utveckla sin åsikt lägger Nora till sitt eget perspektiv på ett lugnt sätt, vilket ger samtalet mer tyngd och kontrast."
+     },
+     {
+      "id": "A005",
+      "anchor": "Så du vill ge presentkortet till lag Gul för att de hjälpte de andra lagen. Har jag fattat dig rätt?",
+      "label": "Första sammanfattningen med kontrollfråga",
+      "explanation": "Nora fångar en viktig del av Isaks resonemang och bjuder med frågan ”Har jag fattat dig rätt?” in honom att fylla i om något saknas."
+     },
+     {
+      "id": "A006",
+      "anchor": "Ja, delvis. För mig spelar det också roll att presentkortet kom efteråt. Hade de lovat vinnarna ett pris från början hade jag tyckt annorlunda.",
+      "label": "Partnern förtydligar vad som saknades",
+      "explanation": "Isak visar att en bra sammanfattning inte behöver vara perfekt på första försöket – kontrollfrågan gör att han kan lägga till det avgörande villkoret om tajmingen."
+     },
+     {
+      "id": "A007",
+      "anchor": "Aha, så om vinnarna hade blivit lovade priset från början skulle du ha gett det till lag Grön?",
+      "label": "Kollar att hon har förstått Isaks villkor",
+      "explanation": "Genom en kort motfråga kontrollerar Nora att hon verkligen har förstått gränsen i Isaks resonemang innan hon knyter ihop slutet."
+     },
+     {
+      "id": "A008",
+      "anchor": "Då fattar jag. Lag Grön vann tävlingen. Men eftersom ingen hade lovat dem något pris tycker du att elevrådet kan ge presentkortet till lag Gul som tack för hjälpen.",
+      "label": "Får med det som saknades första gången",
+      "explanation": "Nu får Nora med varför det spelar roll när priset dök upp. Hon visar också varför Isak vill ge det till lag Gul."
+     }
+    ]
+   }
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Year9_Speaking_P001-P003.xlsx"
+}

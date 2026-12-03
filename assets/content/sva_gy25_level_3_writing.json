@@ -1,0 +1,369 @@
+{
+ "subject": "sva",
+ "level": "gy25_level_3",
+ "skill": "writing",
+ "schemaVersion": "v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "Du eller ni? Tilltal i förändring",
+   "taskType": "pm",
+   "instruction": {
+    "title": "Du eller ni? Tilltal i förändring",
+    "content": "Uppgift\nSkriv ett källbaserat, utredande PM om svenskt tilltalsskick. Utgå från följande frågeställning:\nHur förändrades tilltalet i Sverige i samband med du-reformen? Hur kan den historiska bakgrunden hjälpa oss att förstå de skilda uppfattningar om ni som Catrin Norrby beskriver i Göteborg och Vasa?\n\nMottagare och syfte\nDitt PM riktar sig till andra elever eller kursdeltagare som inte har läst de bifogade källtexterna. Syftet är att sakligt och sammanhängande redogöra för hur tilltalet förändrades i Sverige samt att jämföra perspektiven i källorna för att belysa frågeställningen.\n\nInstruktioner\n• Presentera ämnet och frågeställningen i inledningen.\n• Använd båda källtexterna (Källa A och Källa B) i din framställning. Referera innehållet sakligt med egna ord och ange tydligt vilken källa uppgifterna kommer ifrån. Om du citerar ska citaten markeras och kommenteras.\n• Avsluta med en slutsats som bygger på vad källorna visar tillsammans.\n• Rekommenderat omfång: 600–800 ord."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Källa A: Du-reformen och svenskt tilltal i förändring (Pluggix-syntes)",
+     "content": "Pluggix-syntes baserad på Institutet för språk och folkminnen (Isof), Frågelådan: \"Vad menas med du-reformen och när genomfördes den?\"\n\nInnan det allmänna duandet slog igenom i Sverige var tilltalsskicket betydligt mer regelstyrt än det senare blev. Mellan personer som inte stod varandra nära användes i regel yrkes- eller ämbetsbeteckningar och andra titlar, ofta i kombination med efternamn. Den som inte visste vilken titel mottagaren hade kunde i stället använda indirekta formuleringar i tredje person eller opersonliga vändningar för att undvika ett direkt tilltalspronomen, till exempel genom passiva konstruktioner. Även barn förväntades följa tydliga tilltalsregler och tilltalade ofta obesläktade vuxna med \"tant\" eller \"farbror\".\n\nPronomenet \"ni\" användes också till enskilda personer, men dess sociala värde var inte självklart neutralt eller enbart artigt. Eftersom högre stående personer normalt tilltalades med sin titel kunde ett ensamt \"ni\" ibland uppfattas som nedlåtande eller som ett tilltal riktat nedåt till någon som saknade titel. Samtidigt kunde tilltalssystemet upplevas som både omständligt och tydligt kopplat till social rang.\n\nFörändringen brukar kallas du-reformen, men det rörde sig inte om något lagbeslut eller en plötslig omställning över en natt. Isof beskriver i stället hur det allmänna duandet inleddes på allvar under 1960-talet, samtidigt som en gradvis förskjutning mot ett mer utbrett \"du\" redan hade börjat tidigare i vissa delar av samhället. En händelse som väckte uppmärksamhet var att Bror Rexed 1967 bad personalen på Medicinalstyrelsen att säga du till honom och önskade kunna dua dem i sin tur. Isof beskriver detta som en symbol för en pågående förändring. Under 1970-talet hade duandet slagit igenom. Isof noterar också att \"ni\"-tilltal senare har förekommit igen i begränsade sammanhang, bland annat när yngre personer vänder sig till äldre eller från servicepersonal till kunder.",
+     "mediaRef": "",
+     "citation": "Pluggix synthesis based on Institutet för språk och folkminnen (Isof), Frågelådan: \"Vad menas med du-reformen och när genomfördes den?\", https://frageladan.isof.se/faqs/23349."
+    },
+    {
+     "id": "S002",
+     "mediaType": "text",
+     "title": "Källa B: Tilltal i Göteborg och Vasa i början av 2000-talet (Pluggix-syntes)",
+     "content": "Pluggix-syntes baserad på Catrin Norrbys artikel \"Du, ni, titel eller förnamn?\", publicerad i tidskriften Språkbruk (nr 2, 2005), utgiven av Institutet för de inhemska språken.\n\nI artikeln presenterar språkvetaren Catrin Norrby delresultat från ett internationellt forskningsprojekt om tilltalsskick i början av 2000-talet. För den svenskspråkiga delen samlades material in på två orter: Göteborg i Sverige och Vasa i Finland. De resultat Norrby redovisar i artikeln bygger på fokusgrupper, enkäter och intervjuer. Deltagarna fick bland annat berätta hur de själva skulle tilltala olika personer. I det större projektet ingick även observationer i vardagliga miljöer.\n\nResultaten visar tydliga skillnader mellan attityder och självrapporterat bruk, liksom mellan de två orterna. I Göteborg uppger deltagarna i enkäterna en mycket stark dominans för \"du\", även i möten med obekanta i yrkes- och servicesammanhang: 92 procent uppger till exempel att de skulle dua en äldre polis och 77 procent säger sig dua kunder i yrkesmässiga relationer. Samtidigt framkommer nyanserade och delvis motstridiga uppfattningar om \"ni\". Medan deltagare i fokusgruppen i Göteborg kunde beskriva \"ni\" som kyligt eller distanserande – och ofta koppla det till storstadsspråk i Stockholm – visade diskussioner även att yngre deltagare i Göteborg kunde uppfatta \"ni\" som ett artigt tilltal trots att de själva rapporterade att de brukade säga \"du\".\n\nI Göteborg uppfattade de äldsta deltagarna i fokusgruppen ni som nedlåtande, medan uppfattningarna gick isär bland de medelålders. I Vasas fokusgrupp beskrev deltagare i olika åldrar däremot ni som hövligt. Även bland finlandssvenskarna i Vasa används \"du\" i många vardagliga situationer, men \"ni\" har där en tydligare och mer etablerad plats. Åldersgränsen för när en obekant person bör nias anges generellt lägre i Vasa – informanter nämner bland annat 40, 50 och 60 år vid sidan av 70–80 år. I enkätsvaren sjunker andelen självrapporterade du-sägare kraftigt när mottagaren är en obekant äldre person av motsatt kön: i Vasa uppger endast 28 procent att de skulle använda \"du\". Skillnaden är också stor i servicesituationer, där strax över 30 procent i Vasa uppger att de skulle dua en äldre polis jämfört med 92 procent i Göteborg. Dessutom nämner fokusgruppen i Vasa att \"ni\" ofta används i telefonsamtal med obekanta, och i svaren om hur man skulle inleda ett brev till en obekant nämns titel och efternamn oftare i Vasa än i Göteborg. Norrby knyter dessa skillnader till skilda nationella normer i sverigesvenskan och finlandssvenskan, där den finlandssvenska traditionen även har satts i samband med samtalsmönster i finskan.",
+     "mediaRef": "",
+     "citation": "Pluggix synthesis based on Catrin Norrby (2005), \"Du, ni, titel eller förnamn?\", Språkbruk 2/2005, Institutet för de inhemska språken, https://sprakbruk.fi/artiklar/du-ni-titel-eller-fornamn/."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta ditt PM.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs din inledning. Förstår en klasskamrat som inte har läst källorna vad frågeställningen gäller?"
+     },
+     {
+      "id": "C002",
+      "label": "Hur förklarar du att ett ensamt ni kunde uppfattas som nedlåtande före du-reformen? Kontrollera din förklaring mot källa A."
+     },
+     {
+      "id": "C003",
+      "label": "Hitta meningen där du återger Norrbys resultat. Framgår det om deltagarna beskriver vad de tycker om ni eller hur de själva brukar tilltala andra?"
+     },
+     {
+      "id": "C004",
+      "label": "Hitta ett ställe där du jämför Göteborg och Vasa. Framgår det vilka deltagare jämförelsen gäller?"
+     },
+     {
+      "id": "C005",
+      "label": "Välj en uppgift du har hämtat från en källa. Kan läsaren se varifrån den kommer och var din egen tolkning börjar?"
+     },
+     {
+      "id": "C006",
+      "label": "Leta efter tvärsäkra påståenden om ålder. Har du undvikit att påstå att en hel generation tänker likadant eller att ålder bevisar ett visst motiv?"
+     },
+     {
+      "id": "C007",
+      "label": "Läs din sista mening. Vad i slutsatsen kan du förklara med hjälp av båda källorna?"
+     },
+     {
+      "id": "C008",
+      "label": "Kontrollera omfång och språk. Ligger ditt PM runt 600–800 ord med saklig ton och tydliga övergångar mellan styckena?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempel-PM: Du eller ni? Tilltal i förändring",
+    "content": "Du eller ni? Tilltal i förändring\n\nValet mellan du och ni kan vid första anblicken verka vara en enkel fråga om artighet, men i svenskan rymmer tilltalspronomen både historiska spår och regionala skillnader. För att förstå varför samma ord kan tolkas på skilda sätt räcker det inte att enbart se till enskilda samtal, utan det behövs både en historisk bakgrund och empiriska undersökningar av språkbruket. I detta PM utreds hur tilltalet förändrades i Sverige i samband med du-reformen samt hur den historiska bakgrunden kan bidra till att förklara de skilda uppfattningar om ni som språkvetaren Catrin Norrby beskriver i Göteborg och Vasa.\n\nFöre du-reformen präglades svenskt tilltal av ett omfattande system av titlar och sociala markörer. Enligt Institutet för språk och folkminnen (Isof) användes yrkes- eller ämbetsbeteckningar, ofta tillsammans med efternamn, när man vände sig till personer man inte kände väl. Om talaren inte kände till mottagarens titel tog man ofta till indirekta konstruktioner i tredje person eller opersonliga formuleringar för att undvika ett direkt pronomen, medan barn tilltalade obesläktade vuxna med tant eller farbror. Pronomenet ni användes visserligen till enskilda personer, men enligt Isof kunde ett ensamt ni få en negativ laddning och uppfattas som nedlåtande, eftersom högre stående personer förväntades få sin titel. Förändringen hade börjat i delar av samhället redan före 1960-talet. Enligt Isof hade duandet slagit igenom under 1970-talet. Därmed etablerades du som det normala och omarkerade tilltalet i Sverige, även om Isof påpekar att ni senare har dykt upp igen i vissa sammanhang, exempelvis från servicepersonal till kunder.\n\nHur dessa mönster tog sig uttryck i början av 2000-talet undersöks av Catrin Norrby i en artikel i tidskriften Språkbruk (2005). Artikeln bygger på enkäter, intervjuer och fokusgrupper. När deltagarna svarar på hur de skulle tala med en kund får vi därför veta vilket tilltal de själva säger att de skulle välja. I materialet från Göteborg dominerar du tydligt i deltagarnas egna uppgifter om hur de tilltalar andra. I enkäten uppger 92 procent att de skulle dua en äldre polis och 77 procent anger att de duar kunder i yrkesrelationer. Samtidigt pekar Norrbys material på att attityder till ni inte alltid sammanfaller med hur talare uppger att de själva gör. I Göteborg kunde fokusgruppen beskriva ni som kyligt och distanserande, samtidigt som yngre deltagare kunde uppfatta ni som ett artigt tilltal trots att de själva rapporterade att de använde du.\n\nI Vasas fokusgrupp beskrev deltagare i olika åldrar ni som hövligt. I Göteborg fanns större skillnader: de äldsta i fokusgruppen hörde något nedlåtande i ordet, medan uppfattningarna varierade bland de medelålders. Även i Vasa förekommer du i många vardagliga möten, men enligt Norrby (2005) har ni en betydligt starkare ställning där. Informanterna i Vasa anger generellt en lägre åldersgräns för när en obekant person bör nias, och i enkäten uppger endast 28 procent att de skulle dua en obekant äldre person av motsatt kön. Skillnaden syns även i servicesammanhang, där strax över 30 procent i Vasa säger sig dua en äldre polis mot 92 procent i Göteborg. Därtill nämner fokusgruppen i Vasa att ni inte sällan används i telefonsamtal med obekanta, och när deltagarna beskriver hur de skulle inleda ett brev till en obekant nämner de titel och efternamn oftare än deltagarna i Göteborg.\n\nIsofs redogörelse ger en möjlig förklaring till varför ni kunde väcka motstånd i Göteborg. I ett samhälle där man visade respekt genom att använda någons titel kunde ett ensamt ni uppfattas som en markering av lägre rang. Samtidigt visar Norrbys resultat att en deltagares ålder inte i sig bevisar varför personen tolkar ordet på ett visst sätt, och att man inte kan tillskriva en hel generation ett enda motiv. Att yngre deltagare i Göteborg kunde se ni som artigt men ändå rapportera att de själva använde du tyder snarare på en spänning mellan en allmän artighetsidé och en stark vardagsnorm. Jämförelsen med Vasa visar samtidigt gränsen för en rent historisk förklaring. Att deltagare i båda städerna talade svenska betydde inte att de hörde samma sociala budskap i ordet ni. För att förstå uppfattningar om ni krävs därför både historisk kunskap och blick för vilken språklig miljö talarna verkar i.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "I detta PM utreds hur tilltalet förändrades i Sverige i samband med du-reformen samt hur den historiska bakgrunden kan bidra till att förklara de skilda uppfattningar om ni som språkvetaren Catrin Norrby beskriver i Göteborg och Vasa.",
+      "label": "Tydlig frågeställning i inledningen",
+      "explanation": "Skribenten avgränsar syftet tidigt så att en läsare som inte känner till källorna direkt förstår vad texten ska utreda."
+     },
+     {
+      "id": "A002",
+      "anchor": "Förändringen hade börjat i delar av samhället redan före 1960-talet. Enligt Isof hade duandet slagit igenom under 1970-talet.",
+      "label": "Nyanserad återgivning av Källa A",
+      "explanation": "Här undviker skribenten förenklingen att du-reformen skedde över en natt och visar i stället den gradvisa spridning som Isof beskriver."
+     },
+     {
+      "id": "A003",
+      "anchor": "Artikeln bygger på enkäter, intervjuer och fokusgrupper. När deltagarna svarar på hur de skulle tala med en kund får vi därför veta vilket tilltal de själva säger att de skulle välja.",
+      "label": "Avgränsar vad undersökningen visar",
+      "explanation": "Genom att ange Norrbys metoder gör skribenten källans avgränsning synlig och förbereder jämförelsen mellan vad deltagare tycker och vad de säger att de gör."
+     },
+     {
+      "id": "A004",
+      "anchor": "I Göteborg kunde fokusgruppen beskriva ni som kyligt och distanserande, samtidigt som yngre deltagare kunde uppfatta ni som ett artigt tilltal trots att de själva rapporterade att de använde du.",
+      "label": "Lyfter fram spänningen mellan attityd och eget bruk",
+      "explanation": "Här fångar skribenten den centrala iakttagelsen i Källa B: att uppfatta ni som artigt är inte samma sak som att själv välja ni i vardagen."
+     },
+     {
+      "id": "A005",
+      "anchor": "Skillnaden syns även i servicesammanhang, där strax över 30 procent i Vasa säger sig dua en äldre polis mot 92 procent i Göteborg.",
+      "label": "Konkret jämförelse mellan Vasa och Göteborg",
+      "explanation": "Sifferexemplet gör skillnaden mellan de två orterna tydlig och ger ett konkret belägg för att svenskt tilltal varierar mellan Sverige och Finland."
+     },
+     {
+      "id": "A006",
+      "anchor": "Isofs redogörelse ger en möjlig förklaring till varför ni kunde väcka motstånd i Göteborg. I ett samhälle där man visade respekt genom att använda någons titel kunde ett ensamt ni uppfattas som en markering av lägre rang.",
+      "label": "Kopplar ihop Källa A och Källa B",
+      "explanation": "Orden ”en möjlig förklaring” visar var skribenten går från att återge källorna till att tolka sambandet mellan dem."
+     },
+     {
+      "id": "A007",
+      "anchor": "Samtidigt visar Norrbys resultat att en deltagares ålder inte i sig bevisar varför personen tolkar ordet på ett visst sätt, och att man inte kan tillskriva en hel generation ett enda motiv.",
+      "label": "Försiktig och källkritisk slutsats",
+      "explanation": "Skribenten avstår från att dra för långtgående slutsatser utifrån ålder och håller sig till vad källorna faktiskt ger stöd för."
+     },
+     {
+      "id": "A008",
+      "anchor": "Jämförelsen med Vasa visar samtidigt gränsen för en rent historisk förklaring. Att deltagare i båda städerna talade svenska betydde inte att de hörde samma sociala budskap i ordet ni.",
+      "label": "Visar vad Vasa-jämförelsen tillför slutsatsen",
+      "explanation": "Genom att väva in Vasa i avslutningen visar skribenten varför båda orterna i Källa B behövs för att nyansera förklaringen."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P002",
+   "title": "Pälsen i mörkret – tystnad och tolkning i Hjalmar Söderbergs ”Pälsen”",
+   "taskType": "pm",
+   "instruction": {
+    "title": "Pälsen i mörkret – tystnad och tolkning i Hjalmar Söderbergs ”Pälsen”",
+    "content": "Uppgift\nSkriv ett källbaserat, litteraturanalytiskt PM utifrån slutscenerna i Hjalmar Söderbergs novell ”Pälsen” (1898) och den bifogade Pluggix-kommentaren. Utgå från följande frågeställning:\nHur kan doktor Hencks tystnad och tack till häradshövding Richardt i slutscenen av Hjalmar Söderbergs ”Pälsen” tolkas, och vilken roll spelar berättarperspektivet för att flera läsningar blir möjliga?\n\nMottagare och syfte\nDitt PM riktar sig till andra elever eller kursdeltagare som inte har läst källmaterialen. Syftet är att sakligt presentera det litterära utdraget och kommentaren, jämföra minst två rimliga tolkningar av doktor Hencks agerande med stöd i konkreta formuleringar, utelämnanden eller kontraster i texten samt landa i en välmotiverad egen slutsats.\n\nInstruktioner\n• Presentera novellen, författaren och din frågeställning kort i inledningen så att en oinsatt läsare hänger med i sammanhanget.\n• Använd båda källtexterna (Källa A och Källa B). Referera innehållet med egna ord, markera tydligt vilken källa du hänvisar till och bygg din analys på korta, kommenterade citat eller specifika detaljer ur utdraget.\n• Pröva Pluggix-kommentarens tolkning mot texten. Du väljer själv om du håller med om kommentarens läsning, nyanserar den eller argumenterar emot den med stöd i textbelägg ur utdraget.\n• Avsluta med en egen slutsats som besvarar frågeställningen.\n• Rekommenderat omfång: 600–800 ord."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Källa A: Utdrag ur ”Pälsen” av Hjalmar Söderberg (1898)",
+     "content": "Kort bakgrund (Pluggix introduktion till utdraget): På julafton blir den fattige och sjuklige läkaren doktor Gustav Henck påkörd av en släde så att hans slitna överrock rivs sönder. Hans förmögne ungkarlsvän häradshövding John Richardt lånar honom både hundra kronor och sin stora päls inför julaftonsmiddagen hemma hos makarna Henck. Utdraget nedan återger novellens två sista scener.\n\nHenck hade ännu några ärenden att uträtta före middagen. Klockan var redan halv sex, då han kom hem fullastad med paket. Han kände sig mycket öm i vänstra skuldran; eljest var det ingenting som erinrade honom om hans missöde på förmiddagen, utom pälsen.\n\n– Det skall bli roligt att se vilken min min hustru kommer att göra, när hon får se mig klädd i päls, sade doktor Henck till sig själv.\n\nTamburen var alldeles mörk; lampan var aldrig tänd annat än under mottagningstiden. Nu hör jag henne i salongen, tänkte doktor Henck. Hon går så lätt som en liten fågel. Det är eget, att jag ännu blir varm om hjärtat var gång jag hör hennes steg i ett angränsande rum.\n\nDoktor Henck fick rätt i sin förmodan, att hans hustru skulle ge honom ett älskvärdare mottagande, då han var klädd i päls, än hon eljest brukade göra. Hon smög sig tätt intill honom i tamburens mörkaste vrå, lindade armarna om hans hals och kysste honom varmt och innerligt. Därefter borrade hon huvudet i hans pälskrage och viskade:\n– Gustav är inte hemma ännu.\n– Jo, svarade doktor Henck med en något svävande röst, medan han med båda händerna smekte hennes hår, jo, han är hemma.\n\n*\n\nI doktor Hencks arbetsrum flammade en stor brasa. På bordet stod whisky och vatten. Häradshövding Richardt låg utsträckt i en stor skinnklädd länstol och rökte en cigarr. Doktor Henck satt hopsjunken i ett soffhörn. Dörren stod öppen till salen, där fru Henck och barnen höllo på att tända julgranen. Middagen hade varit mycket tyst. Endast barnen hade kvittrat och pratat i munnen på varandra och varit glada.\n– Du säger ingenting, gamle gosse, sade Richardt. Sitter du kanske och grubblar över din trasiga överrock?\n– Nej, svarade Henck. Snarare över pälsen.\nDet var tyst några minuter innan han fortsatte:\n– Jag tänker också på någonting annat. Jag sitter och tänker på att detta är den sista jul vi fira tillsammans. Jag är läkare och vet att jag icke har många dagar kvar. Jag vet det nu med fullkomlig visshet. Jag vill därför tacka dig för all vänlighet du på sista tiden visat mig och min hustru.\n– Å, du misstar dig, mumlade Richardt och såg bort.\n– Nej, svarade Henck, jag misstar mig icke. Och jag vill också tacka dig för att du lånade mig din päls. Den har förskaffat mig de sista sekunder av lycka jag har känt i livet.",
+     "mediaRef": "",
+     "citation": "Hjalmar Söderberg, “Pälsen”, collected in Historietter (1898). Text used: Projekt Runeberg electronic edition, https://runeberg.org/histrett/05.html . Pluggix supplies the opening context note. Editorial normalizations in the extract: capitalization of Klockan and Därefter, spelling of förmodan, a comma after salongen, and layout of dialogue and scene breaks."
+    },
+    {
+     "id": "S002",
+     "mediaType": "text",
+     "title": "Källa B: Tyst resignation eller kontrollerad ironi? Om berättarperspektivet i ”Pälsen” (Pluggix-kommentar)",
+     "content": "Originalkommentar skriven av Pluggix redaktion för denna uppgift.\n\nEn central fråga vid läsningen av slutscenerna i Hjalmar Söderbergs ”Pälsen” är hur man ska uppfatta doktor Hencks lugna, nästan högtidliga tack till häradshövding Richardt. En möjlig tolkning är att Hencks beteende uttrycker stillsam resignation och en uppriktig, vemodig tacksamhet. Den som läser scenen på det sättet kan peka på hur berättaren i tamburen släpper in läsaren direkt i Hencks inre: han blir fortfarande ”varm om hjärtat” av hustruns steg, och när hustrun viskar att Gustav inte har kommit hem höjer han inte rösten, med ”en något svävande röst”, medan han ”med båda händerna smekte hennes hår”. När han sedan sitter ”hopsjunken i ett soffhörn” i arbetsrummet framstår han som en trött och döende man som varken orkar eller vill ställa till ett gräl medan barnen tänder julgranen i rummet intill. Ur detta perspektiv menar Henck bokstavligen vad han säger om de ”sista sekunder av lycka” – illusionen i mörkret var ändå det sista värmande han fick uppleva.\n\nSamtidigt rymmer textens berättarperspektiv en viktig förskjutning som gör en annan läsning möjlig. I tamburen är tredjepersonsberättaren tydligt knuten till Hencks tankar och känslor, men så fort scenen växlar till arbetsrummet försvinner insynen i hans inre helt. I slutscenen får läsaren bara se yttre detaljer – brasan, Richardt utsträckt i länstolen, Henck i soffhörnet, den tysta middagen – och höra replikerna utan att berättaren förklarar vad Henck känner. Just detta utelämnande öppnar för en mer kritisk eller ironisk läsning, där Hencks lugna ton inte nödvändigtvis behöver betyda förlåtelse, utan också kan läsas som ett medvetet sätt att konfrontera Richardt utan att höja rösten. Hur långt en sådan läsning bär beror på vilka formuleringar och kontraster i replikskiftet man fäster störst vikt vid.",
+     "mediaRef": "",
+     "citation": "Original Pluggix literary commentary written for SVA Gy25 Level 3 Writing P002 (2026). Contains no external published criticism; references only the verified extract of Hjalmar Söderberg's \"Pälsen\" (1898)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra din analys och bearbeta ditt PM.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs din inledning. Förstår en klasskamrat som inte har läst ”Pälsen” varför Henck bär Richardts päls och vad som händer i tamburen?"
+     },
+     {
+      "id": "C002",
+      "label": "Läs ett ställe där du citerar eller hänvisar till en detalj i utdraget. Förklarar du vad just den detaljen får dig att tänka om Hencks tack?"
+     },
+     {
+      "id": "C003",
+      "label": "Hitta stället där du tar upp Pluggix-kommentaren (Källa B). Syns det tydligt vad som är kommentarens resonemang och vad som är din egen bedömning?"
+     },
+     {
+      "id": "C004",
+      "label": "Granska din jämförelse av tolkningar. Har du visat hur samma replik eller detalj i arbetsrummet kan läsas på två olika sätt?"
+     },
+     {
+      "id": "C005",
+      "label": "Leta upp hur du behandlar berättarperspektivet. Har du pekat på skillnaden mellan insynen i Hencks tankar i tamburen och utelämnandet av hans inre i arbetsrummet?"
+     },
+     {
+      "id": "C006",
+      "label": "Pröva ditt starkaste belägg. Skulle en läsare kunna tolka samma replik, blick eller tystnad på ett annat sätt?"
+     },
+     {
+      "id": "C007",
+      "label": "Läs din slutsats. Tar du tydlig ställning till frågeställningen utan att påstå att texten bevisar något som berättaren faktiskt utelämnar?"
+     },
+     {
+      "id": "C008",
+      "label": "Kontrollera omfång och språk. Ligger ditt PM runt 600–800 ord med saklig stil, korrekt citatteknik och tydliga samband mellan styckena?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempel-PM: Pälsen i mörkret – tystnad och tolkning i Hjalmar Söderbergs ”Pälsen”",
+    "content": "Pälsen i mörkret – tystnad och tolkning i Hjalmar Söderbergs ”Pälsen”\n\nI Hjalmar Söderbergs novell ”Pälsen” från 1898 slutar en julaftonskväll med ett lågmält samtal som kan uppfattas på flera sätt. Den fattige och sjuklige läkaren doktor Gustav Henck har fått sin överrock sönderriven och lånat sin förmögne vän häradshövding John Richardts päls. När Henck kommer hem i mörkret kysser hans hustru honom i tamburen. Hon tycks ta honom för Richardt och viskar att Gustav ännu inte är hemma. Efter en tyst julmiddag tackar Henck ändå sin vän för både vänligheten och lånet av pälsen. I detta PM undersöks hur doktor Hencks tystnad och tack till Richardt i slutscenen kan tolkas, samt vilken roll berättarperspektivet spelar för att flera läsningar blir möjliga.\n\nI Pluggix-kommentaren lyfts först en läsning där Hencks agerande i slutscenen förstås som stillsam resignation och vemodig tacksamhet. Denna tolkning har tydligt stöd i hur Henck skildras under scenen i tamburen. Där låter berättaren läsaren följa Hencks egna tankar när han hör hustruns steg och tänker att han ”ännu blir varm om hjärtat”. När hustruns viskning gör misstaget tydligt svarar han med ”en något svävande röst” och stryker henne över håret med båda händerna. I arbetsrummet sitter han sedan ”hopsjunken i ett soffhörn” medan den öppna dörren mot salen påminner om barnen som tänder julgranen. Utifrån dessa detaljer kan man, i linje med kommentarens första läsning, se Henck som en utmattad och döende man som avstår från konflikt och faktiskt värdesätter den korta stund av värme som pälsen gav honom.\n\nSamtidigt pekar Pluggix-kommentaren på att slutscenen kan läsas mer ironiskt, och flera konkreta formuleringar i replikskiftet ger starkt stöd åt en sådan alternativ tolkning. När Richardt frågar om Henck grubblar över sin trasiga överrock svarar Henck eftertänksamt: ”Snarare över pälsen.” Efter några minuters tystnad kopplar han sin egen nära förestående död till att tacka Richardt för ”all vänlighet du på sista tiden visat mig och min hustru”. Ur ett resignerat perspektiv kan orden läsas som ett artigt farväl från en man som har försonats med sitt öde. Men en annan läsare kan med lika goda skäl uppmärksamma ordvalet ”på sista tiden” och själva tystnaden före repliken: Henck för medvetet samtalet från överrocken till pälsen och därifrån till hustrun. Richardt mumlar ”Å, du misstar dig” och ser bort. Han kan mena att vännen har fel om hur nära döden är. Men orden kommer precis efter att Henck har nämnt sin hustru, och då får också den bortvända blicken en annan möjlig innebörd. När Henck då replikerar ”jag misstar mig icke” och tackar för pälsen som gett honom hans ”sista sekunder av lycka”, kan det läsas som en behärskad men skoningslös ironi där Henck låter Richardt ana vad som har hänt i tamburen. Den öppna dörren till barnen gör också det dämpade tonläget begripligt, även om Henck aldrig säger varför han talar så lågmält.\n\nAtt båda dessa läsningar fungerar så väl hänger samman med det skifte i berättarperspektivet som Pluggix-kommentaren uppmärksammar. I tamburen är tredjepersonsberättaren nära förbunden med Hencks medvetande och återger direkt vad han tänker och känner. I arbetsrummet försvinner däremot all insyn i hans inre. Berättaren nöjer sig med yttre iakttagelser – den flammande brasan, Richardt utsträckt i sin skinnklädda länstol, Henck hopsjunken i soffhörnet – och återger replikerna utan kommentarer. Det finns alltså ett medvetet utelämnande i texten: vi får aldrig veta om Hencks lugna ton bär på förlåtelse eller bitter skärpa. Samtidigt skapar den yttre kontrasten mellan den bekvämt utsträckte Richardt och den hopsjunkne Henck en maktförskjutning när det trots allt är Henck som styr samtalet.\n\nSammantaget är Pluggix-kommentarens resignationsläsning rimlig om man fäster störst vikt vid Hencks ömhet i tamburen, men den räcker inte ensam för att förklara slutscenens laddning. Formuleringarna i arbetsrummet och Richardts undvikande blick visar att Hencks tack lika väl rymmer en kontrollerad, ironisk uppgörelse. Eftersom berättarperspektivet stänger ute läsaren från Hencks tankar i just den avgörande scenen går det inte att slå fast en enda sanning. Det är i själva verket denna dubbla öppenhet – där sorg och skarp ironi ryms i samma lugna replik – som gör slutet på ”Pälsen” så verkningsfullt.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Den fattige och sjuklige läkaren doktor Gustav Henck har fått sin överrock sönderriven och lånat sin förmögne vän häradshövding John Richardts päls.",
+      "label": "Kontext för en oinsatt läsare",
+      "explanation": "Skribenten ger snabbt den bakgrund som behövs för att en klasskamrat som inte har läst novellen ska förstå varför pälsen och misstaget i tamburen är avgörande."
+     },
+     {
+      "id": "A002",
+      "anchor": "I detta PM undersöks hur doktor Hencks tystnad och tack till Richardt i slutscenen kan tolkas, samt vilken roll berättarperspektivet spelar för att flera läsningar blir möjliga.",
+      "label": "Avgränsad frågeställning i inledningen",
+      "explanation": "Här formuleras PM:ets uppdrag tydligt i slutet av inledningen, vilket ger resten av texten en klar riktning."
+     },
+     {
+      "id": "A003",
+      "anchor": "Där låter berättaren läsaren följa Hencks egna tankar när han hör hustruns steg och tänker att han ”ännu blir varm om hjärtat”.",
+      "label": "Integrerat kort citat som textbelägg",
+      "explanation": "Citatet återger Hencks ömhet för hustrun innan han hör vad hon viskar. Det ger läsaren skäl att överväga om hans sista tack också kan vara uppriktigt."
+     },
+     {
+      "id": "A004",
+      "anchor": "Ur ett resignerat perspektiv kan orden läsas som ett artigt farväl från en man som har försonats med sitt öde. Men en annan läsare kan med lika goda skäl uppmärksamma ordvalet ”på sista tiden” och själva tystnaden före repliken: Henck för medvetet samtalet från överrocken till pälsen och därifrån till hustrun.",
+      "label": "Närläsning som prövar två tolkningar mot samma detalj",
+      "explanation": "Här tar skribenten fasta på specifika ordval och tystnaden i replikskiftet och visar först hur de passar kommentarens läsning och sedan vad en annan läsare rimligen kan utläsa."
+     },
+     {
+      "id": "A005",
+      "anchor": "Richardt mumlar ”Å, du misstar dig” och ser bort. Han kan mena att vännen har fel om hur nära döden är. Men orden kommer precis efter att Henck har nämnt sin hustru, och då får också den bortvända blicken en annan möjlig innebörd.",
+      "label": "Använder motspelarens reaktion som belägg",
+      "explanation": "Skribenten prövar vad Richardts invändning kan syfta på. Både repliken före och blicken efteråt får betydelse för tolkningen."
+     },
+     {
+      "id": "A006",
+      "anchor": "I tamburen är tredjepersonsberättaren nära förbunden med Hencks medvetande och återger direkt vad han tänker och känner. I arbetsrummet försvinner däremot all insyn i hans inre.",
+      "label": "Analys av perspektivskiftet och utelämnandet",
+      "explanation": "Genom att ställa de två scenerna bredvid varandra visar skribenten exakt hur berättartekniken – och inte bara handlingen – skapar tolkningsutrymmet."
+     },
+     {
+      "id": "A007",
+      "anchor": "Samtidigt skapar den yttre kontrasten mellan den bekvämt utsträckte Richardt och den hopsjunkne Henck en maktförskjutning när det trots allt är Henck som styr samtalet.",
+      "label": "Tolkar en yttre kontrast i scenbilden",
+      "explanation": "Här visar skribenten hur rumsliga detaljer och kroppshållning fördjupar analysen och skapar spänning mot det yttre intrycket av svaghet."
+     },
+     {
+      "id": "A008",
+      "anchor": "Sammantaget är Pluggix-kommentarens resignationsläsning rimlig om man fäster störst vikt vid Hencks ömhet i tamburen, men den räcker inte ensam för att förklara slutscenens laddning.",
+      "label": "Självständig och nyanserad ställning till kommentaren",
+      "explanation": "I slutsatsen väger skribenten kommentarens läsning mot egna textbelägg, nyanserar den och landar i en försvarbar tolkning som förklarar varför slutet förblir dubbelt."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P003",
+   "title": "Tar engelskan över svenskan?",
+   "taskType": "pm",
+   "instruction": {
+    "title": "Tar engelskan över svenskan?",
+    "content": "Uppgift\nSkriv ett källbaserat, utredande PM där du undersöker om engelskan håller på att ta över svenskan. Utgå från följande frågeställning:\nVad kan engelska lånord berätta om engelskans inflytande på svenskan, och vilken bild får vi om vi också undersöker språkvalet inom svensk forskning och högre utbildning?\n\nMottagare och syfte\nDitt PM riktar sig till andra elever eller kursdeltagare som inte har läst källtexterna. Syftet är att sakligt presentera vad de båda källorna visar, jämföra vad de kan säga om engelskans inflytande och resonera dig fram till en avgränsad slutsats om hur svaret på rubrikens fråga beror på vilket sammanhang du undersöker.\n\nInstruktioner\n• Presentera ämnet och frågeställningen i inledningen så att en oinsatt läsare förstår sammanhanget.\n• Använd båda källtexterna (Källa A och Källa B). Referera källorna sakligt med egna ord och ange tydligt vilken källa uppgifterna kommer ifrån. Om du använder citat ska de markeras och kommenteras.\n• Jämför vad lånorden i Källa A och språkvalet i Källa B visar – och var noga med att hålla isär vad varje källa faktiskt ger stöd för.\n• Avsluta med ett eget svar på rubrikens fråga. Motivera din slutsats med stöd i båda källorna.\n• Rekommenderat omfång: 600–800 ord."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Källa A: Lånord i svenskan – historiskt mönster och nya engelska ord (Pluggix-syntes)",
+     "content": "Pluggix-syntes baserad på Institutet för språk och folkminnen (Isof): ”Lånord i svenskan”.\n\nEnligt Institutet för språk och folkminnen (Isof) har det svenska språket under tusentals år formats av resor, migration och kontakter med omvärlden. Det märks tydligt i ordförrådet: när man i dag talar svenska är kanske mer än hälften av orden ursprungligen lånord från andra språk. Här räknar Isof även med ord som kom in i svenskan långt innan engelskan fick sitt nuvarande inflytande. De flesta lånorden i svenskan kommer från latin, tyska, franska och engelska, men orden har kommit in i olika epoker. Under medeltiden hade tyskan det starkaste inflytandet (med vardagsord som billig, ganska, måste, stad och trappa), under 1700-talet dominerade franskan (exempelvis blond, frisyr, journalist och modern), och latinet satte spår i utbildning och vardag (som skola, skriva, buss, familj och normal). Vissa ord har dessutom vandrat genom flera språk: ordet soffa, som är belagt i Sverige sedan början av 1700-talet, kom sannolikt in via tyskan eller franskan men går ursprungligen tillbaka på arabiskans suffa.\n\nI dag är det engelskan som har det största inflytandet bland de språk som svenskan lånar ord från. Isof lyfter fram flera konkreta engelska lånord som används i vardaglig svenska och som ofta anpassats i stavning eller form: dejt (från date), dissa (från diss, kortform av disrespect), hamburgare (från hamburger), mejl (från e-mail), mobil (från mobile) och träna (från train). Bland de nya ord som varje år uppmärksammas i nyordslistan finns också många lån från engelskan. Samtidigt klargör Isof vad en sådan lista egentligen visar: att ett ord tas upp på nyordslistan betyder inte automatiskt att det blir bestående. En del inlånade ord stannar kvar och blir helt vanliga svenska ord, medan andra fungerar som tillfälliga modeord som bara lever under en kort tid – sannolikt på samma sätt som med tyska lån under medeltiden och franska under 1700-talet.",
+     "mediaRef": "",
+     "citation": "Pluggix synthesis based on Institutet för språk och folkminnen (Isof), \"Lånord i svenskan\", https://www.isof.se/folkminnen/amnesomraden/vardagsliv-nu-och-da/i-rorelse/ord-som-flyttar/lanord-i-svenskan."
+    },
+    {
+     "id": "S002",
+     "mediaType": "text",
+     "title": "Källa B: Språkvalet mellan svenska och engelska inom forskning och högre utbildning (Pluggix-syntes)",
+     "content": "Pluggix-syntes baserad på Hans Malmström och Diane Pecorari (2022), ”Språkval och internationalisering. Svenskans och engelskans roll inom forskning och högre utbildning” (Rapporter från Språkrådet 19), utgiven av Språkrådet vid Institutet för språk och folkminnen (Isof).\n\nRapporten kartlägger språkvalet mellan svenska och engelska vid svenska universitet och högskolor och är en uppföljning av en motsvarande undersökning från 2010. Författarna undersöker utvecklingen under en tioårsperiod fram till 2019–2020 utifrån statistik över undervisningsspråk i kurser och program, obligatorisk kurslitteratur på grundnivå vid tio svenska lärosäten samt publiceringsspråk i vetenskapliga tidskriftsartiklar och doktorsavhandlingar.\n\nResultaten visar att engelskans andel ökade som undervisningsspråk på avancerad nivå och som publiceringsspråk under tioårsperioden. År 2020 gavs 64 procent av alla programutbildningar på avancerad nivå och 53 procent av kurserna på avancerad nivå på engelska, jämfört med 57 respektive 40 procent tio år tidigare. Även på grundnivå, där svenska oftare är det officiella undervisningsspråket, hade engelskan en stark ställning: i kartläggningen av obligatorisk kurslitteratur på svenskspråkiga grundnivåkurser vid tio lärosäten innehöll 65 procent av kurserna minst någon obligatorisk text på engelska, och i 24 procent av kurserna saknades obligatorisk läsning på svenska.\n\nAllra tydligast var engelskans dominans som publiceringsspråk inom forskningen. År 2019 skrevs 93 procent av alla undersökta tidskriftsartiklar och doktorsavhandlingar på engelska, en ökning med 7 procentenheter på tio år. Inom naturvetenskap och teknik hade engelskan länge dominerat, men under perioden ökade andelen engelskspråkiga tidskriftsartiklar och doktorsavhandlingar kraftigt även inom humaniora – med 20 till 25 procentenheter på ett decennium. I rapporten sätts utvecklingen i samband med språklagen (SFS 2009:600) och en målkonflikt för lärosätena: engelska underlättar internationell rekrytering och forskningsgenomslag, medan ett minskat bruk av svenska väcker frågor om hur svenskan ska bevaras som fackspråk. Författarna påpekar samtidigt att så kallad parallellspråkighet hittills har visat sig svår att förverkliga i praktiken.",
+     "mediaRef": "",
+     "citation": "Pluggix synthesis based on Hans Malmström & Diane Pecorari (2022), \"Språkval och internationalisering. Svenskans och engelskans roll inom forskning och högre utbildning\" (Rapporter från Språkrådet 19), Språkrådet, Institutet för språk och folkminnen (Isof), https://www.isof.se/utforska/publikationer/publikationer/2022-02-01-sprakval-och-internationalisering (summary data corroborated by Chalmers University of Technology news release, 4 Feb 2022, https://www.chalmers.se/aktuellt/nyheter/cls-engelskan-tar-over-allt-mer-pa-svenska-larosaten/)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta ditt PM.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs din inledning. Framgår det för en klasskamrat som inte har läst källorna vilken fråga ditt PM undersöker?"
+     },
+     {
+      "id": "C002",
+      "label": "Om du använder Isofs uppskattning, framgår det vilka ord den gäller? Kontrollera att du skiljer mellan lån från engelskan och lån från andra språk."
+     },
+     {
+      "id": "C003",
+      "label": "Granska din presentation av Källa B (Malmström & Pecorari 2022). Framgår det tydligt vilken miljö, tidsperiod (2010–2019/2020) och typ av underlag siffrorna gäller?"
+     },
+     {
+      "id": "C004",
+      "label": "Välj en procentsiffra i ditt PM. Kan läsaren se exakt vad som har räknats och vilken grupp siffran gäller?"
+     },
+     {
+      "id": "C005",
+      "label": "Leta upp stycket där du jämför källorna. Har du verkligen kopplat ihop Källa A och Källa B i ett eget resonemang i stället för att bara sammanfatta dem var för sig?"
+     },
+     {
+      "id": "C006",
+      "label": "Hitta det bredaste påståendet i din slutsats. Gäller belägget hela svenskan eller bara den grupp, texttyp eller situation som källan undersöker?"
+     },
+     {
+      "id": "C007",
+      "label": "Läs din sista del en gång till. Ger du ett tydligt och precist svar på rubrikens fråga (mer konkret än att engelskan påverkar svenskan ”på olika sätt”)?"
+     },
+     {
+      "id": "C008",
+      "label": "Kontrollera källhänvisningar, omfång och språk. Ligger texten runt 600–800 ord med saklig ton och tydliga markeringar av vilken källa varje uppgift kommer från?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterat exempel-PM: Tar engelskan över svenskan?",
+    "content": "Tar engelskan över svenskan?\n\nPåståendet att engelskan håller på att ta över svenskan återkommer ofta i samhällsdebatten, inte minst när nya engelska uttryck dyker upp i vardagsspråket. För att kunna bedöma om en sådan formulering är träffande räcker det dock inte att utgå från enskilda intryck, utan man behöver skilja mellan olika slags språklig påverkan. I detta PM undersöks vad engelska lånord kan berätta om engelskans inflytande på svenskan och vilken bild som framträder när man också granskar språkvalet inom svensk forskning och högre utbildning.\n\nOm man först ser till ordförrådet ger Institutet för språk och folkminnen (Isof) i texten ”Lånord i svenskan” en historisk bakgrund som nyanserar bilden av engelskan som ett unikt hot. Isof uppskattar att mer än hälften av de ord vi använder när vi talar svenska kan ha lånats in från andra språk. Bland dem finns ord som har använts i svenskan i flera hundra år. Stad kom från tyskan och frisyr från franskan. Uppskattningen säger därför ganska lite om just engelskans inflytande. I dag är det engelskan som bidrar med flest nya lån, exempelvis vardagsord som mejl, mobil, dejt, träna och dissa. Isof påpekar att vissa lånord får fäste medan andra snart försvinner ur bruk. En nyordslista kan alltså visa vilka uttryck som väckt uppmärksamhet ett visst år. För att avgöra vilka som blir en del av vardagsspråket behöver man följa dem över tid. Sett enbart till lånorden framstår engelskans inflytande därför som en fortsättning på en lång historisk tradition av språkkontakt snarare än ett språkbyte.\n\nBilden förändras dock tydligt när fokus flyttas från enskilda lånord till vilket språk som faktiskt väljs inom ett helt samhällsområde. I rapporten ”Språkval och internationalisering” (2022) undersöker Hans Malmström och Diane Pecorari vilka språk som används vid svenska lärosäten. De följer bland annat undervisningsspråket fram till 2020 och publiceringsspråket fram till 2019. Deras kartläggning visar att engelskan under denna period har vunnit mark både i undervisningen och i den vetenskapliga publiceringen. År 2020 gavs 64 procent av programutbildningarna och 53 procent av kurserna på avancerad nivå på engelska, en ökning från 57 respektive 40 procent tio år tidigare. Vid tio lärosäten undersökte forskarna också vad studenterna förväntades läsa på grundkurser där undervisningen bedrevs på svenska. På 65 procent av de undersökta kurserna var minst en engelsk text obligatorisk. På 24 procent av kurserna fanns ingen obligatorisk läsning på svenska. Inom vetenskaplig publicering var dominansen ännu starkare: år 2019 skrevs 93 procent av alla undersökta tidskriftsartiklar och doktorsavhandlingar på engelska, och inom humaniora ökade andelen med 20 till 25 procentenheter på tio år.\n\nDet är först när de båda källorna ställs bredvid varandra som begränsningen i att bara titta på lånord blir tydlig. Den som säger ”Jag fick ditt mejl i går” använder ett engelskt lånord i en svensk mening. Att en forskare skriver en hel artikel på engelska innebär ett annat slags språkval. Då avgör språkvalet bland annat vilka läsare som kan ta del av forskarens resonemang. Kurslitteraturen ger ett tredje exempel. En student kan läsa om ett begrepp på engelska på kvällen och diskutera det på svenska vid nästa dags seminarium. I det fallet har de båda språken olika uppgifter inom en och samma kurs. Särskilt den snabba ökningen inom humaniora fram till 2019 visar att språkvalet har förskjutits även inom ämnen där svenskan tidigare dominerade. Samtidigt gäller dessa resultat specifikt forskning och högre utbildning vid svenska lärosäten – de visar alltså inte att svenskan trängs undan i vardagslivet i stort.\n\nDet korta svaret på rubrikens fråga beror alltså på vad man menar med att ett språk tar över. De engelska lånorden säger något om hur det svenska ordförrådet förändras. För att avgöra om människor går över till att tala engelska i sin vardag skulle man behöva undersöka vilka språk de faktiskt använder i olika situationer. För högre utbildning och forskning finns mer direkta belägg. Engelskan stärkte sin ställning på avancerad nivå under den undersökta perioden och var sedan länge det vanligaste språket i vetenskapliga artiklar. Frågan för svensk språkpolitik, vilket Malmström och Pecorari pekar på i anslutning till språklagen, är därför inte om enskilda lånord skadar svenskan, utan hur lärosätena ska balansera internationell räckvidd mot ansvaret att hålla svenskan levande som vetenskaps- och fackspråk.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "I detta PM undersöks vad engelska lånord kan berätta om engelskans inflytande på svenskan och vilken bild som framträder när man också granskar språkvalet inom svensk forskning och högre utbildning.",
+      "label": "Tydlig frågeställning i inledningen",
+      "explanation": "Skribenten presenterar båda undersökningsleden tidigt, så att en oinsatt läsare direkt ser varför två olika sorters källor ska jämföras."
+     },
+     {
+      "id": "A002",
+      "anchor": "Isof uppskattar att mer än hälften av de ord vi använder när vi talar svenska kan ha lånats in från andra språk. Bland dem finns ord som har använts i svenskan i flera hundra år. Stad kom från tyskan och frisyr från franskan. Uppskattningen säger därför ganska lite om just engelskans inflytande.",
+      "label": "Förklarar vad en siffra faktiskt avser",
+      "explanation": "I stället för att okritiskt återge att över hälften av orden är lånord klargör skribenten att andelen omfattar många givarspråk över lång tid, inte enbart engelskan."
+     },
+     {
+      "id": "A003",
+      "anchor": "Isof påpekar att vissa lånord får fäste medan andra snart försvinner ur bruk. En nyordslista kan alltså visa vilka uttryck som väckt uppmärksamhet ett visst år. För att avgöra vilka som blir en del av vardagsspråket behöver man följa dem över tid.",
+      "label": "Källkritisk tolkning av nyordslistan",
+      "explanation": "De två sista meningarna visar hur skribenten drar en egen slutsats om vad nyordslistan kan visa på kort respektive lång sikt."
+     },
+     {
+      "id": "A004",
+      "anchor": "I rapporten ”Språkval och internationalisering” (2022) undersöker Hans Malmström och Diane Pecorari vilka språk som används vid svenska lärosäten. De följer bland annat undervisningsspråket fram till 2020 och publiceringsspråket fram till 2019.",
+      "label": "Preciserar källa, miljö och tidsperiod",
+      "explanation": "Skribenten anger tydligt författare, rapporttitel, årtal, undersökt miljö och tidsperiod innan siffrorna presenteras, vilket gör resultaten begripliga och kontrollerbara."
+     },
+     {
+      "id": "A005",
+      "anchor": "Vid tio lärosäten undersökte forskarna också vad studenterna förväntades läsa på grundkurser där undervisningen bedrevs på svenska. På 65 procent av de undersökta kurserna var minst en engelsk text obligatorisk. På 24 procent av kurserna fanns ingen obligatorisk läsning på svenska.",
+      "label": "Håller isär underlag och urval",
+      "explanation": "Genom att ange att siffrorna gäller obligatorisk kurslitteratur på svenskspråkiga grundnivåkurser vid tio lärosäten undviker skribenten att blanda ihop kurslitteratur med undervisningsspråk eller forskning."
+     },
+     {
+      "id": "A006",
+      "anchor": "Den som säger ”Jag fick ditt mejl i går” använder ett engelskt lånord i en svensk mening. Att en forskare skriver en hel artikel på engelska innebär ett annat slags språkval. Då avgör språkvalet bland annat vilka läsare som kan ta del av forskarens resonemang. Kurslitteraturen ger ett tredje exempel. En student kan läsa om ett begrepp på engelska på kvällen och diskutera det på svenska vid nästa dags seminarium. I det fallet har de båda språken olika uppgifter inom en och samma kurs.",
+      "label": "Jämförande syntes som skärper analysen",
+      "explanation": "Exemplen med mejlet, forskningsartikeln och seminariet visar tre olika sätt att använda engelska. Därigenom blir det tydligt varför källorna ger olika slags svar på samma fråga."
+     },
+     {
+      "id": "A007",
+      "anchor": "Samtidigt gäller dessa resultat specifikt forskning och högre utbildning vid svenska lärosäten – de visar alltså inte att svenskan trängs undan i vardagslivet i stort.",
+      "label": "Avgränsar påståendet till vad källan belägger",
+      "explanation": "Här smalnar skribenten av sitt eget påstående så att det exakt motsvarar källans räckvidd: siffrorna från universitet och högskolor får inte sträckas ut till att gälla hela svenskan."
+     },
+     {
+      "id": "A008",
+      "anchor": "Det korta svaret på rubrikens fråga beror alltså på vad man menar med att ett språk tar över. De engelska lånorden säger något om hur det svenska ordförrådet förändras. För att avgöra om människor går över till att tala engelska i sin vardag skulle man behöva undersöka vilka språk de faktiskt använder i olika situationer. För högre utbildning och forskning finns mer direkta belägg. Engelskan stärkte sin ställning på avancerad nivå under den undersökta perioden och var sedan länge det vanligaste språket i vetenskapliga artiklar.",
+      "label": "Precis och avgränsad slutsats om rubriken",
+      "explanation": "I stället för ett vagt svar om att engelskan påverkar svenskan ”på olika sätt” ger skribenten ett skarpt, tvådelat besked som skiljer mellan vardagsspråkets lånord och den akademiska domänen."
+     }
+    ]
+   }
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Level3_Writing_P001-P003.xlsx"
+}

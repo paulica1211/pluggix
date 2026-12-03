@@ -1,0 +1,3316 @@
+{
+ "subject": "spanska",
+ "level": "lgr22_year_9",
+ "skill": "reading",
+ "schemaVersion": "reading_v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "Carlos, un chico argentino en España",
+   "blocks": [
+    {
+     "textId": "T001",
+     "blockId": "Block_1",
+     "title": "Carlos, un chico argentino en España",
+     "instructions": "Lee el texto y contesta a las preguntas:",
+     "textType": "Konversation / Intervju",
+     "sourceCitation": "",
+     "content": "Carlos Gómez tiene dieciséis años y es un estudiante de intercambio. Está en España para estudiar durante un semestre. Aquí puedes leer una entrevista con él:\n\n– Hola Carlos. Sabemos que tú vienes de Buenos Aires. ¿Hace cuánto tiempo estás aquí?\n– Llegué hace seis meses. Me quedo hasta diciembre.\n\n– ¿Y qué tal el colegio español?\n– Es muy diferente. Aquí tenemos más asignaturas y los profesores son bastante exigentes, pero me gusta.\n\n– ¿Te llevas bien con tus compañeros?\n– Sí, la mayoría son muy simpáticos. Tengo un amigo que se llama Javier. Jugamos fútbol juntos los fines de semana.\n\n– ¿Dónde vives durante tu estancia?\n– Vivo con una familia en Valencia. Tienen dos hijos, una niña de trece años y un chico de mi edad.\n\n– ¿Y cómo es la vida en Valencia?\n– Muy tranquila. Hay buen clima y la playa está muy cerca. A veces vamos a nadar después de las clases.\n\n– ¿Extrañas algo de Argentina?\n– Claro, extraño a mi familia y la comida argentina, pero aquí también se come bien. Me encanta la paella.\n\n– ¡Muchas gracias por compartir tu experiencia!\n– ¡De nada!",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_ORIGIN",
+       "prompt": "¿De qué país viene Carlos? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De Argentina"
+        },
+        {
+         "id": "b",
+         "text": "De España"
+        },
+        {
+         "id": "c",
+         "text": "De México"
+        },
+        {
+         "id": "d",
+         "text": "De Chile"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q002",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "B_AGE_ROLE",
+       "prompt": "¿Cuántos años tiene Carlos? Escribe el número con cifras: (1p)\nCarlos tiene ___ años.",
+       "points": 1,
+       "acceptedAnswers": [
+        "16"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_AGE_ROLE",
+       "prompt": "¿Qué hace Carlos en España? Completa con UNA palabra: (1p)\nCarlos es _________________ de intercambio.",
+       "points": 1,
+       "acceptedAnswers": [
+        "estudiante",
+        "alumno"
+       ]
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "C_STAY_DURATION",
+       "prompt": "¿Cuánto tiempo lleva Carlos en España en el momento de la entrevista? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Un año entero"
+        },
+        {
+         "id": "b",
+         "text": "Seis meses"
+        },
+        {
+         "id": "c",
+         "text": "Tres semanas"
+        },
+        {
+         "id": "d",
+         "text": "Dos semestres"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "C_STAY_DURATION",
+       "prompt": "¿Hasta qué mes se queda Carlos en España? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hasta junio"
+        },
+        {
+         "id": "b",
+         "text": "Hasta septiembre"
+        },
+        {
+         "id": "c",
+         "text": "Hasta diciembre"
+        },
+        {
+         "id": "d",
+         "text": "Hasta enero"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q006",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_SPANISH_SCHOOL",
+       "prompt": "¿Qué opina Carlos sobre el colegio en España? Completa con UNA palabra del texto: (1p)\nCarlos piensa que el colegio español es muy _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "diferente",
+        "distinto"
+       ]
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_SPANISH_SCHOOL",
+       "prompt": "¿Cómo describe Carlos a los profesores de su colegio en España? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Son bastante exigentes"
+        },
+        {
+         "id": "b",
+         "text": "Son muy estrictos y antipáticos"
+        },
+        {
+         "id": "c",
+         "text": "Dan muy pocas tareas"
+        },
+        {
+         "id": "d",
+         "text": "Hablan demasiado rápido"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q008",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_SOCIAL_HOBBY",
+       "prompt": "¿Qué deporte practica Carlos con su amigo Javier los fines de semana? Completa con UNA palabra: (1p)\nLos fines de semana ellos juegan al _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "fútbol",
+        "futbol"
+       ]
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "F_LIVING_PLACE",
+       "prompt": "¿Con quién vive Carlos durante su intercambio en Valencia? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En un piso con otros estudiantes"
+        },
+        {
+         "id": "b",
+         "text": "En una residencia estudiantil"
+        },
+        {
+         "id": "c",
+         "text": "Con una familia española"
+        },
+        {
+         "id": "d",
+         "text": "En casa de sus tíos"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "F_LIVING_PLACE",
+       "prompt": "¿Cuántos años tiene el hijo varón de la familia con la que vive Carlos? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Trece años"
+        },
+        {
+         "id": "b",
+         "text": "Dieciséis años, igual que Carlos"
+        },
+        {
+         "id": "c",
+         "text": "Veinte años"
+        },
+        {
+         "id": "d",
+         "text": "Diez años"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Qué diferencia menciona Carlos entre su escuela en Argentina y el colegio en España? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En España las clases empiezan más temprano"
+        },
+        {
+         "id": "b",
+         "text": "En España tienen más asignaturas"
+        },
+        {
+         "id": "c",
+         "text": "En España no hacen deporte en el colegio"
+        },
+        {
+         "id": "d",
+         "text": "En España hay menos compañeros por clase"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_LIVING_PLACE",
+       "prompt": "¿En qué ciudad de España vive Carlos? Completa con el nombre de la ciudad: (1p)\nCarlos vive en _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "Valencia",
+        "valencia"
+       ]
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "E_SOCIAL_HOBBY",
+       "prompt": "¿Qué suele hacer Carlos a veces cuando terminan las clases? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Va al cine en el centro"
+        },
+        {
+         "id": "b",
+         "text": "Va a nadar a la playa"
+        },
+        {
+         "id": "c",
+         "text": "Estudia en la biblioteca"
+        },
+        {
+         "id": "d",
+         "text": "Cocina con su familia"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FOOD",
+       "prompt": "¿Cuál es el plato español preferido de Carlos? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "La tortilla de patatas"
+        },
+        {
+         "id": "b",
+         "text": "El jamón serrano"
+        },
+        {
+         "id": "c",
+         "text": "La paella"
+        },
+        {
+         "id": "d",
+         "text": "El gazpacho"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FOOD",
+       "prompt": "¿Qué opina Carlos en general sobre la gastronomía en España? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Que se come muy bien"
+        },
+        {
+         "id": "b",
+         "text": "Que no le gusta nada"
+        },
+        {
+         "id": "c",
+         "text": "Que es idéntica a la comida argentina"
+        },
+        {
+         "id": "d",
+         "text": "Que los platos son demasiado picantes"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "A_ORIGIN",
+       "prompt": "¿Qué dos cosas echa de menos Carlos de su país natal? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "El fútbol y sus amigos del barrio"
+        },
+        {
+         "id": "b",
+         "text": "Su casa en Buenos Aires y su perro"
+        },
+        {
+         "id": "c",
+         "text": "A su familia y la comida argentina"
+        },
+        {
+         "id": "d",
+         "text": "El clima cálido y su antiguo colegio"
+        }
+       ],
+       "correctOptionId": "c"
+      }
+     ]
+    },
+    {
+     "textId": "T002",
+     "blockId": "Block_2",
+     "title": "Correo electrónico de Lucía a Sophie — Asunto: ¡Saludos desde España!",
+     "instructions": "Lee el correo electrónico que Lucía ha escrito y contesta a las preguntas:",
+     "textType": "Mejl",
+     "sourceCitation": "",
+     "content": "¡Hola Sophie!\n\n¿Cómo estás? Ya sabes que ahora vivo en Valladolid, en España. Hace tiempo que no hablamos, ¡te extraño! Estoy de vacaciones y por fin tengo tiempo para escribirte. Me acuerdo a menudo de las cosas que hacíamos juntas. Igual que tú, a mí también me encanta leer novelas y nadar en la piscina.\n\nTe envío tres fotos. En la primera estoy en la cocina con mi familia: mi madre, mi hermano menor y mi perrito Coco. Mi madre trabaja en un hospital y mi hermano va al colegio. Coco duerme mucho durante el día, pero a veces también le gusta correr por toda la casa.\n\nLa segunda foto es de mi habitación. Es mi parte favorita de la casa. Es bastante pequeña, pero muy acogedora. Tengo una estantería con muchos libros y un escritorio blanco donde hago mis tareas.\n\nY la última foto es del comedor. Ahí es donde cenamos juntos cada noche y hablamos de nuestro día.\n\n¿Puedes mandarme fotos nuevas de tu familia, de tu casa y de tu mascota? ¡Quiero ver a todo el mundo!\n\nPS: ¡Volvemos a Suecia en junio, vamos a vernos!\n\nUn abrazo,\nLucía",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_LIVING_PLACE",
+       "prompt": "¿En qué ciudad española vive Lucía ahora? Completa con UNA palabra: (1p)\nLucía vive en _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "Valladolid",
+        "valladolid"
+       ]
+      },
+      {
+       "id": "Q002",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_LIVING_PLACE",
+       "prompt": "¿En qué país reside Lucía actualmente según el correo? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En Suecia"
+        },
+        {
+         "id": "b",
+         "text": "En España"
+        },
+        {
+         "id": "c",
+         "text": "En Francia"
+        },
+        {
+         "id": "d",
+         "text": "En Argentina"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_VACATION_TIME",
+       "prompt": "¿Por qué tiene tiempo Lucía para escribirle a Sophie ahora? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Porque está enferma en casa"
+        },
+        {
+         "id": "b",
+         "text": "Porque está de vacaciones"
+        },
+        {
+         "id": "c",
+         "text": "Porque ha terminado el colegio para siempre"
+        },
+        {
+         "id": "d",
+         "text": "Porque es fin de semana"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_VACATION_TIME",
+       "prompt": "¿Cuál es la razón por la que Lucía está libre estos días? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "No tiene clases por las vacaciones"
+        },
+        {
+         "id": "b",
+         "text": "No puede dormir por el calor"
+        },
+        {
+         "id": "c",
+         "text": "Está viajando en tren"
+        },
+        {
+         "id": "d",
+         "text": "Su colegio está cerrado por obras"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q005",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "C_HOBBIES_FRIEND",
+       "prompt": "Completa la frase con UNA palabra: (1p)\nSophie no es la hermana de Lucía, sino su buena _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "amiga"
+       ]
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_HOBBIES_FRIEND",
+       "prompt": "¿Qué dos pasatiempos tienen en común Lucía y Sophie? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Cocinar y pasear al perro"
+        },
+        {
+         "id": "b",
+         "text": "Leer novelas y nadar en la piscina"
+        },
+        {
+         "id": "c",
+         "text": "Sacar fotografías y viajar"
+        },
+        {
+         "id": "d",
+         "text": "Jugar al tenis y escuchar música"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_FAMILY_WORK",
+       "prompt": "¿En qué lugar trabaja la madre de Lucía? Completa con UNA palabra: (1p)\nSu madre trabaja en un _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "hospital"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_FAMILY_WORK",
+       "prompt": "¿Qué muestran las tres fotografías que Lucía adjunta en su correo? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Sus nuevos amigos del instituto"
+        },
+        {
+         "id": "b",
+         "text": "Los monumentos de Valladolid"
+        },
+        {
+         "id": "c",
+         "text": "Diferentes partes de su casa y su familia"
+        },
+        {
+         "id": "d",
+         "text": "Sus vacaciones en la playa"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_PET_COCO",
+       "prompt": "¿Qué suele hacer el perrito Coco durante el día? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Juega en el jardín con los vecinos"
+        },
+        {
+         "id": "b",
+         "text": "Duerme mucho y a veces corre por la casa"
+        },
+        {
+         "id": "c",
+         "text": "Va al parque con el hermano de Lucía"
+        },
+        {
+         "id": "d",
+         "text": "Ladra a las personas desde la ventana"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q010",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "E_PET_COCO",
+       "prompt": "¿Cuántas mascotas tiene la familia de Lucía en casa? Escribe el número con cifras: (1p)\nTienen ___ perro(s).",
+       "points": 1,
+       "acceptedAnswers": [
+        "1"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Cuál es el lugar preferido de Lucía dentro de su casa? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "La cocina"
+        },
+        {
+         "id": "b",
+         "text": "Su habitación"
+        },
+        {
+         "id": "c",
+         "text": "El comedor"
+        },
+        {
+         "id": "d",
+         "text": "El jardín"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Qué hacen Lucía y su familia todas las noches en el comedor? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Ven la televisión juntos"
+        },
+        {
+         "id": "b",
+         "text": "Hacen los deberes del colegio"
+        },
+        {
+         "id": "c",
+         "text": "Cenan juntos y conversan sobre su día"
+        },
+        {
+         "id": "d",
+         "text": "Juegan a las cartas"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_REQUEST_PHOTOS",
+       "prompt": "¿Qué le pide Lucía a Sophie antes de despedirse? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Que le envíe libros en sueco"
+        },
+        {
+         "id": "b",
+         "text": "Que le mande fotos nuevas de su familia, casa y mascota"
+        },
+        {
+         "id": "c",
+         "text": "Que la llame por teléfono esta noche"
+        },
+        {
+         "id": "d",
+         "text": "Que compre billetes de avión para ir a Valladolid"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_REQUEST_PHOTOS",
+       "prompt": "¿A quiénes tiene ganas de ver Lucía en las fotografías de Sophie? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Solo a Sophie y a sus compañeros de clase"
+        },
+        {
+         "id": "b",
+         "text": "A todo el mundo (familia, casa y mascota)"
+        },
+        {
+         "id": "c",
+         "text": "Únicamente a la mascota de Sophie"
+        },
+        {
+         "id": "d",
+         "text": "A los profesores de su antiguo colegio"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "G_FUTURE_PLAN",
+       "prompt": "¿En qué mes va a regresar Lucía a Suecia? Completa con UNA palabra: (1p)\nLucía y su familia vuelven a Suecia en _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "junio"
+       ]
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FUTURE_PLAN",
+       "prompt": "¿Qué planea hacer Lucía cuando viaje a Suecia en verano? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Trabajar en un hospital de Estocolmo"
+        },
+        {
+         "id": "b",
+         "text": "Quedarse todo el año allí"
+        },
+        {
+         "id": "c",
+         "text": "Reencontrarse y verse con Sophie"
+        },
+        {
+         "id": "d",
+         "text": "Mudarse sola a un apartamento"
+        }
+       ],
+       "correctOptionId": "c"
+      }
+     ]
+    },
+    {
+     "textId": "T003",
+     "blockId": "Block_3",
+     "title": "El café",
+     "instructions": "Lee el texto y contesta a las preguntas:",
+     "textType": "Tidningsartikel",
+     "sourceCitation": "",
+     "content": "El café es una bebida muy popular en todo el mundo. Muchas personas empiezan el día con una taza de café caliente. Pero ¿de dónde viene esta bebida? La historia del café empieza en África, en un país que se llama Etiopía. Según una leyenda, un pastor observa que sus cabras están muy activas después de comer unas bayas rojas. Prueba las bayas y siente más energía. Así empieza la historia del café.\n\nCon el tiempo, el café llega al mundo árabe. En el siglo XV, las personas en Yemen ya preparan y beben café. En el siglo XVII, el café llega a Europa y se vuelve muy popular, especialmente en países como Italia y Francia. Muchas personas abren cafeterías donde la gente se encuentra para hablar, leer y descansar.\n\nHoy en día, los países que producen más café están en América Latina. Brasil, Colombia y Honduras producen toneladas de café cada año. También hay producción en Vietnam y algunos países africanos. Millones de personas trabajan en el cultivo del café.\n\nEn Suecia, el café es muy importante. Hay una tradición que se llama “fika”, donde las personas toman café con amigos o colegas y comen algo dulce. Los suecos están entre las personas que más café beben en el mundo: unos 8,2 kilos por persona cada año.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_ORIGIN_ETHIOPIA",
+       "prompt": "¿En qué país africano empieza la historia del café? Completa con UNA palabra: (1p)\nLa historia del café tiene su origen en _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "Etiopía",
+        "Etiopia"
+       ]
+      },
+      {
+       "id": "Q002",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_ORIGIN_ETHIOPIA",
+       "prompt": "¿En qué continente se descubrió el café según el primer párrafo? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En América Latina"
+        },
+        {
+         "id": "b",
+         "text": "En Asia"
+        },
+        {
+         "id": "c",
+         "text": "En África"
+        },
+        {
+         "id": "d",
+         "text": "En Europa"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_GOAT_LEGEND",
+       "prompt": "Según la leyenda, ¿qué notó el pastor después de que sus cabras comieran las bayas? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Que las cabras se durmieron profundamente"
+        },
+        {
+         "id": "b",
+         "text": "Que las cabras estaban muy activas y con mucha energía"
+        },
+        {
+         "id": "c",
+         "text": "Que las cabras no querían beber agua"
+        },
+        {
+         "id": "d",
+         "text": "Que las cabras se escaparon a la montaña"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_GOAT_LEGEND",
+       "prompt": "¿Por qué decidió el pastor probar las bayas él mismo? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Porque tenía mucha hambre y no tenía otra comida"
+        },
+        {
+         "id": "b",
+         "text": "Porque vio el efecto energético que tenían en sus cabras"
+        },
+        {
+         "id": "c",
+         "text": "Porque un médico árabe se lo recomendó"
+        },
+        {
+         "id": "d",
+         "text": "Porque quería venderlas en el mercado local"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q005",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "¿De qué color eran las bayas que comieron las cabras en la leyenda? Completa con UNA palabra: (1p)\nLas bayas eran de color _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "rojo",
+        "rojas"
+       ]
+      },
+      {
+       "id": "Q006",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_ARAB_EUROPE",
+       "prompt": "¿En qué país del mundo árabe ya se preparaba y bebía café en el siglo XV? Completa con UNA palabra: (1p)\nEn el siglo XV ya bebían café en _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "Yemen",
+        "yemen"
+       ]
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_ARAB_EUROPE",
+       "prompt": "¿En qué siglo llegó y se popularizó el café en Europa? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En el siglo XV"
+        },
+        {
+         "id": "b",
+         "text": "En el siglo XVI"
+        },
+        {
+         "id": "c",
+         "text": "En el siglo XVII"
+        },
+        {
+         "id": "d",
+         "text": "En el siglo XIX"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_CAFETERIAS",
+       "prompt": "¿Para qué se reunía la gente en las primeras cafeterías europeas? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Para comprar granos de café de América Latina"
+        },
+        {
+         "id": "b",
+         "text": "Para hablar, leer y descansar"
+        },
+        {
+         "id": "c",
+         "text": "Para escuchar conciertos de música clásica"
+        },
+        {
+         "id": "d",
+         "text": "Para trabajar con sus colegas de oficina"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_CAFETERIAS",
+       "prompt": "¿En qué dos países europeos se volvió especialmente popular el café en el siglo XVII? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En España y Portugal"
+        },
+        {
+         "id": "b",
+         "text": "En Suecia y Noruega"
+        },
+        {
+         "id": "c",
+         "text": "En Italia y Francia"
+        },
+        {
+         "id": "d",
+         "text": "En Alemania e Inglaterra"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_PRODUCTION",
+       "prompt": "Hoy en día, ¿en qué región del mundo se encuentran los mayores países productores de café? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En el norte de África"
+        },
+        {
+         "id": "b",
+         "text": "En América Latina (como Brasil, Colombia y Honduras)"
+        },
+        {
+         "id": "c",
+         "text": "En el sur de Europa"
+        },
+        {
+         "id": "d",
+         "text": "En el Medio Oriente"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_PRODUCTION",
+       "prompt": "Además de América Latina y África, ¿qué país asiático se menciona como productor de café? Completa con UNA palabra: (1p)\nTambién se cultiva café en _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "Vietnam",
+        "vietnam"
+       ]
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_SWEDEN_FIKA",
+       "prompt": "¿En qué consiste la tradición sueca llamada “fika”? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En beber café solo por la mañana antes de ir a trabajar"
+        },
+        {
+         "id": "b",
+         "text": "En tomar café acompañado de algo dulce junto con amigos o colegas"
+        },
+        {
+         "id": "c",
+         "text": "En preparar café con especias tradicionales en invierno"
+        },
+        {
+         "id": "d",
+         "text": "En regalar paquetes de café a los vecinos nuevos"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_SWEDEN_FIKA",
+       "prompt": "¿Con quiénes suelen compartir los suecos el momento de la “fika”? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Únicamente con su familia los domingos"
+        },
+        {
+         "id": "b",
+         "text": "Con amigos o compañeros de trabajo (colegas)"
+        },
+        {
+         "id": "c",
+         "text": "Con turistas extranjeros en los hoteles"
+        },
+        {
+         "id": "d",
+         "text": "Siempre solos mientras leen un libro"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q014",
+       "type": "number_answer",
+       "part": "end",
+       "exclusionGroup": "G_SWEDEN_STATS",
+       "prompt": "¿Cuántos kilos de café consume en promedio cada persona al año en Suecia? Escribe el número: (1p)\nUnos ___ kilos por persona al año.",
+       "points": 1,
+       "acceptedAnswers": [
+        "8,2",
+        "8.2"
+       ]
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_SWEDEN_STATS",
+       "prompt": "¿Qué lugar ocupa Suecia en el consumo mundial de café según el final del texto? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Es el país europeo donde menos café se bebe"
+        },
+        {
+         "id": "b",
+         "text": "Está entre los países donde más café se consume por persona"
+        },
+        {
+         "id": "c",
+         "text": "Produce más café del que consume"
+        },
+        {
+         "id": "d",
+         "text": "Acaba de prohibir el café en las escuelas"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Cuál es el tema principal de todo el artículo? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Cómo preparar una taza de café perfecta en casa"
+        },
+        {
+         "id": "b",
+         "text": "El origen histórico del café, su producción mundial y su importancia cultural"
+        },
+        {
+         "id": "c",
+         "text": "Por qué el café de Etiopía es más caro que el de Brasil"
+        },
+        {
+         "id": "d",
+         "text": "Los efectos médicos del café en la salud de los jóvenes"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testId": "P002",
+   "title": "Animales urbanos en Buenos Aires",
+   "blocks": [
+    {
+     "textId": "T004",
+     "blockId": "Block_1",
+     "title": "Animales urbanos en Buenos Aires",
+     "instructions": "Lee el texto y contesta a las preguntas:",
+     "textType": "Tidningsartikel",
+     "sourceCitation": "",
+     "content": "—Me llamo Valeria. Soy argentina, tengo 27 años y vivo en Buenos Aires, la capital del país. Cuando era estudiante hace siete años, vivía en Londres. Ahora trabajo como fotógrafa para una revista de naturaleza de Argentina. Me gusta observar cómo los animales se adaptan a la vida en la ciudad. Es algo que también he observado en las estaciones de metro en Londres, donde había siempre muchas palomas.\n\nEn Buenos Aires hay muchos espacios verdes: parques, plazas y jardines. Allí puedes ver animales todos los días. Por ejemplo, las palomas caminan entre las personas, los perros sin dueño duermen en las esquinas y los gatos viven en los techos. A veces, también se pueden ver zorros en los suburbios y murciélagos en los árboles en la noche.\n\nCerca del río, en la zona norte de la ciudad, hay carpinchos. Son los roedores más grandes del mundo y normalmente viven en áreas rurales, pero ahora algunos viven cerca de las casas.\n\nCaminan tranquilos por la calle o descansan en los jardines. Muchos vecinos los respetan y les dan espacio.\n\nCuando era niña, pensaba que los animales salvajes vivían solo en el campo o en la selva. Pero hoy veo que los animales también pueden ser parte de la vida urbana. Aunque no todos los ciudadanos están contentos con esto, yo creo que es importante aprender a vivir junto a ellos.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_VALERIA_INFO",
+       "prompt": "¿En qué capital sudamericana vive Valeria actualmente? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En Montevideo"
+        },
+        {
+         "id": "b",
+         "text": "En Santiago de Chile"
+        },
+        {
+         "id": "c",
+         "text": "En Buenos Aires"
+        },
+        {
+         "id": "d",
+         "text": "En Lima"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_VALERIA_INFO",
+       "prompt": "¿Cuál es la profesión de Valeria hoy en día? Completa con UNA palabra: (1p)\nValeria trabaja como _________________ para una revista.",
+       "points": 1,
+       "acceptedAnswers": [
+        "fotógrafa",
+        "fotografa"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_LONDON_PAST",
+       "prompt": "¿En qué ciudad europea vivió Valeria cuando era estudiante? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En Madrid"
+        },
+        {
+         "id": "b",
+         "text": "En Londres"
+        },
+        {
+         "id": "c",
+         "text": "En París"
+        },
+        {
+         "id": "d",
+         "text": "En Roma"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Qué aves observaba siempre Valeria en las estaciones de metro de Londres? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Gorriones"
+        },
+        {
+         "id": "b",
+         "text": "Palomas"
+        },
+        {
+         "id": "c",
+         "text": "Gaviotas"
+        },
+        {
+         "id": "d",
+         "text": "Loros"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q005",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "B_LONDON_PAST",
+       "prompt": "¿Hace cuántos años estudiaba Valeria en Londres? Escribe el número con cifras: (1p)\nHace ___ años.",
+       "points": 1,
+       "acceptedAnswers": [
+        "7"
+       ]
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_URBAN_ANIMALS",
+       "prompt": "¿Dónde viven los gatos que menciona Valeria en Buenos Aires? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En las estaciones de metro"
+        },
+        {
+         "id": "b",
+         "text": "En los techos de los edificios"
+        },
+        {
+         "id": "c",
+         "text": "Dentro de los museos"
+        },
+        {
+         "id": "d",
+         "text": "A la orilla del río"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_URBAN_ANIMALS",
+       "prompt": "Según el texto, ¿qué animales duermen en las esquinas porque no tienen dueño? Completa con UNA palabra: (1p)\nLos _________________ sin dueño duermen en las esquinas.",
+       "points": 1,
+       "acceptedAnswers": [
+        "perros"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_GREEN_SPACES",
+       "prompt": "¿En qué lugares de Buenos Aires se pueden ver animales todos los días? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En los espacios verdes como parques, plazas y jardines"
+        },
+        {
+         "id": "b",
+         "text": "Solo dentro de los zoológicos municipales"
+        },
+        {
+         "id": "c",
+         "text": "En los centros comerciales del centro"
+        },
+        {
+         "id": "d",
+         "text": "En las autopistas fuera de la ciudad"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_GREEN_SPACES",
+       "prompt": "¿Qué dos animales aparecen a veces en los suburbios y en los árboles por la noche? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Carpinchos y gatos"
+        },
+        {
+         "id": "b",
+         "text": "Zorros y murciélagos"
+        },
+        {
+         "id": "c",
+         "text": "Palomas y perros"
+        },
+        {
+         "id": "d",
+         "text": "Cabras y caballos"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q010",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_CAPYBARA",
+       "prompt": "¿Cómo se llama el roedor más grande del mundo que vive en el norte de la ciudad? Completa con UNA palabra: (1p)\nSe llama _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "carpincho",
+        "carpinchos"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_CAPYBARA",
+       "prompt": "¿En qué parte de Buenos Aires se han visto carpinchos cerca de las casas? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En el sur industrial de la capital"
+        },
+        {
+         "id": "b",
+         "text": "Cerca del río, en la zona norte de la ciudad"
+        },
+        {
+         "id": "c",
+         "text": "En los túneles del metro subterráneo"
+        },
+        {
+         "id": "d",
+         "text": "En la plaza central junto al parlamento"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "E_CAPYBARA",
+       "prompt": "¿Cómo se comportan los carpinchos cuando caminan por las calles y jardines? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Son agresivos con los perros"
+        },
+        {
+         "id": "b",
+         "text": "Están muy nerviosos y asustados"
+        },
+        {
+         "id": "c",
+         "text": "Caminan tranquilos y descansan en los jardines"
+        },
+        {
+         "id": "d",
+         "text": "Destruyen los árboles por la noche"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_NEIGHBORS",
+       "prompt": "¿Cómo tratan muchos vecinos a los carpinchos de su barrio? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Llaman a la policía para que se los lleven"
+        },
+        {
+         "id": "b",
+         "text": "Los respetan y les dan su espacio"
+        },
+        {
+         "id": "c",
+         "text": "Los adoptan como mascotas dentro de sus casas"
+        },
+        {
+         "id": "d",
+         "text": "Les tienen mucho miedo y no salen a la calle"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_OPINION_CHILDHOOD",
+       "prompt": "Cuando Valeria era niña, ¿dónde creía que vivían únicamente los animales salvajes? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En los parques de Londres"
+        },
+        {
+         "id": "b",
+         "text": "Solo en el campo o en la selva"
+        },
+        {
+         "id": "c",
+         "text": "Cerca de los ríos de las capitales"
+        },
+        {
+         "id": "d",
+         "text": "En los jardines de los suburbios"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "G_OPINION_CHILDHOOD",
+       "prompt": "Completa la opinión final de Valeria con UNA palabra del texto: (1p)\nValeria cree que es _________________ aprender a convivir con los animales en la ciudad.",
+       "points": 1,
+       "acceptedAnswers": [
+        "importante"
+       ]
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Qué reflexión general transmite Valeria al final del artículo? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Que todos los ciudadanos de Buenos Aires están felices con los animales"
+        },
+        {
+         "id": "b",
+         "text": "Que los animales salvajes deberían regresar inmediatamente a la selva"
+        },
+        {
+         "id": "c",
+         "text": "Que la fauna también forma parte de la ciudad y debemos aprender a convivir con ella"
+        },
+        {
+         "id": "d",
+         "text": "Que vivir en Londres es mejor para observar animales que Buenos Aires"
+        }
+       ],
+       "correctOptionId": "c"
+      }
+     ]
+    },
+    {
+     "textId": "T005",
+     "blockId": "Block_2",
+     "title": "Los jóvenes y la música",
+     "instructions": "Lee el texto y contesta a las preguntas:",
+     "textType": "Personlig berättelse",
+     "sourceCitation": "",
+     "content": "—Me llamo Samuel. Tengo 16 años y vivo en Buenos Aires, Argentina. Me encanta la música y toco la guitarra desde que tenía 10 años. Mi sueño es ser músico profesional y viajar por el mundo con mi banda.\n\nEn mi ciudad hay conciertos cada semana. En los parques, en las plazas, en bares pequeños. La música está en todas partes.\n\nA veces salgo con mis amigos solo para escuchar a otros jóvenes tocar. Nos gusta descubrir bandas nuevas. Muchos tocan rock, pop o reguetón, pero también hay quienes prefieren el tango, la música tradicional de Argentina.\n\nMi mejor amigo se llama Tomás y toca el bajo. Nos conocimos en un taller de música que organizaba la escuela. Desde entonces, ensayamos juntos los fines de semana. A veces componemos nuestras propias canciones. No son perfectas, pero nos divertimos mucho.\n\nMis padres dicen que la música es una buena forma de expresarse. Ellos no son músicos, pero siempre apoyan mis ideas. Me regalaron mi primera guitarra y vienen a todos los conciertos que doy.\n\nLa semana que viene vamos a tocar en un festival local. Será al aire libre y esperamos que venga mucha gente. ¡Estoy muy emocionado!",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_SAMUEL_AGE",
+       "prompt": "¿Desde qué edad toca la guitarra Samuel? Escribe el número con cifras: (1p)\nDesde que tenía ___ años.",
+       "points": 1,
+       "acceptedAnswers": [
+        "10"
+       ]
+      },
+      {
+       "id": "Q002",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_SAMUEL_AGE",
+       "prompt": "¿Cuántos años lleva Samuel tocando la guitarra si ahora tiene 16 años? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Seis años"
+        },
+        {
+         "id": "b",
+         "text": "Diez años"
+        },
+        {
+         "id": "c",
+         "text": "Dieciséis años"
+        },
+        {
+         "id": "d",
+         "text": "Cuatro años"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q003",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_DREAM_INSTRUMENT",
+       "prompt": "¿Qué instrumento musical toca Samuel? Completa con UNA palabra: (1p)\nSamuel toca la _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "guitarra"
+       ]
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_DREAM_INSTRUMENT",
+       "prompt": "¿Cuál es el gran sueño de Samuel para el futuro? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Ser profesor de música en su escuela"
+        },
+        {
+         "id": "b",
+         "text": "Convertirse en músico profesional y viajar por el mundo con su banda"
+        },
+        {
+         "id": "c",
+         "text": "Abrir un bar de conciertos en Buenos Aires"
+        },
+        {
+         "id": "d",
+         "text": "Aprender a bailar tango tradicional"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Con qué frecuencia hay conciertos en la ciudad de Samuel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Solo una vez al año durante el verano"
+        },
+        {
+         "id": "b",
+         "text": "Cada semana en parques, plazas y bares pequeños"
+        },
+        {
+         "id": "c",
+         "text": "Únicamente los domingos por la mañana"
+        },
+        {
+         "id": "d",
+         "text": "Casi nunca, porque no hay lugares para tocar"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_GENRES_FRIENDS",
+       "prompt": "¿Para qué sale Samuel a veces con sus amigos por la ciudad? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Para comprar instrumentos nuevos"
+        },
+        {
+         "id": "b",
+         "text": "Para escuchar a otros jóvenes tocar y descubrir bandas nuevas"
+        },
+        {
+         "id": "c",
+         "text": "Para tomar clases de baile en las plazas"
+        },
+        {
+         "id": "d",
+         "text": "Para vender entradas de su propio concierto"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_GENRES_FRIENDS",
+       "prompt": "Según el texto, ¿cuál es la música tradicional de Argentina que algunos jóvenes prefieren? Completa con UNA palabra: (1p)\nPrefieren el _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "tango"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_TOMAS_BAND",
+       "prompt": "¿Qué instrumento toca Tomás, el mejor amigo de Samuel? Completa con UNA palabra: (1p)\nTomás toca el _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "bajo"
+       ]
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_TOMAS_BAND",
+       "prompt": "¿Dónde se conocieron Samuel y su amigo Tomás? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En un concierto en un parque público"
+        },
+        {
+         "id": "b",
+         "text": "En un taller de música organizado por la escuela"
+        },
+        {
+         "id": "c",
+         "text": "En el barrio donde viven sus padres"
+        },
+        {
+         "id": "d",
+         "text": "En una tienda de guitarras del centro"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_REHEARSALS",
+       "prompt": "¿Cuándo ensayan juntos Samuel y Tomás? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Todas las tardes después de las clases"
+        },
+        {
+         "id": "b",
+         "text": "Los fines de semana"
+        },
+        {
+         "id": "c",
+         "text": "Solo antes de los festivales"
+        },
+        {
+         "id": "d",
+         "text": "Durante las vacaciones de invierno"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_REHEARSALS",
+       "prompt": "¿Qué opinan Samuel y Tomás sobre las canciones propias que componen? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Que ya son perfectas y listas para la radio"
+        },
+        {
+         "id": "b",
+         "text": "Que no son perfectas, pero se divierten mucho haciéndolas"
+        },
+        {
+         "id": "c",
+         "text": "Que son demasiado difíciles de cantar"
+        },
+        {
+         "id": "d",
+         "text": "Que a sus padres no les gustan nada"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_PARENTS",
+       "prompt": "¿Cuál es la actitud de los padres de Samuel hacia su interés por la música? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Quieren que deje la guitarra y estudie otra carrera"
+        },
+        {
+         "id": "b",
+         "text": "Son músicos profesionales y le enseñan en casa"
+        },
+        {
+         "id": "c",
+         "text": "No son músicos, pero siempre lo apoyan y van a todos sus conciertos"
+        },
+        {
+         "id": "d",
+         "text": "Nunca tienen tiempo para ir a escucharlo tocar"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_PARENTS",
+       "prompt": "¿Quiénes le regalaron a Samuel su primera guitarra? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Sus amigos de la banda"
+        },
+        {
+         "id": "b",
+         "text": "Sus profesores del taller escolar"
+        },
+        {
+         "id": "c",
+         "text": "Sus padres"
+        },
+        {
+         "id": "d",
+         "text": "Sus abuelos"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FESTIVAL",
+       "prompt": "¿Dónde van a tocar Samuel y su banda la semana que viene? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En un concurso de televisión en vivo"
+        },
+        {
+         "id": "b",
+         "text": "En un festival local al aire libre"
+        },
+        {
+         "id": "c",
+         "text": "En el gimnasio cerrado de su escuela"
+        },
+        {
+         "id": "d",
+         "text": "En otra ciudad fuera de Argentina"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "G_FESTIVAL",
+       "prompt": "¿Cómo se siente Samuel ante el concierto de la próxima semana? Completa con UNA palabra del texto: (1p)\nSamuel está muy _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "emocionado",
+        "ilusionado"
+       ]
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Qué idea general resume mejor la historia de Samuel? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Es difícil aprender a tocar instrumentos sin padres músicos"
+        },
+        {
+         "id": "b",
+         "text": "La música es una pasión que une a Samuel con sus amigos y su familia"
+        },
+        {
+         "id": "c",
+         "text": "El tango es el único estilo musical popular entre los jóvenes de Buenos Aires"
+        },
+        {
+         "id": "d",
+         "text": "Samuel prefiere escuchar a otras bandas antes que tocar en vivo"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    },
+    {
+     "textId": "T006",
+     "blockId": "Block_3",
+     "title": "Un sábado en el mercado de Coyoacán",
+     "instructions": "Lee el texto y contesta a las preguntas:",
+     "textType": "Vardagsberättelse / Kultur",
+     "sourceCitation": "",
+     "content": "Los sábados por la mañana, Mateo siempre acompaña a su abuela Elena al mercado de Coyoacán, en Ciudad de México. Mateo tiene quince años y le encanta cocinar para su familia. El mercado abre a las ocho, pero ellos llegan a las nueve en autobús para comprar ingredientes frescos antes de que haya demasiada gente.\n\nEn el mercado hay muchos puestos llenos de colores y olores deliciosos. Primero visitan el puesto de don Pedro, un vendedor muy amable que siempre les regala un mango dulce. Allí compran aguacates, tomates verdes y chiles para preparar salsa.\n\nDespués pasan por la panadería del mercado, donde el pan recién horneado huele a vainilla y canela. Aunque el supermercado moderno está más cerca de su casa, la abuela de Mateo prefiere el mercado tradicional porque los productos vienen directamente del campo y puede conversar con los vendedores.\n\nAl mediodía, antes de volver a casa, Mateo y su abuela se sientan en un pequeño restaurante dentro del mercado. Piden dos quesadillas de queso con flor de calabaza y beben jugo de naranja natural.\n\nPor la tarde, cocinan juntos en casa mientras escuchan música mexicana. Para Mateo, ir al mercado con su abuela no es solo hacer las compras, sino una forma especial de aprender las recetas tradicionales de su familia.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_TIME_SCHEDULE",
+       "prompt": "¿Qué día de la semana va Mateo al mercado con su abuela? Completa con UNA palabra: (1p)\nEllos van todos los _________________ por la mañana.",
+       "points": 1,
+       "acceptedAnswers": [
+        "sábados",
+        "sabados",
+        "sábado",
+        "sabado"
+       ]
+      },
+      {
+       "id": "Q002",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_TIME_SCHEDULE",
+       "prompt": "¿A qué hora llegan Mateo y su abuela al mercado de Coyoacán? Escribe el número con cifras: (1p)\nLlegan a las ___ de la mañana.",
+       "points": 1,
+       "acceptedAnswers": [
+        "9"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_MATEO_PROFILE",
+       "prompt": "¿Qué afición tiene Mateo según el primer párrafo? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Le gusta pintar cuadros del mercado"
+        },
+        {
+         "id": "b",
+         "text": "Le encanta cocinar para su familia"
+        },
+        {
+         "id": "c",
+         "text": "Colecciona autobuses antiguos"
+        },
+        {
+         "id": "d",
+         "text": "Trabaja vendiendo fruta los domingos"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_MATEO_PROFILE",
+       "prompt": "¿Cuántos años tiene Mateo? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Ocho años"
+        },
+        {
+         "id": "b",
+         "text": "Nueve años"
+        },
+        {
+         "id": "c",
+         "text": "Quince años"
+        },
+        {
+         "id": "d",
+         "text": "Dieciocho años"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Por qué van temprano al mercado Mateo y su abuela? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Porque el autobús deja de funcionar al mediodía"
+        },
+        {
+         "id": "b",
+         "text": "Para comprar ingredientes frescos antes de que haya mucha gente"
+        },
+        {
+         "id": "c",
+         "text": "Porque Mateo tiene clases de cocina a las diez"
+        },
+        {
+         "id": "d",
+         "text": "Para ayudar a abrir las puertas del mercado a las ocho"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q006",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_DON_PEDRO",
+       "prompt": "¿Qué fruta les regala siempre el vendedor don Pedro? Completa con UNA palabra: (1p)\nSiempre les regala un _________________ dulce.",
+       "points": 1,
+       "acceptedAnswers": [
+        "mango"
+       ]
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_DON_PEDRO",
+       "prompt": "¿Para qué compran aguacates, tomates verdes y chiles en el puesto de don Pedro? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Para hacer una ensalada de frutas"
+        },
+        {
+         "id": "b",
+         "text": "Para preparar una salsa"
+        },
+        {
+         "id": "c",
+         "text": "Para rellenar el pan dulce"
+        },
+        {
+         "id": "d",
+         "text": "Para llevárselos a los vecinos"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q008",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_BAKERY",
+       "prompt": "¿Qué compran o visitan después del puesto de verduras? Completa con UNA palabra: (1p)\nPasan por la _________________ del mercado.",
+       "points": 1,
+       "acceptedAnswers": [
+        "panadería",
+        "panaderia"
+       ]
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_BAKERY",
+       "prompt": "¿A qué huele el pan recién horneado en el mercado? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "A chocolate y café recién hecho"
+        },
+        {
+         "id": "b",
+         "text": "A vainilla y canela"
+        },
+        {
+         "id": "c",
+         "text": "A naranja y limón"
+        },
+        {
+         "id": "d",
+         "text": "A queso y mantequilla"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_MARKET_VS_SUPER",
+       "prompt": "¿Por qué prefiere la abuela Elena el mercado tradicional en lugar del supermercado? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Porque el mercado tradicional está mucho más cerca de su casa"
+        },
+        {
+         "id": "b",
+         "text": "Porque los productos vienen del campo y puede hablar con los vendedores"
+        },
+        {
+         "id": "c",
+         "text": "Porque en el supermercado no aceptan dinero en efectivo"
+        },
+        {
+         "id": "d",
+         "text": "Porque en el supermercado nunca venden pan ni tomates"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_MARKET_VS_SUPER",
+       "prompt": "¿Qué ventaja tiene el supermercado moderno según el texto, a pesar de que la abuela no lo prefiere? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Abre más temprano por la mañana"
+        },
+        {
+         "id": "b",
+         "text": "Está situado más cerca de su casa"
+        },
+        {
+         "id": "c",
+         "text": "Regala fruta a todos los clientes"
+        },
+        {
+         "id": "d",
+         "text": "Tiene música en vivo los sábados"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_LUNCH_RESTAURANT",
+       "prompt": "¿Qué hacen Mateo y su abuela al mediodía antes de regresar a casa? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Van al cine cerca de Coyoacán"
+        },
+        {
+         "id": "b",
+         "text": "Comen quesadillas y toman jugo en un pequeño restaurante del mercado"
+        },
+        {
+         "id": "c",
+         "text": "Visitan el supermercado para comprar bebidas"
+        },
+        {
+         "id": "d",
+         "text": "Toman un taxi porque llevan demasiadas bolsas"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_LUNCH_RESTAURANT",
+       "prompt": "¿De qué fruta es el jugo natural que beben durante el almuerzo? Completa con UNA palabra: (1p)\nBeben jugo natural de _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "naranja"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_AFTERNOON_MEANING",
+       "prompt": "¿Qué hacen Mateo y su abuela por la tarde cuando ya están en casa? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Duermen la siesta después de comer"
+        },
+        {
+         "id": "b",
+         "text": "Cocinan juntos mientras escuchan música mexicana"
+        },
+        {
+         "id": "c",
+         "text": "Escriben un libro de recetas en internet"
+        },
+        {
+         "id": "d",
+         "text": "Limpian el jardín y dan de comer a las mascotas"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_AFTERNOON_MEANING",
+       "prompt": "¿Qué significado especial tiene para Mateo acompañar a su abuela los sábados? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Le permite ganar dinero ayudando a llevar las bolsas"
+        },
+        {
+         "id": "b",
+         "text": "Es una oportunidad para aprender las recetas tradicionales de su familia"
+        },
+        {
+         "id": "c",
+         "text": "Es el único momento de la semana en que sale de casa"
+        },
+        {
+         "id": "d",
+         "text": "Le ayuda a practicar para su examen del colegio"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Cuál es el tema central de toda la historia de Mateo y su abuela? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Los problemas del transporte público en Ciudad de México"
+        },
+        {
+         "id": "b",
+         "text": "Una tradición familiar de sábado que une la gastronomía, el mercado local y las generaciones"
+        },
+        {
+         "id": "c",
+         "text": "Las diferencias económicas entre México y Europa"
+        },
+        {
+         "id": "d",
+         "text": "Cómo abrir una panadería tradicional en Coyoacán"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testId": "P003",
+   "title": "Una excursión a los Pirineos",
+   "blocks": [
+    {
+     "textId": "T007",
+     "blockId": "Block_1",
+     "title": "Una excursión a los Pirineos",
+     "instructions": "Lee el texto sobre el viaje escolar y contesta a las preguntas:",
+     "textType": "Reseberättelse / Dagbok",
+     "sourceCitation": "",
+     "content": "El viernes pasado, mi clase del instituto hizo una excursión a los Pirineos, en el norte de España. Salimos de Zaragoza en tren a las siete de la mañana. El viaje duró dos horas y durante el trayecto jugamos a las cartas y miramos el paisaje por la ventana.\n\nCuando llegamos al pueblo de Jaca, hacía bastante frío pero brillaba el sol. Nuestro profesor de biología, el señor Ruiz, nos llevó a caminar por un sendero cerca de las montañas. Llevábamos botas de montaña y mochilas con bocadillos y agua.\n\nDurante la caminata vimos águilas en el cielo y cruzamos un puente de madera sobre un río de agua muy limpia. Mi amiga Elena sacó más de cincuenta fotos con su cámara nueva porque quiere participar en el concurso de fotografía escolar.\n\nA las dos de la tarde hicimos una pausa para almorzar al aire libre y descansar un rato en la hierba.\n\nAntes de volver a la estación de tren, visitamos una pequeña fábrica de chocolate artesanal en el centro del pueblo. Yo compré una caja de bombones con almendras para mis padres. Volvimos a Zaragoza cansados, pero fue el mejor día del trimestre.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_TRAIN_TRIP",
+       "prompt": "¿En qué medio de transporte viajaron los estudiantes desde Zaragoza? Completa con UNA palabra: (1p)\nViajaron en _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "tren"
+       ]
+      },
+      {
+       "id": "Q002",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_TRAIN_TRIP",
+       "prompt": "¿Cuántas horas duró el viaje desde Zaragoza hasta los Pirineos? Escribe el número con cifras: (1p)\nEl viaje duró ___ horas.",
+       "points": 1,
+       "acceptedAnswers": [
+        "2"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_MORNING_START",
+       "prompt": "¿A qué hora salió el tren por la mañana? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "A las dos de la mañana"
+        },
+        {
+         "id": "b",
+         "text": "A las cinco de la mañana"
+        },
+        {
+         "id": "c",
+         "text": "A las siete de la mañana"
+        },
+        {
+         "id": "d",
+         "text": "A las nueve de la mañana"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_MORNING_START",
+       "prompt": "¿A qué hora llegaron aproximadamente al pueblo si salieron a las siete y el viaje duró dos horas? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "A las ocho de la mañana"
+        },
+        {
+         "id": "b",
+         "text": "A las nueve de la mañana"
+        },
+        {
+         "id": "c",
+         "text": "A las once de la mañana"
+        },
+        {
+         "id": "d",
+         "text": "Al mediodía"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Qué hicieron los alumnos mientras estaban dentro del tren? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Durmieron durante todo el camino"
+        },
+        {
+         "id": "b",
+         "text": "Estudiaron para un examen de biología"
+        },
+        {
+         "id": "c",
+         "text": "Jugaron a las cartas y miraron el paisaje"
+        },
+        {
+         "id": "d",
+         "text": "Comieron chocolate y vieron una película"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_WEATHER_JACA",
+       "prompt": "¿Qué tiempo hacía cuando llegaron al pueblo de Jaca? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Llovía mucho y hacía viento"
+        },
+        {
+         "id": "b",
+         "text": "Hacía bastante frío, pero brillaba el sol"
+        },
+        {
+         "id": "c",
+         "text": "Hacía muchísimo calor y humedad"
+        },
+        {
+         "id": "d",
+         "text": "Estaba nevando fuertemente"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_WEATHER_JACA",
+       "prompt": "¿Qué asignatura enseña el profesor Ruiz? Completa con UNA palabra: (1p)\nEl señor Ruiz es profesor de _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "biología",
+        "biologia"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_HIKE_NATURE",
+       "prompt": "¿Qué llevaban los estudiantes en sus mochilas durante la caminata? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Tiendas de campaña y sacos de dormir"
+        },
+        {
+         "id": "b",
+         "text": "Libros de historia y cuadernos"
+        },
+        {
+         "id": "c",
+         "text": "Bocadillos y agua"
+        },
+        {
+         "id": "d",
+         "text": "Paraguas y abrigos de invierno"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q009",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_HIKE_NATURE",
+       "prompt": "¿De qué material era el puente que cruzaron sobre el río? Completa con UNA palabra: (1p)\nCruzaron un puente de _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "madera"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_ELENA_PHOTOS",
+       "prompt": "¿Por qué sacó tantas fotografías Elena durante la excursión? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Porque trabaja para un periódico de Zaragoza"
+        },
+        {
+         "id": "b",
+         "text": "Porque quiere participar en el concurso de fotografía de la escuela"
+        },
+        {
+         "id": "c",
+         "text": "Porque el profesor de biología se lo pidió como tarea obligatoria"
+        },
+        {
+         "id": "d",
+         "text": "Porque quería regalarle un álbum de fotos a sus padres"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_ELENA_PHOTOS",
+       "prompt": "¿Qué animales observaron en el cielo mientras caminaban cerca de las montañas? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Palomas y gaviotas"
+        },
+        {
+         "id": "b",
+         "text": "Águilas"
+        },
+        {
+         "id": "c",
+         "text": "Murciélagos"
+        },
+        {
+         "id": "d",
+         "text": "Loros tropicales"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Dónde almorzaron los estudiantes a las dos de la tarde? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En la cafetería de la estación de tren"
+        },
+        {
+         "id": "b",
+         "text": "Al aire libre, descansando en la hierba"
+        },
+        {
+         "id": "c",
+         "text": "En un restaurante elegante del centro de Jaca"
+        },
+        {
+         "id": "d",
+         "text": "Dentro de la fábrica de chocolate"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_CHOCOLATE_VISIT",
+       "prompt": "¿Qué lugar visitaron en el centro del pueblo antes de regresar a la estación? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Un museo de historia antigua"
+        },
+        {
+         "id": "b",
+         "text": "Una pequeña fábrica de chocolate artesanal"
+        },
+        {
+         "id": "c",
+         "text": "Una tienda de botas de montaña"
+        },
+        {
+         "id": "d",
+         "text": "El ayuntamiento de Jaca"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q014",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_CHOCOLATE_VISIT",
+       "prompt": "¿Para quiénes compró el narrador una caja de bombones con almendras? Completa con UNA palabra: (1p)\nCompró los bombones para sus _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "padres",
+        "papás",
+        "papas"
+       ]
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FINAL_IMPRESSION",
+       "prompt": "¿Cómo se sentían los estudiantes cuando regresaron a Zaragoza? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Estaban decepcionados por el mal tiempo"
+        },
+        {
+         "id": "b",
+         "text": "Estaban cansados, pero muy contentos con la excursión"
+        },
+        {
+         "id": "c",
+         "text": "Estaban enfadados porque perdieron el último tren"
+        },
+        {
+         "id": "d",
+         "text": "Tenían mucha hambre porque no pudieron almorzar"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_FINAL_IMPRESSION",
+       "prompt": "¿Qué opinión general tiene el autor sobre la excursión del viernes? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Que el viaje en tren fue demasiado largo y aburrido"
+        },
+        {
+         "id": "b",
+         "text": "Que fue el mejor día de todo el trimestre escolar"
+        },
+        {
+         "id": "c",
+         "text": "Que prefiere quedarse en el instituto antes que caminar por el campo"
+        },
+        {
+         "id": "d",
+         "text": "Que Jaca está demasiado lejos para ir en un solo día"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    },
+    {
+     "textId": "T008",
+     "blockId": "Block_2",
+     "title": "Tablón de anuncios: Centro juvenil “Sol y Arte”",
+     "instructions": "Lee los tres anuncios del centro juvenil y contesta a las preguntas:",
+     "textType": "Meddelanden / Annonser (3 korta texter)",
+     "sourceCitation": "",
+     "content": "ANUNCIO 1 — Taller de teatro en español (Martes y jueves)\n¿Te gusta actuar y perder el miedo a hablar en público? El centro juvenil “Sol y Arte” organiza un curso de teatro para jóvenes de 13 a 17 años. Las clases empiezan el 10 de octubre a las cinco de la tarde en la sala principal. El curso es totalmente gratis, pero solo hay quince plazas disponibles.\n\nANUNCIO 2 — Intercambio de libros y cómics (Sábado 14 de octubre)\nEste sábado abrimos nuestra biblioteca desde las diez de la mañana hasta las dos de la tarde para la feria anual de lectura. Puedes traer novelas o cómics que ya has leído y cambiarlos por otros libros sin pagar nada.\n\nAdemás, a las doce del mediodía, la escritora madrileña Laura Montes visitará el centro para hablar sobre su nueva novela de misterio y firmar ejemplares.\n\nANUNCIO 3 — Se busca ayudante para la cafetería del centro\nBuscamos a un estudiante responsable mayor de 16 años para ayudar en nuestra cafetería los viernes por la tarde (de 16:00 a 19:00). El trabajo consiste en preparar batidos de fruta, servir bocadillos y limpiar las mesas.\n\nOfrecemos un pago de 8 euros por hora y merienda incluida. Si te interesa, envía un mensaje a info@solyarte.es antes del miércoles.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_THEATER_DETAILS",
+       "prompt": "¿De qué es el taller que se anuncia en el primer texto? Completa con UNA palabra: (1p)\nEs un taller de _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "teatro"
+       ]
+      },
+      {
+       "id": "Q002",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_THEATER_DETAILS",
+       "prompt": "¿Para quiénes está pensado especialmente el curso del primer anuncio? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Para niños menores de diez años"
+        },
+        {
+         "id": "b",
+         "text": "Para jóvenes de 13 a 17 años que quieren actuar y hablar en público"
+        },
+        {
+         "id": "c",
+         "text": "Para actores profesionales que buscan trabajo en Madrid"
+        },
+        {
+         "id": "d",
+         "text": "Para profesores de literatura española"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q003",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "B_THEATER_COST_SPOTS",
+       "prompt": "¿Cuántas plazas hay disponibles como máximo en el taller de teatro? Escribe el número con cifras: (1p)\nSolo hay ___ plazas.",
+       "points": 1,
+       "acceptedAnswers": [
+        "15"
+       ]
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_THEATER_COST_SPOTS",
+       "prompt": "¿Cuánto cuesta participar en las clases de teatro del centro juvenil? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Cuesta diez euros al mes"
+        },
+        {
+         "id": "b",
+         "text": "Cuesta quince euros por trimestre"
+        },
+        {
+         "id": "c",
+         "text": "Es totalmente gratuito"
+        },
+        {
+         "id": "d",
+         "text": "Cuesta cinco euros por cada clase"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Qué días de la semana se realizan las clases de teatro? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Los lunes y miércoles"
+        },
+        {
+         "id": "b",
+         "text": "Los martes y jueves"
+        },
+        {
+         "id": "c",
+         "text": "Los viernes por la tarde"
+        },
+        {
+         "id": "d",
+         "text": "Solo los sábados por la mañana"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q006",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_BOOK_SWAP",
+       "prompt": "¿En qué lugar del centro juvenil se organiza la feria de lectura el sábado? Completa con UNA palabra: (1p)\nSe organiza en la _________________ del centro.",
+       "points": 1,
+       "acceptedAnswers": [
+        "biblioteca"
+       ]
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_BOOK_SWAP",
+       "prompt": "¿Cómo funciona el intercambio de libros del sábado 14 de octubre? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hay que comprar entradas por internet antes de ir"
+        },
+        {
+         "id": "b",
+         "text": "Traes novelas o cómics ya leídos y los cambias por otros gratis"
+        },
+        {
+         "id": "c",
+         "text": "Solo se pueden prestar libros durante una semana"
+        },
+        {
+         "id": "d",
+         "text": "El centro vende libros nuevos a mitad de precio"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q008",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_AUTHOR_VISIT",
+       "prompt": "¿De qué género literario es la nueva novela de la escritora Laura Montes? Completa con UNA palabra: (1p)\nEs una novela de _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "misterio"
+       ]
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_AUTHOR_VISIT",
+       "prompt": "¿Qué hará la autora Laura Montes durante su visita al centro juvenil? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Dará una clase de teatro en la sala principal"
+        },
+        {
+         "id": "b",
+         "text": "Hablará sobre su nuevo libro y firmará ejemplares"
+        },
+        {
+         "id": "c",
+         "text": "Venderá cómics antiguos de su colección personal"
+        },
+        {
+         "id": "d",
+         "text": "Trabajará en la cafetería preparando batidos"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_LIBRARY_HOURS",
+       "prompt": "¿A qué hora empieza la charla de la escritora invitada el sábado? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "A las diez de la mañana"
+        },
+        {
+         "id": "b",
+         "text": "A las doce del mediodía"
+        },
+        {
+         "id": "c",
+         "text": "A las dos de la tarde"
+        },
+        {
+         "id": "d",
+         "text": "A las cinco de la tarde"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_LIBRARY_HOURS",
+       "prompt": "¿Durante cuántas horas estará abierta la biblioteca para la feria del sábado? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Durante dos horas (de 10:00 a 12:00)"
+        },
+        {
+         "id": "b",
+         "text": "Durante cuatro horas (de 10:00 a 14:00)"
+        },
+        {
+         "id": "c",
+         "text": "Durante toda la tarde hasta las 19:00"
+        },
+        {
+         "id": "d",
+         "text": "Solo durante una hora al mediodía"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_CAFE_JOB",
+       "prompt": "¿Qué requisito de edad debe cumplir el estudiante que quiera trabajar en la cafetería? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Tener entre 13 y 15 años"
+        },
+        {
+         "id": "b",
+         "text": "Ser mayor de 16 años"
+        },
+        {
+         "id": "c",
+         "text": "Tener más de 21 años"
+        },
+        {
+         "id": "d",
+         "text": "No hay ningún límite de edad"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_CAFE_JOB",
+       "prompt": "¿Cuáles son las tareas del ayudante en la cafetería los viernes? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hacer la compra en el mercado y cocinar platos calientes"
+        },
+        {
+         "id": "b",
+         "text": "Preparar batidos de fruta, servir bocadillos y limpiar las mesas"
+        },
+        {
+         "id": "c",
+         "text": "Organizar los libros de la biblioteca y atender el teléfono"
+        },
+        {
+         "id": "d",
+         "text": "Vender entradas para las obras de teatro de los jueves"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q014",
+       "type": "number_answer",
+       "part": "end",
+       "exclusionGroup": "G_CAFE_PAY_APPLY",
+       "prompt": "¿Cuántos euros por hora ofrecen pagar en la cafetería? Escribe el número con cifras: (1p)\nOfrecen ___ euros por hora.",
+       "points": 1,
+       "acceptedAnswers": [
+        "8"
+       ]
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_CAFE_PAY_APPLY",
+       "prompt": "Además del dinero por hora, ¿qué otra ventaja incluye el puesto en la cafetería? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Un curso de teatro privado"
+        },
+        {
+         "id": "b",
+         "text": "La merienda incluida durante el turno"
+        },
+        {
+         "id": "c",
+         "text": "Billetes de autobús gratis para todo el mes"
+        },
+        {
+         "id": "d",
+         "text": "Tres novelas firmadas por Laura Montes"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Qué tienen en común los tres anuncios publicados por “Sol y Arte”? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Todos ofrecen empleos pagados para el fin de semana"
+        },
+        {
+         "id": "b",
+         "text": "Todos presentan actividades u oportunidades dirigidas a los jóvenes en el mismo centro"
+        },
+        {
+         "id": "c",
+         "text": "Todos requieren pagar una inscripción antes del miércoles"
+        },
+        {
+         "id": "d",
+         "text": "Todos tienen lugar durante las vacaciones de verano"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    },
+    {
+     "textId": "T009",
+     "blockId": "Block_3",
+     "title": "Las tortugas marinas de Costa Rica",
+     "instructions": "Lee el artículo sobre la naturaleza en Costa Rica y contesta a las preguntas:",
+     "textType": "Faktatext / Naturartikel",
+     "sourceCitation": "",
+     "content": "Costa Rica es un país pequeño de América Central, pero tiene una de las mayores biodiversidades del planeta. Cerca del 25 por ciento de su territorio está formado por parques nacionales y reservas naturales protegidas. Cada año, miles de turistas y científicos viajan allí para conocer sus bosques tropicales y sus playas.\n\nUno de los animales más famosos de la costa del Caribe es la tortuga verde. Entre los meses de julio y octubre, estas grandes tortugas marinas salen del mar por la noche para poner sus huevos en la arena de la playa de Tortuguero.\n\nComo los huevos están en peligro por culpa de otros animales y de la basura en las playas, muchos jóvenes voluntarios trabajan durante la noche con linternas rojas especiales que no molestan a las tortugas. Su misión es vigilar los nidos y limpiar la costa.\n\nCuando las pequeñas tortugas nacen unas semanas después, caminan rápidamente hacia las olas del océano. Es un momento mágico pero difícil, porque solo unas pocas logran llegar al agua con éxito.\n\nGracias al esfuerzo de los habitantes locales y de los programas de protección ambiental, el número de tortugas verdes en Costa Rica ha aumentado en los últimos años.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_COSTA_RICA_GEO",
+       "prompt": "¿Qué porcentaje aproximado del territorio de Costa Rica son parques y reservas protegidas? Escribe el número con cifras: (1p)\nCerca del ___ por ciento.",
+       "points": 1,
+       "acceptedAnswers": [
+        "25"
+       ]
+      },
+      {
+       "id": "Q002",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_COSTA_RICA_GEO",
+       "prompt": "¿Por qué destaca Costa Rica en el mundo a pesar de ser un país pequeño? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Por tener las ciudades más grandes de América Central"
+        },
+        {
+         "id": "b",
+         "text": "Por poseer una enorme biodiversidad y amplias zonas naturales protegidas"
+        },
+        {
+         "id": "c",
+         "text": "Por ser el único país sin playas en el Caribe"
+        },
+        {
+         "id": "d",
+         "text": "Por tener un clima frío durante todo el año"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q003",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_VISITORS",
+       "prompt": "Además de los turistas, ¿qué profesionales viajan cada año a Costa Rica para estudiar su naturaleza? Completa con UNA palabra del texto: (1p)\nViajan miles de turistas y _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "científicos",
+        "cientificos"
+       ]
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_VISITORS",
+       "prompt": "¿Qué dos entornos naturales atraen principalmente a los visitantes según el primer párrafo? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Los desiertos secos y las montañas nevadas"
+        },
+        {
+         "id": "b",
+         "text": "Los bosques tropicales y las playas"
+        },
+        {
+         "id": "c",
+         "text": "Los grandes lagos helados y las cuevas"
+        },
+        {
+         "id": "d",
+         "text": "Las pampas agrícolas y los ríos urbanos"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "¿En qué región del continente americano se encuentra situada Costa Rica? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En el extremo sur de Sudamérica"
+        },
+        {
+         "id": "b",
+         "text": "En América del Norte, junto a Canadá"
+        },
+        {
+         "id": "c",
+         "text": "En América Central"
+        },
+        {
+         "id": "d",
+         "text": "En una isla frente a Europa"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_TURTLE_NESTING",
+       "prompt": "¿En qué momento del día salen las tortugas verdes del mar para poner sus huevos? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Al amanecer, cuando sale el sol"
+        },
+        {
+         "id": "b",
+         "text": "Al mediodía, cuando la arena está más caliente"
+        },
+        {
+         "id": "c",
+         "text": "Por la noche"
+        },
+        {
+         "id": "d",
+         "text": "Durante las tormentas de la tarde"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_TURTLE_NESTING",
+       "prompt": "¿Dónde depositan exactamente sus huevos las tortugas marinas de Tortuguero? Completa con UNA palabra: (1p)\nPonen sus huevos en la _________________ de la playa.",
+       "points": 1,
+       "acceptedAnswers": [
+        "arena"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_THREATS",
+       "prompt": "Según el texto, ¿qué dos factores ponen en peligro los huevos de las tortugas en la playa? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "El frío extremo y la falta de lluvia"
+        },
+        {
+         "id": "b",
+         "text": "Otros animales y la basura acumulada en las playas"
+        },
+        {
+         "id": "c",
+         "text": "Los barcos pesqueros y las olas gigantes"
+        },
+        {
+         "id": "d",
+         "text": "Los científicos y las linternas rojas"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_THREATS",
+       "prompt": "¿En qué época del año llegan las tortugas verdes a la costa del Caribe para anidar? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Entre enero y marzo"
+        },
+        {
+         "id": "b",
+         "text": "Entre abril y junio"
+        },
+        {
+         "id": "c",
+         "text": "Entre julio y octubre"
+        },
+        {
+         "id": "d",
+         "text": "Solamente en el mes de diciembre"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q010",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_VOLUNTEERS",
+       "prompt": "¿De qué color es la luz de las linternas especiales que usan los voluntarios? Completa con UNA palabra: (1p)\nUsan linternas de color _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "rojo",
+        "rojas"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_VOLUNTEERS",
+       "prompt": "¿Por qué utilizan los voluntarios ese tipo especial de linternas por la noche? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Porque consumen menos batería que las linternas normales"
+        },
+        {
+         "id": "b",
+         "text": "Para no molestar ni asustar a las tortugas marinas"
+        },
+        {
+         "id": "c",
+         "text": "Para que los turistas puedan sacar mejores fotografías"
+        },
+        {
+         "id": "d",
+         "text": "Para calentar los huevos dentro de la arena"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_HATCHLINGS",
+       "prompt": "¿Qué hacen las pequeñas tortugas inmediatamente después de nacer? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Se quedan varios meses escondidas bajo las palmeras"
+        },
+        {
+         "id": "b",
+         "text": "Caminan rápidamente hacia las olas del océano"
+        },
+        {
+         "id": "c",
+         "text": "Buscan comida en los bosques tropicales"
+        },
+        {
+         "id": "d",
+         "text": "Esperan a que sus madres regresen a buscarlas"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_HATCHLINGS",
+       "prompt": "¿Por qué dice el autor que el camino de las crías recién nacidas hacia el mar es difícil? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Porque nacen en invierno cuando el agua está helada"
+        },
+        {
+         "id": "b",
+         "text": "Porque solo unas pocas logran llegar al agua con éxito"
+        },
+        {
+         "id": "c",
+         "text": "Porque no saben nadar cuando tocan las olas"
+        },
+        {
+         "id": "d",
+         "text": "Porque los turistas les bloquean el paso en la arena"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_CONSERVATION_RESULT",
+       "prompt": "¿Qué resultado positivo han tenido los programas de protección ambiental en los últimos años? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Las tortugas ahora ponen huevos durante todo el año"
+        },
+        {
+         "id": "b",
+         "text": "La cantidad de tortugas verdes en Costa Rica ha aumentado"
+        },
+        {
+         "id": "c",
+         "text": "Ya no hace falta limpiar las playas en verano"
+        },
+        {
+         "id": "d",
+         "text": "Todas las crías que nacen sobreviven sin ningún peligro"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "G_CONSERVATION_RESULT",
+       "prompt": "Completa la frase final con UNA palabra del texto: (1p)\nEl número de tortugas ha aumentado gracias al esfuerzo de los programas de protección y de los habitantes _________________.",
+       "points": 1,
+       "acceptedAnswers": [
+        "locales"
+       ]
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "¿Cuál es el mensaje principal de todo el artículo sobre Costa Rica? (1p)",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Explicar cómo el cuidado ambiental y el voluntariado ayudan a proteger a las tortugas marinas"
+        },
+        {
+         "id": "b",
+         "text": "Recomendar los hoteles más baratos de la playa de Tortuguero"
+        },
+        {
+         "id": "c",
+         "text": "Criticar a los científicos que visitan los parques nacionales"
+        },
+        {
+         "id": "d",
+         "text": "Describir todas las especies de aves que viven en América Central"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sourceFile": "Pluggix_Spanish_Year9_Reading_P001-P003.xlsx"
+}

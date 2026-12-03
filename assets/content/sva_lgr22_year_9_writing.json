@@ -1,0 +1,327 @@
+{
+ "subject": "sva",
+ "level": "lgr22_year_9",
+ "skill": "writing",
+ "schemaVersion": "v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "Vad fastnar på bilden?",
+   "taskType": "column",
+   "instruction": {
+    "title": "Vad fastnar på bilden?",
+    "content": "Uppgift\nEn bild kan fånga ett ögonblick. Den som var där kan ändå minnas något helt annat. Skriv en krönika för en ungdomssajt om ett sådant tillfälle. Låt läsaren få syn på en detalj i bilden och förstå vad som hände runt omkring. Vad får skillnaden dig att fundera på?\n\nInstruktioner\n• Du kan använda rubriken ovan eller välja en egen.\n• Du får gärna hitta på både bilden och händelsen – du behöver inte bifoga något foto eller skriva om något privat.\n• Du väljer själv miljö, ton och slutsats – krönikan kan sluta roligt, obekvämt, varmt eller mer öppet.\n• Rekommenderat omfång: 300–450 ord."
+   },
+   "materials": [],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta din krönika.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Vilken detalj i ditt foto hjälper läsaren att se ögonblicket framför sig?"
+     },
+     {
+      "id": "C002",
+      "label": "Vad får läsaren veta av dig som den aldrig hade kunnat se bara genom att titta på bilden?"
+     },
+     {
+      "id": "C003",
+      "label": "Läs de ställen där du växlar mellan bilden och det du berättar om händelsen. Förstår läsaren när det händer?"
+     },
+     {
+      "id": "C004",
+      "label": "Läs den mening där du börjar fundera över bilden. Förstår läsaren vad i händelsen som fick dig att tänka just så?"
+     },
+     {
+      "id": "C005",
+      "label": "Titta på din ton och ditt språk. Passar berättarrösten en krönika på en ungdomssajt så att någon i din egen ålder vill läsa vidare?"
+     },
+     {
+      "id": "C006",
+      "label": "Granska din avslutning. Avrundar du krönikan på ett sätt som passar din berättelse – oavsett om slutet är roligt, obekvämt, varmt eller mer öppet?"
+     },
+     {
+      "id": "C007",
+      "label": "Läs texten högt för dig själv. Flyter meningarna bra, och hänger styckena ihop med tydliga övergångar?"
+     },
+     {
+      "id": "C008",
+      "label": "Kontrollera rubrik och omfång. Väcker rubriken nyfikenhet på just din krönika, och ligger texten runt 300–450 ord?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterad exempelkrönika: En droppe glass på handleden",
+    "content": "En droppe glass på handleden\n\nPå bilden ser det ut som om Samir och jag har haft världens bästa lördag. Vi sitter bredvid varandra på en låg stenmur vid hamnen, kisar mot solen och ler rakt in i kameran med varsin glasstrut i handen. På Samirs handled syns ett vitt spår av vaniljglass. Den som bara skrollar förbi fotot ser två vänner som inte har ett enda bekymmer i världen.\n\nDet bilden inte berättar är vad som hände tio minuter innan kameran klickade. Då stod vi vid busshållplatsen och såg bakljusen på vår buss försvinna runt hörnet. Vi hade bråkat om vilken genväg som var snabbast, valt fel och missat direktbussen hem. Nästa buss gick först om femtio minuter. Båda var trötta i benen, lite sura på varandra och hade mest lust att bara sitta tysta tills vi kom hem.\n\nFör att få tiden att gå köpte vi ändå varsin glass i kiosken och satte oss på stenmuren. Precis då kom Samirs äldre kusin gående förbi med några kompisar. Hon stannade till, log och höjde mobilen för att ta en snabb bild. Av ren vana sträckte både Samir och jag på ryggen och klistrade på våra vanliga kameraleenden. Men i samma sekund som hon skulle trycka av gled en rejäl droppe vaniljglass ner över Samirs hand och vidare längs handleden. Samir ryckte till och höll struten så långt ifrån sig han kunde. Jag började skratta. När han såg min min började han också. Då tog hans kusin bilden.\n\nResten av väntetiden blev faktiskt den bästa delen av eftermiddagen. När bussen till slut kom fick vi skynda oss upp från muren. Vi hade suttit och pratat och nästan missat den också.\n\nNär jag ser fotot i mobilen nu tänker jag på hur nära det var att kusinen tog det en sekund tidigare. Hade hon hunnit trycka av då hade jag sett två lika breda leenden och kommit ihåg hur vi tog i för att se glada ut. Nu ser jag den vita randen på Samirs handled och minns hur svårt det var att hålla struten stilla när vi väl hade börjat skratta. Vem hade kunnat gissa att jag var så sur på honom tio minuter tidigare?",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "På bilden ser det ut som om Samir och jag har haft världens bästa lördag.",
+      "label": "Börjar direkt i vad fotot verkar visa",
+      "explanation": "Med formuleringen ”ser det ut som om” anar läsaren redan i första meningen att bilden inte berättar hela sanningen."
+     },
+     {
+      "id": "A002",
+      "anchor": "På Samirs handled syns ett vitt spår av vaniljglass.",
+      "label": "Skarp detalj som syns i själva fotot",
+      "explanation": "En konkret, synlig detalj gör bilden lätt att se framför sig – och planterar en ledtråd som får ny betydelse längre fram i krönikan."
+     },
+     {
+      "id": "A003",
+      "anchor": "Det bilden inte berättar är vad som hände tio minuter innan kameran klickade.",
+      "label": "Tydlig övergång till det som ligger utanför bilden",
+      "explanation": "Tidsangivelsen ”tio minuter innan” hjälper läsaren att följa med från fotot till det berättaren minns av busshållplatsen."
+     },
+     {
+      "id": "A004",
+      "anchor": "Vi hade bråkat om vilken genväg som var snabbast, valt fel och missat direktbussen hem.",
+      "label": "Kort och tydlig bakgrund",
+      "explanation": "På en enda mening får läsaren veta varför stämningen var dålig, utan att texten fastnar i för många onödiga detaljer."
+     },
+     {
+      "id": "A005",
+      "anchor": "Av ren vana sträckte både Samir och jag på ryggen och klistrade på våra vanliga kameraleenden.",
+      "label": "Visar skillnaden mellan känsla och posering",
+      "explanation": "Orden ”klistrade på” berättar hur det kändes att le på beställning. Lite senare får läsaren veta vad som fick vännerna att skratta."
+     },
+     {
+      "id": "A006",
+      "anchor": "Samir ryckte till och höll struten så långt ifrån sig han kunde. Jag började skratta. När han såg min min började han också.",
+      "label": "Låter detaljen driva vändningen",
+      "explanation": "Här knyts glassdroppen ihop med händelsen: det som såg ut som ett perfekt sommarfoto fångade i själva verket ögonblicket då irritationen släppte."
+     },
+     {
+      "id": "A007",
+      "anchor": "När jag ser fotot i mobilen nu tänker jag på hur nära det var att kusinen tog det en sekund tidigare.",
+      "label": "Steget från berättelse till egen reflektion",
+      "explanation": "Skribenten lämnar händelsen på stenmuren och lyfter fram en egen tanke som växer direkt ur just det här fotot."
+     },
+     {
+      "id": "A008",
+      "anchor": "Nu ser jag den vita randen på Samirs handled och minns hur svårt det var att hålla struten stilla när vi väl hade börjat skratta. Vem hade kunnat gissa att jag var så sur på honom tio minuter tidigare?",
+      "label": "Knyter ihop detaljen med slutsatsen",
+      "explanation": "Den vita randen känns igen från inledningen. Nu vet läsaren varför berättaren skrattar och förstår varför frågan om de där tio minuterna hör hemma i slutet."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P002",
+   "title": "Ska vi läsa den här novellen tillsammans?",
+   "taskType": "review",
+   "instruction": {
+    "title": "Ska vi läsa den här novellen tillsammans?",
+    "content": "Uppgift\nLäs novellen i Material A. Skriv sedan en recension för skolans läsklubb. Läsarna har ännu inte läst novellen. Ge dem en kort bild av vad den handlar om. Välj något i berättelsen som påverkade din läsning och visa med ett konkret exempel hur det fungerade för dig. Tycker du att läsklubben ska välja novellen? Motivera ditt råd.\n\nInstruktioner\n• Du kan använda rubriken ovan eller välja en egen rubrik.\n• Du bestämmer själv hur mycket av handlingen läsarna behöver känna till.\n• Du kan hänvisa till en scen med egna ord eller använda ett kort citat.\n• Ditt omdöme får vara positivt, kritiskt eller blandat – det viktigaste är att du motiverar ditt råd till läsklubben.\n• Rekommenderat omfång: 250–400 ord."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: En stol för lite (Originalnovell av Pluggix)",
+     "content": "En stol för lite\n\nMatsalen brusade som vanligt på tisdagar. Mina satt vid ett fyrabord nära fönstret tillsammans med Klara, Tove och Elias. På den femte stolen, som någon hade ställt på kortsidan mot väggen, låg Minas svarta ryggsäck.\n\nDå kom Oskar gående med sin bricka. Han hade börjat i klassen för tre veckor sedan och kände fortfarande nästan ingen. Han stannade någon meter från bordet, tittade snabbt runt på de fulla raderna och sedan på den svarta ryggsäcken.\n\n– Tjena, sade Elias utan att lyfta blicken från sin tallrik.\n\n– Hej, svarade Oskar.\n\nMina kände hur knäna spändes under bordet. Hon lade handen på axelremmen för att lyfta ner väskan på golvet, men precis då skrattade Klara högt åt något på Toves mobil och lutade sig fram över bordet.\n\n– Alltså, kolla bara på den här, sade Klara och sköt skärmen mot Mina.\n\nMina släppte axelremmen och böjde sig fram. När hon tittade upp två sekunder senare hade Oskar redan vänt sig om.\n\n– Ingen fara, jag sätter mig där borta, sade han lågt, fast ingen hade frågat.\n\nHan gick mot ett ledigt bord för två vid elementet och ställde ner brickan. Under resten av lunchen skrattade de andra vid Minas bord precis som vanligt, men Minas gaffel kändes plötsligt tung. Hon såg i ögonvrån hur Oskar åt långsamt och läste på baksidan av ett mjölkpaket.\n\nPå väg till biologin fick Mina syn på en blå penna på golvet vid skåpen. Runt pennan satt en bit gul tejp med ett O i svart tusch. Hon hade sett Oskar snurra just den pennan mellan fingrarna på matten. Hon plockade upp pennan. Oskar var redan på väg uppför trappan. Det var lättare att ropa hans namn med pennan i handen än det hade varit med handen på väskan.\n\n– Oskar, vänta! Du tappade den här.\n\nHan stannade på avsatsen, vände sig om och tog emot pennan.\n\n– Tack, sade han och stoppade den i fickan.\n\nDe stod tysta ett ögonblick medan resten av klassen trängdes förbi dem upp mot lektionen. Mina öppnade munnen för att säga något om stolen i matsalen, om att hon faktiskt hade tänkt flytta väskan.\n\n– Ses på lektionen, sade Oskar bara, nickade kort och gick vidare uppför trappan.\n\nMina stod kvar med handen på räcket tills det ringde in.",
+     "mediaRef": "",
+     "citation": "Original Pluggix Swedish short story (\"En stol för lite\") written for SVA Lgr22 Year 9 Writing P002 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta din recension.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs din inledning. Förstår en medlem i läsklubben vad novellen handlar om utan att du återberättar varje scen?"
+     },
+     {
+      "id": "C002",
+      "label": "Leta upp ett omdöme i din recension. Vilken detalj ur novellen hjälper läsaren att förstå varför du tycker så?"
+     },
+     {
+      "id": "C003",
+      "label": "Kontrollera hur du använder exemplet från Material A. Syns det tydligt vad som händer i novellen och hur just det påverkade din läsning?"
+     },
+     {
+      "id": "C004",
+      "label": "Kolla att du skiljer på vad som faktiskt står i novellen och vad som är din egen tolkning av personerna."
+     },
+     {
+      "id": "C005",
+      "label": "Granska ditt råd till läsklubben. Framgår det tydligt om du tycker att klubben ska välja novellen eller inte – och varför den passar eller inte passar att diskutera?"
+     },
+     {
+      "id": "C006",
+      "label": "Läs texten med tanke på mottagaren. Känns tonen personlig och saklig, som ett tips från en läsare till andra i samma ålder?"
+     },
+     {
+      "id": "C007",
+      "label": "Kontrollera styckeindelning och samband. Har varje stycke ett eget tydligt innehåll, och hänger de ihop med bra övergångar?"
+     },
+     {
+      "id": "C008",
+      "label": "Kolla rubrik och omfång. Väcker rubriken intresse för din recension, och ligger texten runt 250–400 ord?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterad exempelrecension: En tyst lunchscen som ger mycket att prata om",
+    "content": "En tyst lunchscen som ger mycket att prata om\n\nI novellen ”En stol för lite” hamnar vi mitt i en vanlig tisdagslunch i skolmatsalen. Huvudpersonen Mina sitter med tre kompisar vid ett fullt bord där hennes ryggsäck tar upp den sista stolen. När den nya klasskamraten Oskar kommer gående med sin bricka uppstår ett kort, spänt ögonblick som Mina fortfarande tänker på efter lunchen, när Mina hittar hans penna på väg till nästa lektion.\n\nDet som gjorde störst intryck på mig var hur novellen låter små gester bära nästan hela berättelsen. Ingen är öppet elak mot Oskar, och det gör situationen mer obekväm och intressant än om någon hade sagt något dumt rakt ut. Jag fastnade för att Mina faktiskt tar tag i remmen. Hade hon bara suttit still hade jag nog dömt henne direkt. Nu undrar jag om Oskar hann se handen på remmen där han stod med sin bricka. Just det skulle jag vilja höra de andra i läsklubben diskutera.\n\nSamma återhållsamma stil märks i slutet i trappan. När Mina kommer ikapp Oskar med den blå pennan tänker hon fortfarande på stolen. Hon har just öppnat munnen när han säger ”Ses på lektionen” och går vidare. För en läsare som vill ha tydliga svar kan det avhuggna slutet kännas lite frustrerande, eftersom vi inte får veta om Oskar är sårad eller bara vill vidare till lektionen. För mig fungerade öppenheten ändå bra, för den lämnar plats för olika tolkningar.\n\nMitt råd till läsklubben är därför att välja ”En stol för lite”. Novellen är snabb att läsa, men den ställer svåra frågor om grupptryck, tystnad och ansvar i vardagen – precis sådant som väcker ett bra samtal när vi träffas.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "En tyst lunchscen som ger mycket att prata om",
+      "label": "Rubrik som antyder både tema och omdöme",
+      "explanation": "Rubriken lockar läsklubbens medlemmar genom att peka på stämningen i novellen och visa att den väcker samtalsämnen."
+     },
+     {
+      "id": "A002",
+      "anchor": "Huvudpersonen Mina sitter med tre kompisar vid ett fullt bord där hennes ryggsäck tar upp den sista stolen.",
+      "label": "Kort presentation för en oinsatt läsare",
+      "explanation": "Skribenten ger precis så mycket av utgångsläget som behövs för att en läsare som inte har läst novellen ska hänga med, utan att återberätta allt."
+     },
+     {
+      "id": "A003",
+      "anchor": "Ingen är öppet elak mot Oskar, och det gör situationen mer obekväm och intressant än om någon hade sagt något dumt rakt ut.",
+      "label": "Förklarar varför novellens stil fungerar",
+      "explanation": "Här lyfter skribenten ett berättargrepp i novellen och förklarar konkret vad det gör med läsupplevelsen."
+     },
+     {
+      "id": "A004",
+      "anchor": "Jag fastnade för att Mina faktiskt tar tag i remmen. Hade hon bara suttit still hade jag nog dömt henne direkt.",
+      "label": "Går från en liten detalj till ett eget omdöme",
+      "explanation": "Genom att ta fasta på en enda konkret rörelse i texten visar skribenten varför Mina blir en mer sammansatt och intressant karaktär."
+     },
+     {
+      "id": "A005",
+      "anchor": "Nu undrar jag om Oskar hann se handen på remmen där han stod med sin bricka. Just det skulle jag vilja höra de andra i läsklubben diskutera.",
+      "label": "Kopplar tolkningen direkt till läsklubben",
+      "explanation": "I stället för att slå fast en enda sanning pekar skribenten ut en öppen fråga i texten och använder den som skäl för ett gemensamt boksamtal."
+     },
+     {
+      "id": "A006",
+      "anchor": "När Mina kommer ikapp Oskar med den blå pennan tänker hon fortfarande på stolen. Hon har just öppnat munnen när han säger ”Ses på lektionen” och går vidare.",
+      "label": "Kort citat invävt i egen text",
+      "explanation": "Det korta citatet ur trappscenen fungerar som ett snabbt textbelägg som visar hur fåordig avslutningen är."
+     },
+     {
+      "id": "A007",
+      "anchor": "För en läsare som vill ha tydliga svar kan det avhuggna slutet kännas lite frustrerande, eftersom vi inte får veta om Oskar är sårad eller bara vill vidare till lektionen.",
+      "label": "Visar förståelse för en annan läsupplevelse",
+      "explanation": "Skribenten tar upp att slutet kan upplevas olika, vilket gör recensionen mer nyanserad och trovärdig även för den som föredrar tydligare slut."
+     },
+     {
+      "id": "A008",
+      "anchor": "Mitt råd till läsklubben är därför att välja ”En stol för lite”. Novellen är snabb att läsa, men den ställer svåra frågor om grupptryck, tystnad och ansvar i vardagen – precis sådant som väcker ett bra samtal när vi träffas.",
+      "label": "Tydligt och välmotiverat råd i avslutningen",
+      "explanation": "Recensionen avslutas med ett klart besked till klubben och sammanfattar varför novellen passar just en gemensam diskussion."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P003",
+   "title": "Tio minuter kvar",
+   "taskType": "short_story",
+   "instruction": {
+    "title": "Tio minuter kvar",
+    "content": "Uppgift\nSkriv en novell för en ungdomssajt. När berättelsen börjar har huvudpersonen tio minuter på sig att göra något som betyder mycket för just den personen. Vad vill huvudpersonen hinna göra? Låt läsaren förstå varför det spelar roll och följa vad huvudpersonen gör när tiden går.\n\nInstruktioner\n• Du kan använda rubriken ovan eller välja en egen rubrik.\n• Du väljer själv miljö, berättarperspektiv, ton och slut – huvudpersonen kan lyckas, missa chansen eller ändra sig.\n• Visa gärna hur tiden går genom det som händer i scenen.\n• Rekommenderat omfång: 300–450 ord."
+   },
+   "materials": [],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta din novell.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs inledningen. Förstår läsaren snabbt vad huvudpersonen vill hinna göra innan de tio minuterna är slut?"
+     },
+     {
+      "id": "C002",
+      "label": "Tänk dig en läsare som inte känner din huvudperson sedan tidigare. Vilken detalj i texten visar varför just de här tio minuterna betyder så mycket?"
+     },
+     {
+      "id": "C003",
+      "label": "Kolla hur tiden märks i novellen – genom handling, dialog, en klocka eller något annat tecken. Hänger läsaren med i att tiden håller på att rinna ut?"
+     },
+     {
+      "id": "C004",
+      "label": "Var i novellen påverkar tiden vad huvudpersonen gör? Läs det stället igen. Kan läsaren förstå varför personen gör så?"
+     },
+     {
+      "id": "C005",
+      "label": "Välj ett viktigt ögonblick i novellen. Hur påverkar tempot det läsaren hinner lägga märke till just där?"
+     },
+     {
+      "id": "C006",
+      "label": "Läs eventuella repliker och tankar högt. Låter de naturliga för personerna och den ton du har valt (rolig, spännande eller lågmäld)?"
+     },
+     {
+      "id": "C007",
+      "label": "Granska slutet. Känns avslutningen som en följd av det som hände – oavsett om huvudpersonen lyckas, missar chansen eller ändrar sig?"
+     },
+     {
+      "id": "C008",
+      "label": "Kontrollera rubrik, styckeindelning och omfång. Passar rubriken din novell, och ligger texten runt 300–450 ord?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterad exempelnovell: Innan flyttbilen kör",
+    "content": "Innan flyttbilen kör\n\nFrån köksfönstret såg Noah flyttbilen stå parkerad tvärs över gården med båda bakdörrarna vidöppna. Leos pappa lyfte just in en sista flyttlåda. Mobilen vibrerade till mot bordsskivan: ”Pappa säger att vi åker om tio min.”\n\nFramför Noah låg ett rutigt kollegieblock och det tunna, ihopvikta seriehäftet som han och Leo hade ritat ihop i sjuan. På framsidan stod ”Kapten Söndag” med Leos sneda gröna tuschbokstäver. En bit genomskinlig tejp höll ihop ryggen längst ner. Noah hade tänkt lägga ett riktigt avskedsbrev i häftet – något som faktiskt visade vad fyra år som bästa vänner hade betytt.\n\nHan strök över ännu en mening. ”Hoppas du får det bra i nya skolan” lät som något man skriver på ett vykort till en avlägsen släkting. Han började om, stannade efter fyra ord och tittade ut mot gården igen. Nu bar ingen fler kartonger.\n\nPå gården slog flyttbilens bakdörrar igen, först den ena, sedan den andra.\n\nNoah sköt bak stolen så att benen skrapade mot golvet. Det halvfärdiga brevet fick ligga kvar på köksbordet. Han grep bara ”Kapten Söndag”, drog på sig skorna i hallen utan att knyta dem och sprang nerför trapporna, två steg i taget.\n\nUte på asfalten gick motorn redan på tomgång. Leo stod vid den öppna passagerardörren med ryggsäcken över ena axeln. Noah stannade upp ett par meter ifrån honom, andfådd. Ett ögonblick stod han helt stilla med häftet i handen. Han kunde ju berätta om brevet. Men vad skulle han säga sedan? Att det låg på köksbordet för att han hade fastnat efter fyra ord? Leo flyttade ryggsäcken från axeln till passagerarsätet.\n\nI stället gick han fram och räckte över häftet.\n\nLeo tog emot det. Leo drog på munnen när han såg de gröna bokstäverna. Han strök med tummen över tejpen längst ner på ryggen.\n\n– Du sparade den alltså, sade han lågt.\n\n– Klart jag gjorde, svarade Noah. Skriv när ni kommer fram.\n\n– Det gör jag.\n\nLeo klev in och drog igen dörren. När flyttbilen rullade ut från gården hann Noah se Leo slå upp häftet i knät.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Från köksfönstret såg Noah flyttbilen stå parkerad tvärs över gården med båda bakdörrarna vidöppna.",
+      "label": "Etablerar miljön och en viktig detalj tidigt",
+      "explanation": "Genom att visa de öppna bakdörrarna redan i första meningen förbereder skribenten läsaren på ljudet som senare sätter punkt för väntan."
+     },
+     {
+      "id": "A002",
+      "anchor": "På framsidan stod ”Kapten Söndag” med Leos sneda gröna tuschbokstäver. En bit genomskinlig tejp höll ihop ryggen längst ner.",
+      "label": "Personlig detalj som visar vänskapen",
+      "explanation": "De sneda tuschbokstäverna och tejpen gör häftet unikt för just Noah och Leo. Läsaren förstår att det är gammalt och väl använt, utan att berättaren behöver förklara hur mycket det betyder."
+     },
+     {
+      "id": "A003",
+      "anchor": "”Hoppas du får det bra i nya skolan” lät som något man skriver på ett vykort till en avlägsen släkting.",
+      "label": "Visar motståndet i skrivandet",
+      "explanation": "Jämförelsen med ett vykort gör det tydligt varför Noah fastnar i brevet och varför tiden börjar bli ett problem."
+     },
+     {
+      "id": "A004",
+      "anchor": "På gården slog flyttbilens bakdörrar igen, först den ena, sedan den andra.",
+      "label": "Ljudet signalerar att familjen snart ska åka",
+      "explanation": "När Noah hör bakdörrarna slå igen vet han att familjen har lastat klart. Nu måste han bestämma vad han hinner ta med sig ner."
+     },
+     {
+      "id": "A005",
+      "anchor": "Det halvfärdiga brevet fick ligga kvar på köksbordet. Han grep bara ”Kapten Söndag”, drog på sig skorna i hallen utan att knyta dem och sprang nerför trapporna, två steg i taget.",
+      "label": "Tiden styr huvudpersonens handling direkt",
+      "explanation": "Att Noah lämnar brevet och struntar i skosnörena visar omedelbart vad ljudet från gården betyder för honom och tvingar fram ett nytt val."
+     },
+     {
+      "id": "A006",
+      "anchor": "Ett ögonblick stod han helt stilla med häftet i handen. Han kunde ju berätta om brevet. Men vad skulle han säga sedan? Att det låg på köksbordet för att han hade fastnat efter fyra ord?",
+      "label": "Saktar ner tempot i beslutsögonblicket",
+      "explanation": "Efter springandet i trappan bromsar texten in en sekund. Läsaren hinner se Noahs tvekan och förstå varför han väljer bort de stora orden."
+     },
+     {
+      "id": "A007",
+      "anchor": "Leo drog på munnen när han såg de gröna bokstäverna. Han strök med tummen över tejpen längst ner på ryggen.",
+      "label": "En liten gest visar igenkänning",
+      "explanation": "Att Leo direkt känner igen bokstäverna och tejpen knyter ihop början och slutet. Gesten visar att minnet är gemensamt utan att personerna behöver säga det högt."
+     },
+     {
+      "id": "A008",
+      "anchor": "När flyttbilen rullade ut från gården hann Noah se Leo slå upp häftet i knät.",
+      "label": "Stillsam slutbild som lämnar utrymme åt läsaren",
+      "explanation": "Slutmeningen visar vad gåvan betydde genom en konkret bild i bilen, vilket ger novellen ett varmt och trovärdigt avslut."
+     }
+    ]
+   }
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Year9_Writing_P001-P003.xlsx"
+}

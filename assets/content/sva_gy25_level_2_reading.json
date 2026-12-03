@@ -1,0 +1,3294 @@
+{
+ "subject": "sva",
+ "level": "gy25_level_2",
+ "skill": "reading",
+ "schemaVersion": "reading_v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "Vem förstår brevet från kommunen?",
+   "blocks": [
+    {
+     "textId": "T001",
+     "blockId": "Block_1",
+     "title": "Vem förstår brevet från kommunen?",
+     "instructions": "Läs artikeln och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna. På kortsvar skriver du ett ord ur texten eller ett tal med siffror.",
+     "textType": "Sakprosa / Förklarande artikel",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Vem förstår brevet från kommunen?\" (originaltext för SVA 2). Sakuppgifter: Språklagen (2009:600), 11 §; Institutet för språk och folkminnen (Isof) om klarspråk. Brevexempel A och B (inklusive avgiften på 350 kr) är fingerade.",
+     "content": "De flesta vuxna känner igen känslan. Ett brev från kommunen landar i brevlådan eller dyker upp i den digitala inkorgen. Rubriken är saklig och allvarlig, men redan efter två meningar tappar läsaren tråden. Man lägger brevet på köksbordet med tanken att ta itu med det senare under veckan. Ofta blir det liggande just därför att det inte framgår direkt vad som faktiskt krävs av den som bor i hushållet, eller när något måste vara gjort.\n\nI Sverige finns det en lag som ska motverka den här typen av otydlighet. Enligt Språklagen (2009:600), 11 §, ska språket i offentlig verksamhet vara ”vårdat, enkelt och begripligt”. I praktiken kallas arbetet för klarspråk, och Institutet för språk och folkminnen (Isof) tar fram råd, vägledningar och metoder som hjälper kommuner och myndigheter att skriva texter som mottagarna faktiskt kan använda. Tanken bakom lagen är inte bara att myndigheter ska låta vänliga, utan att skydda demokratin: den som har rättigheter och skyldigheter i ett samhälle måste kunna förstå vilka regler som gäller. För den som läser på sitt andraspråk, har lässvårigheter eller bara har ont om tid efter en lång arbetsdag kan en krånglig myndighetstext bli ett verkligt hinder i vardagen.\n\nMen vad är det egentligen som gör ett kommunalt brev svårt att läsa? Många tror att problemet bara handlar om enstaka svåra fackord som går att slå upp i en ordlista. I själva verket spelar meningsbyggnaden, textens disposition och frågan om vem som talar till vem minst lika stor roll. För att se skillnaden tydligt kan vi jämföra två fingerade exempel på samma besked från en påhittad kommuns avfallsavdelning. Båda versionerna innehåller exakt samma besked om vem regeln gäller, vad mottagaren behöver göra, vilka datum som gäller och under vilka villkor en påhittad avgift kan tas ut.\n\nFingerat exempel A (traditionell kanslistil):\n”Med anledning av reviderade kommunala föreskrifter rörande separat insamling av biologiskt nedbrytbart avfall meddelas härmed av avfallsavdelningen att matavfall av villaägare ska sorteras i tillhandahållna bruna papperspåsar och att det bruna kärlet på tömningsdagen ska placeras vid tomtgränsen från och med den 15 oktober, såvida inte anmälan om godkänd hemkompostering inkommit via kommunens e-tjänst senast den 14 oktober. Underlåtenhet att efterkomma gällande sorteringsanvisningar, i de fall felsortering konstateras vid två på varandra följande tömningstillfällen efter den 15 oktober, kan föranleda att en extra avgift om 350 kronor påförs av renhållningsnämnden.”\n\nFingerat exempel B (klarspråksversion):\n”Nya regler för ditt matavfall – gäller från den 15 oktober\nFrån och med den 15 oktober behöver du som äger en villa sortera ditt matavfall i den bruna papperspåsen och ställa ut det bruna kärlet vid tomtgränsen på tömningsdagen. Har du egen kompost? Då behöver du i stället skicka in en anmälan om godkänd hemkompostering via kommunens e-tjänst senast den 14 oktober.\nVad händer om avfallet är felsorterat?\nOm vår personal upptäcker felsorterat avfall i ditt bruna kärl vid två tömningar i rad efter den 15 oktober kan kommunens renhållningsnämnd ta ut en extra avgift på 350 kronor.\nVänliga hälsningar, Avfallsavdelningen”\n\nJämför man de båda texterna syns det snabbt att sakuppgifterna och villkoren är helt identiska. I vårt fingerade exempel är det samma avsändare (kommunens avfallsavdelning), samma nämnd som kan besluta om den påhittade avgiften på 350 kronor (renhållningsnämnden) och samma mottagare som förväntas agera (villaägaren). Även kraven för undantag och sista anmälningsdag den 14 oktober är desamma. Ändå kräver Exempel A betydligt mer arbete av läsaren. I den första versionen ligger datumen undangömda inne i en lång och tung mening fylld av inskjutna bisatser. Dessutom används passiva verb som ”meddelas” och ”påförs”, vilket gör det svårare att snabbt uppfatta vem som skickar beskedet och vem som faktiskt ska göra något. I Exempel B bryts informationen upp under tydliga rubriker, startdatumet lyfts fram direkt och tilltalet ”du” gör det omedelbart klart vem som förväntas agera.\n\nTrots att skillnaden mellan texterna är så tydlig möter klarspråksarbetet ibland invändningar på arbetsplatser inom offentlig sektor. En tänkbar invändning är att en enklare text blir oprecis eller tappar sin rättsliga tyngd. För att pröva den invändningen kan vi jämföra ett beslut med brevet som förklarar det. Lagtext och formella myndighetsbeslut måste ibland innehålla exakta juridiska termer, medan ett informationsbrev till invånarna har ett annat syfte: det ska hjälpa människor att förstå reglerna och göra rätt från början.\n\nEtt begripligt språk innebär alltså inte att man stryker viktiga villkor eller förenklar bort fakta. I Exempel B finns både kravet på godkänd hemkompostering med anmälan senast den 14 oktober och villkoret om två felsorterade tömningar i rad kvar. Skillnaden är att läsaren slipper leta efter dem i en tung textmassa.\n\nI längden vinner inte bara invånarna på klarspråk, utan även kommunen själv. När ett brev är lätt att förstå minskar antalet missförstånd, onödiga påminnelser och frustrerade samtal till kundtjänst. Handläggarna får mer tid över till svårare ärenden i stället för att förklara vad deras egna brev egentligen betyder. Att skriva begripligt är därför inte en extra tjänst som myndigheter gör när de får tid över. Det är en grundförutsättning för att viktig samhällsinformation ska nå fram till alla som berörs av den.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_OPENING_DELAY",
+       "prompt": "Varför händer det att mottagaren skjuter upp att läsa färdigt ett kommunalt brev, enligt inledningen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De skickas ofta bara digitalt och glöms bort bland andra meddelanden i inkorgen"
+        },
+        {
+         "id": "b",
+         "text": "Det framgår inte direkt vad hushållet ska göra eller när det ska vara klart"
+        },
+        {
+         "id": "c",
+         "text": "Rubrikerna saknar tydlig avsändare så att mottagaren tror att det är reklam"
+        },
+        {
+         "id": "d",
+         "text": "Många invånare antar att breven enbart innehåller allmän information utan krav"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q002",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "A_OPENING_DELAY",
+       "prompt": "Komplettera med ett ord ur inledningen: När man tappar tråden lägger man ofta brevet på ___ med tanken att ta itu med det senare.",
+       "points": 1,
+       "acceptedAnswers": [
+        "köksbordet"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "B_LANGUAGE_LAW",
+       "prompt": "Vilken paragraf i Språklagen (2009:600) anger att språket i offentlig verksamhet ska vara vårdat, enkelt och begripligt? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "11"
+       ]
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_LANGUAGE_LAW",
+       "prompt": "Vad gör Institutet för språk och folkminnen (Isof) enligt inledningen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De granskar och godkänner alla kommunala utskick innan breven får skickas till invånarna"
+        },
+        {
+         "id": "b",
+         "text": "De beslutar om böter för myndigheter som bryter mot kraven i Språklagen"
+        },
+        {
+         "id": "c",
+         "text": "De tar fram råd och vägledningar som hjälper myndigheter att skriva begripligt"
+        },
+        {
+         "id": "d",
+         "text": "De översätter nya svenska lagtexter till lättläst språk för vuxna studerande"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Varför kopplar artikeln begripligt myndighetsspråk till att skydda demokratin?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "För att alla medborgare ska kunna vara med och rösta om hur kommunala brev formuleras"
+        },
+        {
+         "id": "b",
+         "text": "För att den som har rättigheter och skyldigheter måste kunna förstå reglerna"
+        },
+        {
+         "id": "c",
+         "text": "För att myndigheter ska uppfattas som vänligare och få högre förtroende i mätningar"
+        },
+        {
+         "id": "d",
+         "text": "För att folkvalda politiker lättare ska hinna läsa igenom underlag före sina beslut"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_EXAMPLE_CONTENT",
+       "prompt": "Vad har de två fingerade exemplen (A och B) gemensamt?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Båda är autentiska utskick från en svensk kommun som nyligen ändrat sina avfallsregler"
+        },
+        {
+         "id": "b",
+         "text": "Båda har samma besked om målgrupp, uppgift, datum och villkor för avgiften"
+        },
+        {
+         "id": "c",
+         "text": "Båda använder direkt tilltal och tydliga mellanrubriker för att underlätta för läsaren"
+        },
+        {
+         "id": "d",
+         "text": "Båda riktar sig enbart till villaägare som redan har ansökt om egen hemkompostering"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "C_EXAMPLE_CONTENT",
+       "prompt": "Hur stor är den påhittade extra avgiften i det fingerade exemplet (i kronor)? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "350"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_ROLES_AND_RULES",
+       "prompt": "Hur fördelas rollerna mellan avsändare och mottagare i det fingerade exemplet?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Renhållningsnämnden skickar brevet medan kommunens personal ska sortera matavfallet"
+        },
+        {
+         "id": "b",
+         "text": "Avfallsavdelningen skickar brevet och villaägaren ska sortera eller anmäla kompost"
+        },
+        {
+         "id": "c",
+         "text": "Isof skickar ut informationsbrevet och avfallsavdelningen ska svara senast den 14 oktober"
+        },
+        {
+         "id": "d",
+         "text": "Villaägaren skickar in brevet först och renhållningsnämnden placerar sedan ut kärlet"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q009",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_ROLES_AND_RULES",
+       "prompt": "Komplettera med ett ord ur mellandelen: Den som har egen kompost behöver skicka in sin anmälan via kommunens ___ senast den 14 oktober.",
+       "points": 1,
+       "acceptedAnswers": [
+        "e-tjänst"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_STYLE_CONTRAST",
+       "prompt": "Hur presenteras datumen i Exempel A jämfört med i Exempel B?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "I A står startdatumet överst i en egen ruta, medan B gömmer det i slutraden"
+        },
+        {
+         "id": "b",
+         "text": "I A ligger datumen gömda i en tung mening, medan B lyfter fram startdatumet direkt"
+        },
+        {
+         "id": "c",
+         "text": "I A nämns bara sista anmälningsdag, medan B enbart anger när tömningen börjar"
+        },
+        {
+         "id": "d",
+         "text": "I A anges båda datumen i punktform, medan B saknar uppgift om sista anmälningsdag"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_STYLE_CONTRAST",
+       "prompt": "Vilket språkligt drag i Exempel A gör det svårt att se vem som ska agera?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att texten använder direkt tilltal med 'du' på ett för vardagligt och oklart sätt"
+        },
+        {
+         "id": "b",
+         "text": "Att texten bygger på passiva verb som 'meddelas' och 'påförs' i stället för aktivt tilltal"
+        },
+        {
+         "id": "c",
+         "text": "Att texten helt utelämnar namnet på både avfallsavdelningen och renhållningsnämnden"
+        },
+        {
+         "id": "d",
+         "text": "Att texten delar upp innehållet i alltför många korta rubriker utan samband"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_LEGAL_OBJECTION",
+       "prompt": "Vilken invändning mot klarspråk tar artikeln upp i avslutningen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att enklare brev blir alldeles för långa och därför kostar mer för kommunen att skicka"
+        },
+        {
+         "id": "b",
+         "text": "Att en enklare text kan bli oprecis och förlora sin rättsliga tyngd"
+        },
+        {
+         "id": "c",
+         "text": "Att mottagarna ogillar att bli tilltalade med 'du' i officiella brev från kommunen"
+        },
+        {
+         "id": "d",
+         "text": "Att Språklagen enbart omfattar statliga myndigheter och inte kommunal verksamhet"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_LEGAL_OBJECTION",
+       "prompt": "Hur bemöter artikeln invändningen att klarspråk kan göra ett besked mindre precist?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Genom att föreslå att alla svenska lagtexter skrivs om till korta punktlistor utan facktermer"
+        },
+        {
+         "id": "b",
+         "text": "Genom att stryka undantag och villkor ur brev så att bara huvudregeln står kvar"
+        },
+        {
+         "id": "c",
+         "text": "Genom att skilja lagtext från informationsbrev utan att ta bort viktiga villkor"
+        },
+        {
+         "id": "d",
+         "text": "Genom att låta jurister skriva informationsbreven medan kommunikatörer skriver lagtexter"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_BENEFITS",
+       "prompt": "Hur tjänar kommunen själv på att skriva begripliga brev, enligt avslutningen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Kommunen kan då driva in fler extra avgifter när reglerna blir kända för fler"
+        },
+        {
+         "id": "b",
+         "text": "Färre missförstånd och samtal ger handläggarna mer tid till svårare ärenden"
+        },
+        {
+         "id": "c",
+         "text": "Kommunen slipper följa Språklagens krav när breven hålls korta och sakliga"
+        },
+        {
+         "id": "d",
+         "text": "Invånarna slutar höra av sig skriftligt och löser alla frågor på egen hand"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "G_BENEFITS",
+       "prompt": "Komplettera med ett ord ur avslutningen: När ett brev är lätt att förstå minskar antalet frustrerade samtal till ___.",
+       "points": 1,
+       "acceptedAnswers": [
+        "kundtjänst"
+       ]
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken är artikelns huvudsakliga slutsats?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Kommuner borde sluta skicka skriftliga brev och enbart informera via lokala möten"
+        },
+        {
+         "id": "b",
+         "text": "Begripligt språk och tydlig struktur gör att samhällsinformation når fram med bibehållen precision"
+        },
+        {
+         "id": "c",
+         "text": "Det går inte att skriva enkelt så snart ett kommunalt besked handlar om avgifter och datum"
+        },
+        {
+         "id": "d",
+         "text": "Det enda som behövs för klarspråk är att byta ut utländska lånord mot korta svenska synonymer"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    },
+    {
+     "textId": "T002",
+     "blockId": "Block_2",
+     "title": "Ska biblioteket öppna före skolstart? (Text A & Text B)",
+     "instructions": "Läs elevförslaget (Text A) och bibliotekariens svar (Text B) och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna. På kortsvar skriver du ett ord ur texten eller ett tal med siffror.",
+     "textType": "Sakprosa / Parvisa argumenterande texter",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Ska biblioteket öppna före skolstart?\" (originaltext för SVA 2, fingerat elevförslag och svar).",
+     "content": "Ska biblioteket öppna före skolstart?\n\nText A – Elevförslag: Öppna biblioteket 07.30\nAv Nadin, studerande på komvux\n\nVarje morgon klockan halv åtta sitter ett tiotal elever i korridoren utanför skolbiblioteket på vår skola, där både gymnasiet och komvux delar lokaler. Några har rest långt med buss från grannkommunerna för att slippa den värsta rusningstrafiken, medan andra bor trångt med familj eller småbarn och har svårt att hitta en lugn plats att plugga hemma. Själv kommer jag ofta in fyrtio minuter före första lektionen för att repetera glosor, skriva klart en inlämning eller läsa ikapp inför ett seminarium. Ändå förblir dörren till biblioteket låst ända till 08.30, precis när många lektioner redan har börjat.\n\nKorridoren utanför fungerar helt enkelt inte som studieplats. Där finns bara hårda bänkar längs väggarna, inga eluttag till datorerna och ett ständigt spring när folk kommer in från bussen, pratar i telefon och öppnar sina skåp.\n\nDet känns både ologiskt och slösaktigt att en tyst, ljus och uppvärmd lokal står helt tom under dagens lugnaste timme. Jag föreslår därför att biblioteket öppnar redan klockan 07.30 på vardagar. Om skolan inte har råd att ha personal på plats så tidigt borde man införa obemannat ”meröppet” med våra vanliga passerkort, på samma sätt som många folkbibliotek i landet redan gör. De flesta av oss behöver inte hjälp av någon bibliotekarie klockan halv åtta på morgonen – vi vill bara kunna sätta oss vid ett bord med en bok eller dator och förbereda oss i lugn och ro inför dagens lektioner. Om skolan verkligen menar allvar med att ge alla elever likvärdiga förutsättningar att klara sina studier borde biblioteket vara tillgängligt när vi faktiskt behöver det.\n\nText B – Svar från bibliotekarien: Tidig studiero – men inte på bekostnad av eftermiddagen\nAv Henrik, skolbibliotekarie\n\nTack Nadin för ett genomtänkt och viktigt förslag. Jag delar helt din bild av att många elever, både på gymnasiet och komvux, behöver en lugn plats att studera på redan före skolstart. Morgontimmen mellan 07.30 och 08.30 är värdefull, särskilt för pendlare och för dem som saknar studiero hemma.\n\nAnledningen till att vi i dag har öppet 08.30–16.30 är vår bemanning. Biblioteket har budget för 8 bemannade timmar om dagen och inte utrymme för fler arbetstimmar. Om vi flyttar en bemannad timme från eftermiddagen till morgonen måste vi därför stänga klockan 15.30 i stället för 16.30. Vår besöksstatistik visar tydligt att tiden mellan 15.00 och 16.30 är vår mest välbesökta på hela dagen, när elever kommer in för att få handledning i källkritik, databaser och uppsatsskrivande efter sina lektioner.\n\nSamtidigt ska jag vara ärlig med vad vår statistik faktiskt kan visa. Eftersom biblioteket i dag är stängt på morgonen har vi inga egna besökssiffror för tiden mellan 07.30 och 08.30. Jag kan alltså inte med säkerhet bevisa exakt hur många som skulle besöka oss om vi höll öppet då, bara utgå från vad jag ser i korridoren när jag kommer till jobbet. Däremot vet vi säkert att en stängning klockan 15.30 skulle drabba en mycket stor grupp elever som redan i dag använder handledningen på eftermiddagen.\n\nVarför kan vi då inte ha hela biblioteket obemannat med passerkort mellan 07.30 och 08.30? Vi prövade en liknande lösning under en kort testperiod för tre år sedan. Erfarenheten visade att ett helt skolbibliotek snabbt blir svårskött utan personal på plats: självutlåningsautomaten krånglade, skrivaren fastnade när flera skrev ut samtidigt och när en större grupp började prata högt fanns ingen personal där som kunde värna studieron. Utöver de praktiska problemen finns också en tydlig risk att referensböcker och efterfrågad kurslitteratur som inte får lånas hem försvinner när ingen har uppsikt över samlingarna.\n\nDäremot betyder det inte att vi ska säga nej till tidig studiero. Mitt motförslag är att skolan i stället öppnar de två tysta studierummen i korridoren direkt intill biblioteket redan klockan 07.30 med hjälp av elevernas befintliga passerkort. Till skillnad från hela biblioteket innehåller de två rummen bara bord, stolar, eluttag och trådlöst nätverk – inga boksamlingar, skrivare eller utlåningsautomater som kräver teknisk tillsyn av personal. Dessutom är rummen små och tydligt skyltade för tyst enskilt arbete, vilket gör dem betydligt enklare att hålla lugna utan tillsyn. På så sätt får morgonpigga elever en lugn studieplats från 07.30, samtidigt som biblioteket kan behålla full bemanning ända fram till 16.30.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_MORNING_GROUP",
+       "prompt": "Vilka elever sitter enligt Nadin utanför biblioteket tidigt på morgonen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Elever som har missat sin första lektion och väntar på att nästa pass ska starta"
+        },
+        {
+         "id": "b",
+         "text": "Elever som pendlar långt eller har svårt att få studiero hemma"
+        },
+        {
+         "id": "c",
+         "text": "Enbart gymnasieelever som behöver låna kursböcker före dagens första skriftliga prov"
+        },
+        {
+         "id": "d",
+         "text": "Elever som har bokat handledning med bibliotekarien innan lektionerna sätter i gång"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q002",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_MORNING_GROUP",
+       "prompt": "Vad brukar Nadin använda tiden före första lektionen till?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att dricka kaffe i korridoren och prata med klasskamrater från grannkommunen"
+        },
+        {
+         "id": "b",
+         "text": "Att repetera glosor, skriva klart en inlämning eller läsa ikapp inför ett seminarium"
+        },
+        {
+         "id": "c",
+         "text": "Att boka tid för individuell handledning i databaser och källkritik med bibliotekarien"
+        },
+        {
+         "id": "d",
+         "text": "Att skriva ut grupparbeten och hämta referensböcker som inte får lånas hem"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_CORRIDOR_PROBLEM",
+       "prompt": "Varför menar Nadin att korridoren utanför biblioteket inte fungerar som studieplats?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Korridoren hålls låst ända till klockan 08.30 precis som dörren in till biblioteket"
+        },
+        {
+         "id": "b",
+         "text": "Där är obekvämt att sitta, svårt att ladda datorn och för stökigt för att läsa"
+        },
+        {
+         "id": "c",
+         "text": "Komvuxelever saknar tillgång till skåpen och måste bära runt på sina böcker hela morgonen"
+        },
+        {
+         "id": "d",
+         "text": "Skolans regler förbjuder elever att använda bärbara datorer i korridorerna före lektionstid"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_CORRIDOR_PROBLEM",
+       "prompt": "Komplettera med ett ord ur inledningen: Nadin skriver att det i korridoren bara finns hårda ___ längs väggarna.",
+       "points": 1,
+       "acceptedAnswers": [
+        "bänkar"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad är problemet med bibliotekets nuvarande öppningstid klockan 08.30, enligt Text A?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Biblioteket öppnar precis när många av dagens första lektioner redan har börjat"
+        },
+        {
+         "id": "b",
+         "text": "Personalen hinner inte ställa fram kurslitteraturen innan eleverna strömmar in"
+        },
+        {
+         "id": "c",
+         "text": "Bussarna från grannkommunerna anländer för sent för att eleverna ska hinna låna"
+        },
+        {
+         "id": "d",
+         "text": "Komvuxelevernas scheman börjar först klockan nio så de får vänta ännu längre"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_NADIN_PROPOSAL",
+       "prompt": "Hur föreslår Nadin att biblioteket ska hållas öppet från 07.30 utan extra personal?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Genom att elever på komvux turas om att bemanna lånedisken mot studiepoäng"
+        },
+        {
+         "id": "b",
+         "text": "Genom att införa obemannat 'meröppet' där elever kommer in med befintliga kort"
+        },
+        {
+         "id": "c",
+         "text": "Genom att hålla stängt under lunchtimmen och flytta den personalen till morgonen"
+        },
+        {
+         "id": "d",
+         "text": "Genom att låta eleverna använda ett närliggande kommunalt bibliotek före lektionerna"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_NADIN_PROPOSAL",
+       "prompt": "Komplettera med ett ord ur mellandelen: Nadin jämför sitt förslag om obemannat 'meröppet' med hur många ___ i landet redan gör.",
+       "points": 1,
+       "acceptedAnswers": [
+        "folkbibliotek"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_HENRIK_BUDGET",
+       "prompt": "Vad skulle en timmes tidigare öppning med personal innebära för eftermiddagen, enligt Henrik?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Biblioteket måste stänga en timme tidigare på eftermiddagen trots högt besökstryck då"
+        },
+        {
+         "id": "b",
+         "text": "Biblioteket måste hålla helt stängt på fredagar för att inte överskrida budgeten"
+        },
+        {
+         "id": "c",
+         "text": "Personalen får inte längre tid att hjälpa gymnasieelever med källkritik på förmiddagen"
+        },
+        {
+         "id": "d",
+         "text": "Skolan tvingas dra in tillgången till databaser för komvuxelever under resten av terminen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "D_HENRIK_BUDGET",
+       "prompt": "Hur många bemannade timmar om dagen har skolbiblioteket budget för i dag, enligt Henrik? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "8"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_STATS_LIMITS",
+       "prompt": "Vilken begränsning i sin egen besöksstatistik lyfter Henrik själv fram?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Statistiken skiljer inte mellan gymnasieelever och komvuxelever under eftermiddagen"
+        },
+        {
+         "id": "b",
+         "text": "Eftersom biblioteket är stängt på morgonen saknas siffror för hur många som skulle komma då"
+        },
+        {
+         "id": "c",
+         "text": "Besöksräknaren vid entrén har varit trasig under stora delar av den pågående terminen"
+        },
+        {
+         "id": "d",
+         "text": "Statistiken räknar bara boklån och tar inte med elever som enbart sitter vid läsborden"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_STATS_LIMITS",
+       "prompt": "Vad grundar Henrik ändå sin bedömning på när han vill behålla eftermiddagstimmen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "På en elevomröstning där majoriteten röstade emot tidigare öppettider på vardagar"
+        },
+        {
+         "id": "b",
+         "text": "På besökssiffrorna för eftermiddagen och den hjälp eleverna efterfrågar då"
+        },
+        {
+         "id": "c",
+         "text": "På riktlinjer från skolledningen som förbjuder undervisning och studier före 08.30"
+        },
+        {
+         "id": "d",
+         "text": "På antagandet att inga pendlare egentligen vill plugga innan dagens första lektion"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_UNSTAFFED_RISKS",
+       "prompt": "Vad visade det tidigare försöket med obemannat bibliotek, och vilken ytterligare risk nämner Henrik?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Passerkorten slutade fungera i dörren, och dessutom riskerade lokalens värme att stängas av"
+        },
+        {
+         "id": "b",
+         "text": "Automaten och skrivaren krånglade och ljudnivån steg, och dessutom riskerar böcker att försvinna"
+        },
+        {
+         "id": "c",
+         "text": "Nästan alla referensböcker stals direkt under försöket, och dessutom vägrade eleverna använda skrivaren"
+        },
+        {
+         "id": "d",
+         "text": "Gymnasieelever och komvuxelever bråkade om borden, och dessutom riskerade datorerna att krascha"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "number_answer",
+       "part": "end",
+       "exclusionGroup": "F_UNSTAFFED_RISKS",
+       "prompt": "För hur många år sedan prövade skolan en lösning med obemannat bibliotek? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "3"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_STUDY_ROOMS",
+       "prompt": "Varför menar Henrik att rummen i korridoren intill fungerar utan personal på morgonen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De är större än själva biblioteket och har en egen entré direkt ut mot busshållplatsen"
+        },
+        {
+         "id": "b",
+         "text": "De saknar boksamlingar och teknisk utrustning som kräver tillsyn och är lättare att hålla tysta"
+        },
+        {
+         "id": "c",
+         "text": "Skolans vaktmästare sitter alltid i korridoren intill och kontrollerar alla som går in"
+        },
+        {
+         "id": "d",
+         "text": "Rummen får enbart bokas av komvuxelever som har undertecknat särskilda ordningsregler"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "G_STUDY_ROOMS",
+       "prompt": "Komplettera med ett ord ur avslutningen: Rummen innehåller enligt Henrik bara bord, stolar, eluttag och trådlöst ___.",
+       "points": 1,
+       "acceptedAnswers": [
+        "nätverk"
+       ]
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Jämför Text A och Text B. Vad är Nadin och Henrik överens om, och vad skiljer deras förslag åt?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Båda vill korta öppettiderna på eftermiddagen. Nadin vill stänga klockan 15.00, medan Henrik vill stänga klockan 15.30."
+        },
+        {
+         "id": "b",
+         "text": "Båda vill ge eleverna studiero före skolstart. Nadin vill öppna biblioteket tidigare, medan Henrik vill öppna studierummen intill."
+        },
+        {
+         "id": "c",
+         "text": "Båda vill ha ett obemannat bibliotek på morgonen. Nadin vill använda vanliga passerkort, medan Henrik vill anställa extra personal."
+        },
+        {
+         "id": "d",
+         "text": "Båda tycker att korridoren räcker för morgonstudier. Nadin vill sätta in fler sittplatser där, medan Henrik vill flytta dit kurslitteraturen."
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    },
+    {
+     "textId": "T003",
+     "blockId": "Block_3",
+     "title": "Den sista bilden",
+     "instructions": "Läs novellen och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna. På kortsvar skriver du ett ord ur texten eller ett tal med siffror.",
+     "textType": "Skönlitteratur / Realistisk novell",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Den sista bilden\" (originalnovell för SVA 2).",
+     "content": "Regnet slog mot de höga fönstren i studieförbundets lokal när jag klev in tre minuter före sju. Kaffet doftade svagt bränt från pentryt, och runt det långa bordet satt redan fem av fotoklubbens medlemmar med sina svarta mappar framför sig. Jag hade bara varit med i klubben sedan i september och kände mig fortfarande som en gäst som råkat sätta sig på någons fasta plats.\n\nKvällens tema var ”Ögonblick”, och bilderna vi visade skulle samtidigt fungera som ett urval inför klubbens lilla höstutställning på stadsbiblioteket nästa vecka. Sista dagen att lämna in färdiga utskrifter till utställningen var på torsdag. Jag drog försiktigt ut mitt eget A4-papper ur plastfickan och slätade till det nedre högra hörnet med tummen, fastän det egentligen inte var vikt.\n\nEn efter en lade de andra fram sina fotografier under den starka skrivbordslampan. Tomas visade en knivskarp bild på en mås som just lyfte från en brygga i lågt motljus. Lena hade fotograferat två barn som sprang genom en vattenspridare i sensommarsol, så nära att man kunde räkna vattendropparna i luften. Alla runt bordet berömde kompositionen, skärpedjupet och tajmingen. Medan de pratade sköt jag min egen mapp ytterligare några centimeter närmare bordskanten. Plötsligt verkade mitt svartvita fotografi både grått och amatörmässigt.\n\nNär klockan närmade sig halv nio återstod bara min bild. Jag lade fram den sist, nästan som om jag ville be om ursäkt för att den tog plats på bordet. Den var tagen en regnig torsdagseftermiddag inifrån buss 4. Genom den våta rutan syntes en kvinna vid en hållplats med en hopfälld barnvagn i ena handen och en trasig matkasse i den andra. Hon stod vänd snett bort mot gatan, halvt skymd av gatlyktans utdragna reflexer i glaset.\n\nDet blev tyst runt bordet ett par sekunder längre än vid de andra bilderna. Tomas lutade huvudet på sned och sa något artigt om att det svartvita passade regnet. Lena nickade instämmande men pekade inte på någon detalj så som hon hade gjort på de andra fotografierna. Sedan böjde sig Märta fram. Hon var klubbens mest erfarna medlem, pensionerad pressfotograf och känd för att aldrig strö beröm omkring sig i onödan. Hon granskade utskriften länge utan att röra den, såg upp på mig och sa bara:\n\n– Den där tog du alldeles för tidigt.\n\nOrden slog till hårdare än jag var beredd på. Värmen steg snabbt upp längs halsen. I huvudet översatte jag genast hennes mening till en teknisk sågning: fel slutartid, för suddig ruta, ett motiv som aldrig hann landa innan jag tryckte av. Jag sa ingenting till mitt försvar. Jag bara nickade stelt, drog tillbaka pappret när de andra började plocka ihop sina saker och bestämde mig tyst för att hoppa över både torsdagens inlämning till utställningen och nästa veckas möte.\n\nEfteråt stannade jag kvar i pentryt och sköljde kaffekopparna mest för att slippa gå ut genom porten samtidigt som alla andra. När jag kom tillbaka in i mötesrummet för att hämta min jacka trodde jag att lokalen var tom. Men Märta satt fortfarande kvar vid bordet. Skrivbordslampan var fortfarande tänd, och hon höll inte i sin egen mapp utan i min bild, som jag i brådskan hade lämnat kvar på kanten av bordet.\n\n– Förlåt, jag glömde den, sa jag snabbt och sträckte fram handen.\n\nMärta räckte den inte tillbaka genast. I stället vände hon utskriften mot ljuset och pekade med ett finger uppe i det vänstra hörnet, där glaset var som mörkast. Först då lade jag märke till det som jag själv hade förbisett när jag skrev ut bilden: en svag spegling av mitt eget huvud och kameran i bussrutan.\n\n– Jag kände igen det där direkt, sa hon lågmält. Mina tre första år som fotograf tog jag nästan alla mina bilder bakom fönster, staket eller halvöppna dörrar. På säkert avstånd, så att ingen skulle titta tillbaka.\n\nJag stod stilla med jackan över armen. Hon lade ner pappret på bordet och såg på mig, inte strängt den här gången utan uppmärksamt.\n\n– Vad gjorde du efter att du tog bilden, Sami? frågade hon.\n\nJag tvekade ett ögonblick innan jag svarade. Det kändes plötsligt löjligt att säga det högt, men jag orkade inte hitta på något annat.\n\n– Ingenting, sa jag. Bussen stannade inte ens för mig. Jag skulle egentligen ha klivit av där, men jag tryckte aldrig på stoppknappen. Jag satt kvar till nästa hållplats och gick tillbaka i regnet.\n\nMärta nickade sakta, som om mitt svar bekräftade något hon redan anat utan att kunna veta säkert.\n\n– Precis, sa hon. Det är därför jag sa att du tog den för tidigt. Inte för att kameran stod fel inställd. Du tryckte av innan du själv bestämde dig för om du vågade kliva av eller vänta tills hon vände sig om.\n\nJag tittade ner på utskriften igen. Kvinnan vid hållplatsen var fortfarande halvt skymd av regndroppar och gatljus, och min egen skugga låg kvar i rutan som en mörk ram runt hela scenen. Men nu såg jag inte längre ett misslyckat försök att likna Tomas knivskarpa mås. Bilden handlade inte bara om henne på trottoaren, utan lika mycket om avståndet mellan oss – om ögonblicket precis innan man vågar eller avstår.\n\nMärta sköt över bilden till mig och reste sig för att ta sin kappa.\n\n– Man kan ta tekniskt felfria bilder i tio år utan att de säger någonting, sa hon vid dörren. Den här säger åtminstone sanningen om var du befann dig.\n\nJag stoppade inte ner utskriften i papperskorgen som jag hade tänkt i pentryt. I stället lade jag försiktigt tillbaka den i plastfickan och slätade ut hörnet en sista gång. När Märta höll upp ytterdörren såg jag upp på henne.\n\n– Får jag lämna den här till på torsdag? frågade jag.\n\nHon log kort, för första gången på hela kvällen.\n\n– Det tycker jag att du ska göra, sa hon.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_OUTSIDER_FEELING",
+       "prompt": "Hur märks det i inledningen att berättaren känner sig osäker i fotoklubben?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han kommer för sent till träffen och vägrar ta en kopp kaffe i pentryt med de andra"
+        },
+        {
+         "id": "b",
+         "text": "Han känner sig som en gäst, slätar ut ett ovikt hörn och skjuter mappen mot kanten"
+        },
+        {
+         "id": "c",
+         "text": "Han berättar genast för de andra att han aldrig har visat upp ett fotografi tidigare"
+        },
+        {
+         "id": "d",
+         "text": "Han gömmer sin svarta mapp under stolen ända tills de andra har packat ihop"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q002",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_OUTSIDER_FEELING",
+       "prompt": "Hur många medlemmar satt redan runt bordet när berättaren klev in i lokalen? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "5"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_EXHIBITION_THEME",
+       "prompt": "Komplettera med ett ord ur inledningen: Kvällens tema på fotoklubben var ”___”.",
+       "points": 1,
+       "acceptedAnswers": [
+        "Ögonblick"
+       ]
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_EXHIBITION_THEME",
+       "prompt": "Vilken funktion har kvällens bildvisning utöver själva klubbträffen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den fungerar som en tävling där vinnaren får en ny kamera av studieförbundet"
+        },
+        {
+         "id": "b",
+         "text": "Den fungerar som ett urval inför klubbens höstutställning på stadsbiblioteket"
+        },
+        {
+         "id": "c",
+         "text": "Den fungerar som en kurskväll där medlemmarna lär sig skriva ut i stort format"
+        },
+        {
+         "id": "d",
+         "text": "Den fungerar som en intervju för att avgöra vilka nya medlemmar som får stanna"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad gör jämförelsen med Tomas och Lenas fotografier med berättarens syn på sin egen bild?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den gör honom stolt över att hans egen bild skiljer sig tydligt från de andras motiv"
+        },
+        {
+         "id": "b",
+         "text": "Den får hans eget svartvita fotografi att plötsligt kännas grått och amatörmässigt"
+        },
+        {
+         "id": "c",
+         "text": "Den övertygar honom om att de andra har missförstått kvällens gemensamma tema"
+        },
+        {
+         "id": "d",
+         "text": "Den får honom att genast be Tomas om råd kring skärpedjup och ljussättning"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q006",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "C_BUS_PHOTO",
+       "prompt": "Vilket nummer hade bussen som berättaren satt på när han tog sitt fotografi? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "4"
+       ]
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_BUS_PHOTO",
+       "prompt": "Vad föreställer berättarens fotografi?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En busschaufför som står ute i regnet vid en tom ändhållplats under en gatlykta"
+        },
+        {
+         "id": "b",
+         "text": "En kvinna med hopfälld barnvagn och trasig matkasse sedd genom en våt bussruta"
+        },
+        {
+         "id": "c",
+         "text": "Två barn som springer mot en hållplats genom regnpölar medan en buss rullar förbi"
+        },
+        {
+         "id": "d",
+         "text": "En ensam bänk vid gatan där någon glömt en svart mapp bredvid en gatlykta"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q008",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_MARTA_COMMENT",
+       "prompt": "Komplettera med ett ord ur mellandelen: Märta är klubbens mest erfarna medlem och pensionerad ___.",
+       "points": 1,
+       "acceptedAnswers": [
+        "pressfotograf"
+       ]
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_MARTA_COMMENT",
+       "prompt": "Hur tolkar berättaren Märtas kommentar ”Den där tog du alldeles för tidigt” direkt vid bordet?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Som beröm för att han hann fånga en ovanlig rörelse innan bussen körde vidare"
+        },
+        {
+         "id": "b",
+         "text": "Som en hård teknisk sågning av hans slutartid, skärpa och tajming"
+        },
+        {
+         "id": "c",
+         "text": "Som en stillsam fråga om varför han valt svartvitt i stället för tydligare ljus"
+        },
+        {
+         "id": "d",
+         "text": "Som en lättsam pik om att han hade kommit strax före utsatt tid till mötet"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_AFTER_MEETING",
+       "prompt": "Vad bestämmer sig berättaren tyst för direkt efter Märtas kommentar?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att låna en bättre kamera av Tomas och ta om motivet innan inlämningen"
+        },
+        {
+         "id": "b",
+         "text": "Att hoppa över både inlämningen till utställningen och nästa veckas möte"
+        },
+        {
+         "id": "c",
+         "text": "Att fråga Lena om hjälp med att beskära bort reflexerna i bussrutan"
+        },
+        {
+         "id": "d",
+         "text": "Att lämna kvar sitt fotografi på bordet som en gest till klubben"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_AFTER_MEETING",
+       "prompt": "Varför stannar berättaren kvar i pentryt och sköljer kaffekopparna efter mötet?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han hade lovat de andra medlemmarna att ansvara för kaffet denna kväll"
+        },
+        {
+         "id": "b",
+         "text": "Han hoppades få en chans att tala ensam med Märta om hennes kritik"
+        },
+        {
+         "id": "c",
+         "text": "Han ville slippa gå ut genom porten samtidigt som alla andra"
+        },
+        {
+         "id": "d",
+         "text": "Han hade glömt sin jacka i pentryt och letade efter den där inne"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_REFLECTION_CLUE",
+       "prompt": "Vad pekar Märta på i det vänstra hörnet när hon håller utskriften mot ljuset?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En svag repa i fotopappret som gör den mörka delen svår att uppfatta"
+        },
+        {
+         "id": "b",
+         "text": "En svag spegling av Samis huvud och kamera i bussrutan"
+        },
+        {
+         "id": "c",
+         "text": "En reflex av bussens linjesiffra i regnvattnet på trottoaren nedanför"
+        },
+        {
+         "id": "d",
+         "text": "Kvinnans ansikte som syns helt tydligt mellan dropparna på glaset"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "number_answer",
+       "part": "end",
+       "exclusionGroup": "F_REFLECTION_CLUE",
+       "prompt": "Under hur många av sina första år som fotograf brukade Märta själv fotografera bakom fönster, staket eller halvöppna dörrar? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "3"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_NEW_MEANING",
+       "prompt": "Vad erkänner Sami när Märta frågar vad han gjorde efter att han tog bilden?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att han klev av vid hållplatsen men aldrig vågade be kvinnan om lov"
+        },
+        {
+         "id": "b",
+         "text": "Att han inte tryckte på stoppknappen utan satt kvar till nästa hållplats"
+        },
+        {
+         "id": "c",
+         "text": "Att han raderade de övriga bilderna från bussen innan han kom hem"
+        },
+        {
+         "id": "d",
+         "text": "Att han försökte redigera bort sin egen spegling innan han skrev ut fotot"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_NEW_MEANING",
+       "prompt": "Varför får Märtas kommentar ”Den där tog du alldeles för tidigt” ny innebörd i slutet?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Sami inser att hon inte sågade tekniken utan kände igen hans tvekan bakom glaset"
+        },
+        {
+         "id": "b",
+         "text": "Sami förstår att bilden hade blivit betydligt skarpare om han tagit den senare på kvällen"
+        },
+        {
+         "id": "c",
+         "text": "Sami märker att hon ville att han skulle åka tillbaka och fotografera hållplatsen igen"
+        },
+        {
+         "id": "d",
+         "text": "Sami upptäcker att hon hade blandat ihop hans utskrift med Tomas bild på måsen"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad visar Samis sista fråga till Märta – ”Får jag lämna den här till på torsdag?”?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att han vill ge bort utskriften till Märta eftersom han själv inte vill ha den kvar"
+        },
+        {
+         "id": "b",
+         "text": "Att han ser sitt fotografi med andra ögon och överväger att ställa ut det"
+        },
+        {
+         "id": "c",
+         "text": "Att han vill låna klubbens skrivare på torsdag för att justera bildens kontrast"
+        },
+        {
+         "id": "d",
+         "text": "Att han fortfarande skäms och vill lämna in fotot i hemlighet utan att delta"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testId": "P002",
+   "title": "Vad heter den där delen?",
+   "blocks": [
+    {
+     "textId": "T001",
+     "blockId": "Block_1",
+     "title": "Vad heter den där delen?",
+     "instructions": "Läs reportaget och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna. På kortsvar skriver du ett ord ur texten eller en siffra.",
+     "textType": "Sakprosa / Reportage",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Vad heter den där delen?\" (originaltext för SVA 2). Reportaget, cykelverkstaden och personerna är fiktiva.",
+     "content": "Regnet trummar mot plåttaket i cykelverkstaden en tisdagsmorgon i oktober. Klockan har knappt passerat åtta när mekanikern Farid lyfter upp en mörkgrön pendlarcykel i mekstället. Han har bara arbetat i Sverige i fyra månader, men bakom sig har han tolv års erfarenhet av cykelreparationer från sin egen verkstad innan han flyttade hit.\n\nKunden har skrivit på inlämningslappen att växlarna ”klickar och hoppar” sedan cykeln välte i cykelstället utanför stationen. Farid snurrar långsamt på pedalerna och böjer sig ned bakom bakhjulet. Det tar honom mindre än trettio sekunder att se felet. Själva bakväxeln sitter snett inåt mot ekrarna eftersom det lilla aluminiumfästet mellan ramen och bakväxeln har fått en smäll och böjts inåt.\n\nFarid skruvar loss den trasiga biten och går bort till reservdelsdatorn där kollegan Maja sitter och går igenom dagens jobb. Han vet exakt hur delen fungerar och varför den måste bytas i stället för att bara böjas tillbaka – aluminium försvagas när det riktas flera gånger. Problemet är ett annat: han kommer inte ihåg vad delen heter på svenska.\n\n– Maja, jag behöver en ny sådan här till pendlarcykeln, säger Farid och ritar en liten krokig form i luften med fingrarna. Den lilla platta metallbiten som håller bakväxeln fast i ramen. Den som brukar gå av eller böja sig om cykeln ramlar åt höger.\n\nMaja lutar sig närmare skärmen och söker i reservdelskatalogen. Det finns hundratals små fästen för olika rammodeller. Hon klickar upp en skiss på en klämma till kedjeskyddet och vänder skärmen mot honom.\n\n– Menar du ett fästbleck till kedjeskyddet? frågar hon.\n\nFarid skakar på huvudet och försöker beskriva skruvhålen och hur delen sitter alldeles intill bakhjulets axel. Maja söker vidare och får upp en annan skiss, men det stämmer inte heller. Till slut hämtar Farid den böjda aluminiumbiten från arbetsbänken och lägger den bredvid tangentbordet.\n\n– Aha, ett växelöra! säger Maja genast och ler.\n\nMed ordet växelöra kommer hon direkt in i rätt kategori i katalogen. Där jämför hon rammodellen på arbetsordern med skruvhålen på den gamla delen för att välja rätt variant. När hon ser artikelnumret nickar hon, går ut till verkstadens eget lager och kommer tillbaka med rätt reservdel i en liten plastpåse. Tjugo minuter senare sitter det nya växelörat på plats på den mörkgröna cykeln, växeln löper tyst genom alla lägen och kedjan ligger helt rakt.\n\nKlockan fyra samma eftermiddag ringer klockan över ytterdörren. Kunden Oskar kliver in med cykelhjälmen under armen för att hämta sin cykel. Det är Maja som står bakom disken och rullar fram den ur stället.\n\n– Den är helt klar nu, säger Maja rutinerat och kastar en snabb blick på arbetsordern. Det visade sig att ditt växelöra hade fått en smäll vid fallet. Vi demonterade bakväxeln, bytte ut det deformerade växelörat mot ett nytt med rätt infästning och efterjusterade ändlägena så att växelarmen linjerar med kassetten igen.\n\nOskar blinkar två gånger och ser ner på kvittot i handen. Han nickar artigt, men axlarna spänns.\n\n– Jaha… okej, säger han tveksamt. Så det var alltså inte bara att kedjan hoppade av? Är det något jag behöver tänka på?\n\nFarid, som står bredvid och torkar av en skiftnyckel, märker direkt att kunden har tappat bort sig bland orden. Han kliver fram till bakhjulet och pekar med ett finger på den blanka lilla aluminiumbiten precis ovanför bakväxeln.\n\n– Titta här, säger Farid lugnt. När din cykel välte i cykelstället tog den här lilla metallbiten smällen i stället för hela cykelramen. Den är byggd för att böja sig först, ungefär som en säkring, så att ramen inte spricker.\n\nOskar lutar sig fram och följer Farids finger.\n\n– När biten blev sned hamnade växeln lite för nära hjulet, fortsätter Farid. Därför hoppade kedjan när du växlade. Nu har vi skruvat dit en ny, rak bit. Allt sitter stadigt och du kan cykla hem precis som vanligt.\n\nAxlarna på Oskar sjunker direkt.\n\n– Nu fattar jag! Vad skönt att höra. Då var det ju tur att just den lilla biten tog smällen.\n\nNär ytterdörren stängs bakom kunden skrattar Maja till bakom disken.\n\n– I morse letade du efter mitt ord, säger hon till Farid. Och nu behövde jag din förklaring.\n\nDe två situationerna under samma arbetsdag visar något som ofta glöms bort när man pratar om yrkesspråk. Ett språk är inte automatiskt ”bättre” bara för att det innehåller exakta facktermer, men inte heller automatiskt sämre. Vid reservdelsdatorn sparade ordet växelöra tid och minskade risken för en felbeställning mellan två yrkespersoner. Vid kunddisken skapade samma fackord i stället osäkerhet – tills delen översattes till något kunden kunde se och begripa med egna ögon.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_FARID_BACKGROUND",
+       "prompt": "Hur många års erfarenhet av cykelreparationer har Farid från sin egen verkstad innan han flyttade till Sverige? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "12"
+       ]
+      },
+      {
+       "id": "Q002",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_FARID_BACKGROUND",
+       "prompt": "Vad har hänt med pendlarcykeln innan den lämnades in till verkstaden?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den kördes på av en bil så att bakhjulet blev helt skevt"
+        },
+        {
+         "id": "b",
+         "text": "Den välte i cykelstället utanför stationen så att växlarna började klicka och hoppa"
+        },
+        {
+         "id": "c",
+         "text": "Den stod ute i regnet tills kedjan rostade fast i bakhjulet"
+        },
+        {
+         "id": "d",
+         "text": "Den fick punktering på vägen till jobbet och skadades då"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q003",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_BENT_PART",
+       "prompt": "Komplettera med ett ord ur inledningen: Farid böjer sig ned bakom bakhjulet och ser att bakväxeln sitter snett inåt mot ___.",
+       "points": 1,
+       "acceptedAnswers": [
+        "ekrarna"
+       ]
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_BENT_PART",
+       "prompt": "Varför vill Farid byta ut den böjda delen i stället för att böja tillbaka den?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Verkstaden tjänar mer på att sälja helt nya delar"
+        },
+        {
+         "id": "b",
+         "text": "Aluminium försvagas när det riktas tillbaka flera gånger efter en smäll"
+        },
+        {
+         "id": "c",
+         "text": "Den trasiga delen gick rakt av i två lösa bitar"
+        },
+        {
+         "id": "d",
+         "text": "Det saknas specialverktyg i verkstaden som passar just den här mörkgröna rammodellen"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilket problem möter Farid när han går bort till Maja vid reservdelsdatorn?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han är osäker på om felet sitter i kedjan eller växeln"
+        },
+        {
+         "id": "b",
+         "text": "Han förstår inte datorns sökprogram på engelska"
+        },
+        {
+         "id": "c",
+         "text": "Han vet hur delen fungerar men kommer inte ihåg vad den heter på svenska"
+        },
+        {
+         "id": "d",
+         "text": "Han har glömt inlämningslappen med kundens namn och telefonnummer borta vid mekstället"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_CATALOG_SEARCH",
+       "prompt": "Varför hittar Maja först fel del i reservdelskatalogen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Farid uppger fel cykelmärke och rammodell vid sökningen"
+        },
+        {
+         "id": "b",
+         "text": "Det finns hundratals fästen och hans beskrivning passar på flera delar"
+        },
+        {
+         "id": "c",
+         "text": "Leverantörens reservdelskatalog saknar skisser på små delar som sitter nära bakhjulet"
+        },
+        {
+         "id": "d",
+         "text": "Maja råkar söka bland delar till framgaffeln i stället"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_CATALOG_SEARCH",
+       "prompt": "Hur löser Farid och Maja missförståndet vid datorn?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Farid slår upp ordet i ett lexikon på sin mobil"
+        },
+        {
+         "id": "b",
+         "text": "Maja ringer leverantören för att fråga om delen"
+        },
+        {
+         "id": "c",
+         "text": "Farid hämtar den böjda delen och lägger den bredvid tangentbordet"
+        },
+        {
+         "id": "d",
+         "text": "De går ut till mekstället tillsammans och fotograferar bakväxeln ur flera olika vinklar"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_STORAGE_PICK",
+       "prompt": "Hur väljer Maja exakt rätt variant när hon väl kommer in i rätt kategori i katalogen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon väljer den billigaste modellen och beställer den direkt"
+        },
+        {
+         "id": "b",
+         "text": "Hon jämför rammodellen på arbetsordern med skruvhålen på den gamla delen"
+        },
+        {
+         "id": "c",
+         "text": "Hon mäter kedjan och räknar växlarna på bakhjulets kassett"
+        },
+        {
+         "id": "d",
+         "text": "Hon ringer kunden för att fråga vilken årsmodell cykeln har"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q009",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "D_STORAGE_PICK",
+       "prompt": "Hur många minuter senare sitter den nya delen på plats på pendlarcykeln? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "20"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_OSKAR_REACTION",
+       "prompt": "Komplettera med ett ord ur mellandelen: När kunden Oskar kliver in i verkstaden har han ___ under armen.",
+       "points": 1,
+       "acceptedAnswers": [
+        "cykelhjälmen"
+       ]
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_OSKAR_REACTION",
+       "prompt": "Hur reagerar Oskar på Majas tekniska beskrivning av reparationen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han blir arg för att de bytt delen utan att ringa först"
+        },
+        {
+         "id": "b",
+         "text": "Han blir lättad direkt och tackar för genomgången"
+        },
+        {
+         "id": "c",
+         "text": "Han blir spänd och osäker på vad som gjorts och om han måste tänka på något"
+        },
+        {
+         "id": "d",
+         "text": "Han avbryter henne och ber i stället om en skriftlig ordlista över alla tekniska termer"
+        }
+       ],
+       "correctOptionId": "c"
+      },
+      {
+       "id": "Q012",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_FARID_EXPLAINS",
+       "prompt": "Komplettera med ett ord ur avslutningen: När Farid märker att Oskar har tappat bort sig bland orden står han bredvid och torkar av en ___.",
+       "points": 1,
+       "acceptedAnswers": [
+        "skiftnyckel"
+       ]
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_FARID_EXPLAINS",
+       "prompt": "Vad jämför Farid den lilla metallbiten med när han förklarar dess funktion för Oskar?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "En fjäder som dämpar stötar över trottoarkanter"
+        },
+        {
+         "id": "b",
+         "text": "En säkring, eftersom metallbiten böjer sig först så att ramen skyddas"
+        },
+        {
+         "id": "c",
+         "text": "En bromskloss som slits ut i uppförsbackar"
+        },
+        {
+         "id": "d",
+         "text": "Ett extra säkerhetslås som hindrar bakhjulet från att lossna om en skruv går av"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_MAJA_REFLECTION",
+       "prompt": "Vad menar Maja när hon säger ”I morse letade du efter mitt ord. Och nu behövde jag din förklaring”?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att Farid borde sköta alla kundsamtal framöver"
+        },
+        {
+         "id": "b",
+         "text": "Att bådas sätt att uttrycka sig behövdes i varsin situation under dagen"
+        },
+        {
+         "id": "c",
+         "text": "Att de måste skriva en ordlista till i morgon"
+        },
+        {
+         "id": "d",
+         "text": "Att kunden Oskar borde ha lärt sig grundläggande cykeltermer innan han kom in"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_MAJA_REFLECTION",
+       "prompt": "Vilken nytta gjorde fackordet vid reservdelsdatorn, enligt det sista stycket?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Det gjorde att verkstaden kunde sänka priset på reparationen och lämna rabatt till kunden"
+        },
+        {
+         "id": "b",
+         "text": "Det sparade tid och minskade risken för en felbeställning"
+        },
+        {
+         "id": "c",
+         "text": "Det visade kunden att verkstaden bara använde originaldelar direkt från tillverkaren"
+        },
+        {
+         "id": "d",
+         "text": "Det gjorde det helt onödigt att jämföra den trasiga delen med katalogen på skärmen"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken är reportagets huvudsakliga poäng om yrkesspråk?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Exakta facktermer bör alltid undvikas i en verkstad"
+        },
+        {
+         "id": "b",
+         "text": "Om fackord eller vardagsspråk fungerar bäst beror på mottagaren och situationen"
+        },
+        {
+         "id": "c",
+         "text": "Erfarna mekaniker klarar sig alltid helt utan fackord"
+        },
+        {
+         "id": "d",
+         "text": "Kunder föredrar alltid tekniska termer för att känna trygghet"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    },
+    {
+     "textId": "T002",
+     "blockId": "Block_2",
+     "title": "Vad räknas som en lyckad lagning? (Text A & Text B)",
+     "instructions": "Läs arrangörens rapport (Text A) och deltagarens berättelse (Text B) och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna. På kortsvar skriver du ett ord ur texten eller en siffra.",
+     "textType": "Sakprosa / Parvisa texter (rapport & berättelse)",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Vad räknas som en lyckad lagning?\" (originaltext för SVA 2, fingerad verksamhetsrapport och deltagarberättelse).",
+     "content": "Vad räknas som en lyckad lagning?\n\nText A – Kort resultatrapport till styrelsen för Föreningen Återbruk\nAv Karin, samordnare för reparationskvällen\n\nDen 14 november arrangerade vi höstens öppna reparationskväll i medborgarhusets textilverkstad med hjälp av föreningsbidraget på 4 500 kronor. Bidraget täckte lokalhyra, fika, symaskinsnålar, tråd samt reservdelar i form av knappar och dragkedjor. Under kvällen, som pågick mellan klockan 17.30 och 21.00, deltog 18 besökare och 5 frivilliga handledare.\n\nVid incheckningen registrerades totalt 19 inlämnade plagg, främst ytterjackor, jeans och stickade tröjor. Som vid tidigare tillfällen förde vi en enkel resultatlista vid utgången. Räkningen avslutades när lokalen stängde klockan 21.00. För att ett plagg skulle få ett kryss i kolumnen ”färdiglagat” krävdes att lagningen var helt avslutad på plats så att deltagaren kunde ta med sig plagget hem färdigt att använda samma kväll.\n\nEnligt denna räkning blev 14 av 19 plagg färdiglagade under kvällen. De återstående 5 plaggen var mer tidskrävande arbeten som inte hann slutföras före stängning. Att vi redovisar just färdiga plagg vid stängningsdags beror på att styrelsen behöver ett tydligt och jämförbart mått mellan olika kvällar när nästa års bidrag ska fördelas. Med 14 färdiga lagningar på tre och en halv timme bedömer jag att kvällen gav god utdelning i förhållande till kostnaden.\n\nText B – Min vinterjacka och söndagen efteråt\nAv Hanna, deltagare på reparationskvällen\n\nNär dragkedjan på min vinterjacka gav upp i slutet av oktober var jag nära att köpa en ny. Jackan var annars hel och varm, men varje gång jag tittade på den trasiga kedjan kändes uppgiften övermäktig. Jag äger visserligen en gammal symaskin hemma i garderoben, men jag har bara vågat använda den till raka gardinfållar. Att sprätta upp ett fodrat ytterplagg själv verkade som ett säkert sätt att förstöra jackan helt.\n\nDärför anmälde jag mig till reparationskvällen i medborgarhuset. Jag kom dit strax efter halv sex med jackan i en tygkasse och fick plats bredvid en pensionerad sömmerska som hette Birgit. Det jag uppskattade mest var att hon inte tog över arbetet åt mig. I stället visade hon hur man sprättar försiktigt utan att skada fodertyget, hur man väljer rätt längd på den nya dragkedjan och hur man nålar fast tyget så att det inte drar sig snett under pressarfoten.\n\nArbetet med att sprätta och nåla tog mycket längre tid än jag hade trott. Först klockan 20.20 kunde jag sätta mig vid symaskinen och börja sy min första söm längs vänstersidan. Jag fick sprätta upp en bit två gånger när sömmen hamnade för nära tänderna, men till slut satt den rakt. När jag drog upp dragkedjan för att prova hur den nålade högersidan låg såg jag något som fick mig att skratta till: Höger framficka satt två centimeter högre än vänster, och nederkanterna låg också i otakt. Birgit nickade och visade hur man markerar både nederkant och krage med knappnålar innan man syr andra sidan, så att jackans båda halvor hamnar på exakt samma höjd. När lamporna blinkade för stängning klockan nio var vänstersidan helt färdig, medan högersidan fortfarande var nålad.\n\nPå vägen hem i busskuren kände jag mig först lite snopen. Jag hade ju kommit dit med en trasig jacka och gick hem med en jacka som fortfarande inte gick att stänga. Men i väskan låg den lilla lappen där jag hade ritat upp Birgits tre steg och skrivit upp vilken pressarfot jag skulle använda.\n\nPå söndagseftermiddagen plockade jag fram min egen symaskin på köksbordet. Utan torsdagskvällens genomgång hade jag aldrig vågat börja, men nu kände jag igen varje moment. Jag bytte till blixtlåspressarfot, kontrollerade markeringarna vid nederkanten och kragen och sydde sakta ned längs högersidan. När jag drog upp dragkedjan första gången gled den rakt och jämnt ända upp till hakan.\n\nFör mig var reparationskvällen en fullträff, även om jag lämnade lokalen med ett halvfärdigt arbete och fick jackan att fungera först på söndagen. Om någon volontär hade lagat jackan åt mig medan jag drack kaffe hade jag visserligen fått hem den snabbare, men nästa gång hade jag stått lika hjälplös igen. När jag tog på mig jackan på måndagen fastnade dragkedjan halvvägs. Förr hade jag dragit hårdare. Nu såg jag direkt att fodret kommit emellan.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_EVENT_STATS",
+       "prompt": "Vad gick föreningsbidraget på 4 500 kronor till, enligt Karins rapport?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Inköp av nya symaskiner och arvode till handledarna"
+        },
+        {
+         "id": "b",
+         "text": "Lokalhyra, fika, nålar, tråd samt knappar och dragkedjor"
+        },
+        {
+         "id": "c",
+         "text": "Annonsering i tidningen och tryckta syinstruktioner"
+        },
+        {
+         "id": "d",
+         "text": "Hyra av textilverkstaden samt inköp av begagnade vinterjackor till föreningens medlemmar"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q002",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_EVENT_STATS",
+       "prompt": "Hur många besökare deltog i reparationskvällen enligt Text A? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "18"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "B_COUNTING_RULE",
+       "prompt": "Hur många av de 19 inlämnade plaggen blev färdiglagade under kvällen enligt Text A? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "14"
+       ]
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_COUNTING_RULE",
+       "prompt": "Varför hann vissa plagg inte bli färdiglagade före stängning, enligt Karin?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Deltagarna kom för sent till incheckningen så att arbetet knappt hann börja"
+        },
+        {
+         "id": "b",
+         "text": "De var mer tidskrävande arbeten som inte hann slutföras före stängning"
+        },
+        {
+         "id": "c",
+         "text": "Föreningens dragkedjor och knappar tog slut redan under första timmen"
+        },
+        {
+         "id": "d",
+         "text": "De frivilliga handledarna räckte inte till för att hjälpa alla besökare i lokalen"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Varför redovisar Karin just antalet färdiga plagg vid stängningsdags till styrelsen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Styrelsen vill ha ett jämförbart mått mellan olika kvällar när bidrag fördelas"
+        },
+        {
+         "id": "b",
+         "text": "Föreningen måste annars betala tillbaka bidraget"
+        },
+        {
+         "id": "c",
+         "text": "Styrelsen vill se vilka handledare som är snabbast"
+        },
+        {
+         "id": "d",
+         "text": "Deltagarna måste betala en extra avgift för varje plagg som inte hinner slutföras i tid"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_HANNA_START",
+       "prompt": "Varför vågade Hanna inte byta dragkedjan på vinterjackan själv från början?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon saknade symaskin och hade aldrig sytt för hand"
+        },
+        {
+         "id": "b",
+         "text": "Hon hade bara sytt raka gardinfållar och trodde att hon skulle förstöra jackan"
+        },
+        {
+         "id": "c",
+         "text": "Hon hade redan försökt sprätta upp jackan tidigare och råkat klippa hål i yttertyget"
+        },
+        {
+         "id": "d",
+         "text": "Hon visste inte var man köper en ny dragkedja"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_HANNA_START",
+       "prompt": "Vad uppskattade Hanna mest med handledaren Birgit?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att Birgit snabbt bytte dragkedjan åt henne"
+        },
+        {
+         "id": "b",
+         "text": "Att Birgit visade varje moment i stället för att ta över arbetet"
+        },
+        {
+         "id": "c",
+         "text": "Att Birgit lånade ut sin egen symaskin över helgen"
+        },
+        {
+         "id": "d",
+         "text": "Att Birgit lät henne gå före i kön så att hon hann börja sy redan före halv sex"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_SEWING_MOMENT",
+       "prompt": "Varför kom Hanna inte i gång med sin första söm förrän klockan 20.20?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Alla symaskiner var upptagna de första timmarna"
+        },
+        {
+         "id": "b",
+         "text": "Arbetet med att sprätta och nåla tog mycket längre tid än hon hade trott"
+        },
+        {
+         "id": "c",
+         "text": "Hon kom sent och fick vänta på en handledare"
+        },
+        {
+         "id": "d",
+         "text": "De upptäckte att den nya dragkedjan saknades och fick hämta en från förrådet"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q009",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "D_SEWING_MOMENT",
+       "prompt": "Hur många centimeter högre satt höger framficka än vänster när Hanna provade den nålade sidan? Svara med en siffra.",
+       "points": 1,
+       "acceptedAnswers": [
+        "2"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_HEIGHT_LESSON",
+       "prompt": "Vad lärde sig Hanna när hon provade den nålade högersidan mot vänstersidan?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att man alltid börjar sy dragkedjan uppifrån kragen och nedåt"
+        },
+        {
+         "id": "b",
+         "text": "Att man markerar nederkant och krage med nålar så att sidorna hamnar på samma höjd"
+        },
+        {
+         "id": "c",
+         "text": "Att det går fortare att sy utan nålar om man sträcker tyget"
+        },
+        {
+         "id": "d",
+         "text": "Att dragkedjan var för kort och därför måste bytas ut igen"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_HEIGHT_LESSON",
+       "prompt": "Hur långt hade Hanna hunnit med jackan när lamporna blinkade för stängning klockan nio?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon hade bara hunnit sprätta loss gamla kedjan"
+        },
+        {
+         "id": "b",
+         "text": "Vänstersidan var färdigsydd, medan högersidan fortfarande bara var nålad"
+        },
+        {
+         "id": "c",
+         "text": "Båda sidorna var färdigsydda men fick sprättas upp igen eftersom fickorna satt snett"
+        },
+        {
+         "id": "d",
+         "text": "Hela kedjan satt fast men kragen saknades"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_SUNDAY_FINISH",
+       "prompt": "Hur kände sig Hanna på vägen hem i busskuren, och vad hade hon med sig i väskan?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon var arg över att lokalen stängde tidigt men hade med sig en extra dragkedja från förrådet"
+        },
+        {
+         "id": "b",
+         "text": "Hon kände sig lite snopen men hade med sig en lapp där hon hade ritat upp Birgits tre steg"
+        },
+        {
+         "id": "c",
+         "text": "Hon var helt säker på att ge upp men hade lånat med sig en tryckt sybok från textilverkstaden"
+        },
+        {
+         "id": "d",
+         "text": "Hon var lättad över att slippa sy mer men hade fått med sig numret till en lokal skräddare"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_SUNDAY_FINISH",
+       "prompt": "Komplettera med ett ord ur avslutningen: Hemma på söndagen bytte Hanna till ___ på sin egen symaskin innan hon sydde högersidan.",
+       "points": 1,
+       "acceptedAnswers": [
+        "blixtlåspressarfot"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_MONDAY_INSIGHT",
+       "prompt": "Vad visar händelsen på måndagen när dragkedjan fastnar halvvägs?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att Hanna ändå hade råkat sy fast högersidan alldeles för nära dragkedjans tänder"
+        },
+        {
+         "id": "b",
+         "text": "Att hon nu förstår konstruktionen och ser orsaken i stället för att dra hårdare"
+        },
+        {
+         "id": "c",
+         "text": "Att jackans foder hade gått sönder redan under torsdagskvällen när hon sprättade"
+        },
+        {
+         "id": "d",
+         "text": "Att den gamla symaskinen hemma inte klarade av att sy lika stadiga sömmar som i verkstaden"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "G_MONDAY_INSIGHT",
+       "prompt": "Komplettera med ett ord ur avslutningen: På måndagen såg Hanna direkt att ___ hade kommit emellan när dragkedjan fastnade.",
+       "points": 1,
+       "acceptedAnswers": [
+        "fodret"
+       ]
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Jämför Text A och Text B. Hur kan arrangörens siffra över färdiglagade plagg vara korrekt trots att Hannas jacka aldrig kom med i den?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Arrangören glömde anteckna Hannas jacka eftersom hon kom sent"
+        },
+        {
+         "id": "b",
+         "text": "Arrangören räknade bara plagg som blev klara före stängning, medan Hanna sydde klart på söndagen"
+        },
+        {
+         "id": "c",
+         "text": "Arrangören räknade bara plagg som handledarna sydde själva"
+        },
+        {
+         "id": "d",
+         "text": "Hannas jacka gick sönder igen på måndagen och ströks ur listan"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    },
+    {
+     "textId": "T003",
+     "blockId": "Block_3",
+     "title": "Fröken Julie (utdrag, 1888)",
+     "instructions": "Läs introduktionen, ordförklaringarna och utdraget ur August Strindbergs drama Fröken Julie och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna.",
+     "textType": "Skönlitteratur / Äldre dramatik (1888)",
+     "sourceCitation": "August Strindberg, Fröken Julie. Ett naturalistiskt sorgespel (Stockholm: Jos. Seligmanns Förlag, 1888), tryckta s. [2]–9 (öppningsrepliken står på den onumrerade sidan närmast före s. 3; PDF-s. 34–41). Digitaliserad faksimilutgåva: Kungliga biblioteket & Litteraturbanken (https://litteraturbanken.se/txt/lb999200139/lb999200139.pdf, URN: urn:nbn:se:lb-lb999200139-faksimil). Upphovsrättsfri (public domain). Första rad i utdraget: \"JEAN. I qväll är fröken Julie galen igen; komplett galen!\" (s. [2]). Sista rad i utdraget: \"JEAN bjuder sin arm och för ut fröken.\" (s. 9). Utdragets ordantal: 1 200 ord (exklusive Pluggix introduktion och ordförklaringar).",
+     "content": "[PLUGGIX INTRODUKTION — EJ DEL AV ORIGINALTEXTEN]\nUtdraget kommer från början av August Strindbergs drama Fröken Julie (1888) i ett herrgårdskök på midsommarnatten. Julie är grevens dotter, Jean är grevens betjänt i livré (uniform) och Kristin är kokerska. Grevens ridstövlar står synliga i köket. På 1880-talet kunde överordnade tilltala tjänare i tredje person (”han”), medan tjänare använde titel (”fröken”). Originalstavningen från 1888 behålls.\nOrdförklaringar: choser = nycker, påhitt; kinkblåsa = petig, kinkig person; lifstiden = medan hon levde; göra sig gemena = sänka sig under sin nivå; scottish = sällskapsdans; till tjenst = redo att lyda; blidt = vänligt.\n[SLUT PÅ PLUGGIX INTRODUKTION]\n\n--- ORIGINALTEXT (August Strindberg, Fröken Julie, 1888, s. [2]–9) ---\n\nJEAN.\nI qväll är fröken Julie galen igen; komplett galen!\n\nKRISTIN.\nSå, är han här nu?\n\nJEAN.\nJag följde grefven till station, och när jag kom tillbaka förbi logen, gick jag in och dansade, och så får jag se fröken anföra dansen med skogvaktarn. Men när hon blir mig varse, rusar hon direkt på och bjuder opp mig till damernas vals. Och sen har hon valsat så — att jag aldrig varit med om dylikt. Hon är galen!\n\nKRISTIN.\nDet har hon alltid varit, men aldrig så som de sista fjorton dagarna, sedan förlofningen slogs opp.\n\nJEAN.\nJa, hvad var det med den historien? Det var ju en fin karl, fast han inte var rik. Ack! de har så mycke choser för sig. Sätter sig vid bordsändan. Det är besynnerligt i alla fall, med en fröken, hm, att hellre vilja stanna hemma med folket, hva?, än följa sin far bort till slägtingar?\n\nKRISTIN.\nHon är väl likasom generad efter den der kalabaliken med fästmannen.\n\nJEAN.\nTroligen! Men det var en karl för sin hatt i alla fall. Vet du, Kristin, hur det gick till? Jag såg det jag, fast jag inte ville låtsas om det.\n\nKRISTIN.\nNej, såg han det?\n\nJEAN.\nJo, så gjorde jag. — De hölls på stallgårn en afton och fröken tränerade honom som hon kallade det — vet du hur det gick till? Jo, hon lät honom springa öfver ridspöet som en hund man lär hoppa. Han sprang två gånger och fick ett rapp för hvarje gång; men tredje gången tog han ridspöet ur handen på henne, bröt det i tusen bitar; och så gick han.\n\nKRISTIN.\nGick det till på det viset! Nej, hvad han säger!\n\nJEAN.\nJa, så var det med den saken! — Men hvad kan du nu ha för godt att ge mig, Kristin?\n\nKRISTIN lägger upp ur pannan och sätter för Jean. Åh, det är en smula njure bara, som jag skar ur kalfsteken!\n\nJEAN luktar på maten.\nSkönt! Det är min stora délice! Känner på tallriken. Men du kunde ha värmt tallriken!\n\nKRISTIN.\nHan är då kinkigare än sjelfva grefven, när han sätter till. Drar honom smeksamt i håret.\n\nJEAN ond.\nNej du får inte lugga mig! Du vet hur ömtålig jag är.\n\nKRISTIN.\nSå, så, det var bara kärlek vet han ju!\n\nJEAN äter. KRISTIN drar upp en butelj öl.\n\nJEAN.\nÖl, på midsommarafton; nej, tack ska du ha! Då har jag bättre sjelf. Öppnar en bordslåda och tar fram en butelj rödvin med gult lack. Gula lacket, ser du! — Ge mig nu ett glas! Ett fotglas förstås, när man dricker pur!\n\nKRISTIN återvänder till spisen och sätter på en liten kastrull. Gud bevare den som skulle få honom till man! En sån kinkblåsa!\n\nJEAN.\nÅh prat! Du blef nog glad om du fick en sån fin karl som jag; och jag tror inte du haft skada af att man kallar mig din fästman! Smakar vinet. Bra! mycket bra! Bara lite för lite tempereradt! Värmer glaset med handen. Det här köpte vi i Dijon. Och det stod till fyra francs litern utan glas; och så kommer tullen till! — Hvad kokar du nu? som luktar så infernaliskt!\n\nKRISTIN.\nÅh det är något fanstyg, som fröken Julie skall ha åt Diana.\n\nJEAN.\nDu ska uttrycka dig vårdadt, Kristin! Men hvad ska du stå och koka åt hundrackan på helgdagsafton? Är den sjuk, hva?\n\nKRISTIN.\nJa, den är sjuk! Hon har smugit sig ut med grindstugans mops — och nu är det på tok — och se, det vill inte fröken veta af.\n\nJEAN.\nFröken är allt högfärdig i somliga fall och för litet stolt i andra, alldeles som grefvinnan i lifstiden. Hon trifdes bäst i köket och lagårn, men hon ville aldrig åka efter en häst; hon gick med smutsiga manchetter, men skulle ha grefvekronan i knapparna. — Fröken, för att nu tala om henne, tar inte vara på sig och sin person. Jag skulle vilja säga, att hon inte är fin. Nyss när hon dansa på logen så röck hon skogvaktarn från Annas sida och bjöd opp honom sjelf. Inte skulle vi göra på det viset; men så är det när herrskap ska göra sig gemena — så bli de gemena! — Men ståtlig är hon! Praktfull! Ah! Såna axlar! och — etcetera!\n\nKRISTIN.\nÅh ja, skryt lagom! Jag har hört hvad Clara säger jag, som har klädt henne.\n\nJEAN.\nAsch, Clara! Ni är alltid afundsjuka på hvarann! Jag som har varit ute och ridit med henne... Och så hon dansar sedan!\n\nKRISTIN.\nHör nu Jean! vill han inte dansa med mig, när jag blir färdig?\n\nJEAN.\nJo, naturligtvis vill jag det.\n\nKRISTIN.\nLofvar han det då?\n\nJEAN.\nLofvar? När jag säger att jag gör det, så gör jag det! Nu ska du emellertid ha tack för mat. Det var mycket skönt! Slår korken i buteljen.\n\nFRÖKEN i dörren, talar utåt.\nJag är straxt tillbaka! Gå på ni så länge!\n\nJEAN smyger buteljen i bordslådan; reser sig aktningsfullt.\n\nFRÖKEN in; fram till Kristin vid spegeln. Nå! är du i ordning?\n\nKRISTIN tecknar att JEAN är närvarande.\n\nJEAN galant.\nÄr det hemligheter damerna ha för sig?\n\nFRÖKEN slår honom i ansigtet med näsduken. Det är nyfiken!\n\nJEAN.\nAh, hvad det luktade godt af den violetten!\n\nFRÖKEN kokett.\nOförskämdt! Förstår han sig på parfymer också? Dansa, det kan han bra... så, inte titta! gå sin väg\n\nJEAN näsvist, artigt.\nÄr det någon trollsoppa på midsommarnatten som damerna koka? Någonting att spå med i lyckans stjerna, der man får se den tillkommande!\n\nFRÖKEN skarpt.\nFår han se den, så ska han ha starka ögon! Till Kristin. Slå opp på en halfbutelj och korka väl. — Kom nu och dansa en scottish med mig, Jean...\n\nJEAN dröjande.\nJag vill inte vara oartig mot någon, men den här dansen hade jag lofvat Kristin...\n\nFRÖKEN.\nNå, hon kan ju få en annan; eller hur, Kristin? Vill du inte låna ut Jean åt mig?\n\nKRISTIN.\nDet beror inte på mig, det. Om fröken är så nedlåtande, så passar det sig inte att han säger nej. Gå han, bara! och tacka till för äran.\n\nJEAN.\nUppriktigt taladt, men utan att vilja såra, så undrar jag ändå om det är klokt af fröken Julie att dansa två gånger efter hvarann med samma kavaljer, i synnerhet som det här folket inte är sent att ge tydningar...\n\nFRÖKEN brusar upp.\nHvad för slag? Hvad för slags tydningar? Hvad menär han?\n\nJEAN undfallande.\nEfter fröken inte vill förstå, så måste jag tala tydligare. Det ser illa ut att föredra en af sina underhafvande för andra som vänta samma ovanliga ära...\n\nFRÖKEN.\nAtt föredra! Hvilka tankar! Jag är förvånad! Jag, husets herrskarinna, hedrar folkets dans med min närvaro, och när jag nu verkligen vill dansa, så vill jag dansa med en som kan föra, så att jag slipper bli utsatt för löje.\n\nJEAN.\nSom fröken befaller! Jag är till tjenst!\n\nFRÖKEN blidt.\nTag det inte så nu att jag befaller! I afton äro vi ju till fest som glada menskor och lägga bort all rang! Så, bjud mig armen nu! — Var inte orolig, Kristin! Jag ska inte ta din fästman ifrån dig!\n\nJEAN bjuder sin arm och för ut fröken.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_DANCE_REPORT",
+       "prompt": "Varför kallar Jean fröken Julie ”komplett galen” när han kommer in i köket?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon vägrade följa med greven och låste in sig på sitt rum"
+        },
+        {
+         "id": "b",
+         "text": "Hon dansade med skogvaktaren och rusade sedan på Jean för att bjuda upp honom"
+        },
+        {
+         "id": "c",
+         "text": "Hon bjöd in släktingar till gården utan att meddela köket"
+        },
+        {
+         "id": "d",
+         "text": "Hon befallde tjänstefolket att avbryta dansen på logen"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q002",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_DANCE_REPORT",
+       "prompt": "Hur många dagar har gått sedan fröken Julies förlovning bröts, enligt Kristin? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "14"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_ENGAGEMENT_STORY",
+       "prompt": "Vad berättar Jean hände nere på stallgården när förlovningen bröts?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Fästmannen krävde pengar och blev bortkörd"
+        },
+        {
+         "id": "b",
+         "text": "Julie lät fästmannen hoppa över ridspöet tills han bröt av det och gick"
+        },
+        {
+         "id": "c",
+         "text": "Julie glömde mötet så fästmannen reste hem"
+        },
+        {
+         "id": "d",
+         "text": "Fästmannen tappade tålamodet när Julie hellre ville stanna hemma och dansa på logen"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "fill_in_blank",
+       "part": "intro",
+       "exclusionGroup": "B_ENGAGEMENT_STORY",
+       "prompt": "Komplettera med ett ord ur inledningen: Kristin serverar Jean mat ur stekpannan – en smula ___ som hon skurit ur kalvsteken.",
+       "points": 1,
+       "acceptedAnswers": [
+        "njure"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad antyder Kristins replik ”Han är då kinkigare än sjelfva grefven” om Jean?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att Jean knappt äter något på kvällarna"
+        },
+        {
+         "id": "b",
+         "text": "Att Jean ställer herrskapslika krav på serveringen trots sin ställning som betjänt"
+        },
+        {
+         "id": "c",
+         "text": "Att greven och Jean ofta äter ihop i köket"
+        },
+        {
+         "id": "d",
+         "text": "Att Jean är nervös för att greven ska återvända till herrgården innan maten är slut"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q006",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "C_WINE_SCENE",
+       "prompt": "Hur mycket kostade vinet från Dijon per liter utan glas, enligt Jean? Svara med en siffra.",
+       "points": 1,
+       "acceptedAnswers": [
+        "4"
+       ]
+      },
+      {
+       "id": "Q007",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_WINE_SCENE",
+       "prompt": "Varför kokar Kristin något i en liten kastrull på spisen, enligt hennes svar till Jean?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon lagar en sen soppa åt grevens gäster"
+        },
+        {
+         "id": "b",
+         "text": "Hon kokar en brygd åt fröken Julies sjuka hund Diana"
+        },
+        {
+         "id": "c",
+         "text": "Hon värmer kryddat rödvin åt Jean i köket"
+        },
+        {
+         "id": "d",
+         "text": "Hon förbereder en gammal huskur åt skogvaktaren som har skadat sig under dansen"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_JEAN_CRITICISM",
+       "prompt": "Vad menar Jean när han säger att fröken Julie ”inte är fin”?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att hon inte klär sig tillräckligt fint på logen"
+        },
+        {
+         "id": "b",
+         "text": "Att hon inte slår vakt om sin värdighet utan rycker skogvaktaren från Anna"
+        },
+        {
+         "id": "c",
+         "text": "Att hon vägrar hälsa på tjänstefolket hemma"
+        },
+        {
+         "id": "d",
+         "text": "Att hon saknar egna pengar och därför tvingas stanna hemma under midsommarnatten"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q009",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_JEAN_CRITICISM",
+       "prompt": "Komplettera med ett ord ur mellandelen: Kristin säger att hon hört vad ___ berättar om fröken Julie.",
+       "points": 1,
+       "acceptedAnswers": [
+        "Clara"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_JULIE_ENTERS",
+       "prompt": "Vad märks direkt på Jeans beteende när fröken Julie kliver in i köket?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han fortsätter tala lika kritiskt om henne"
+        },
+        {
+         "id": "b",
+         "text": "Han gömmer vinet, reser sig aktningsfullt och slår om till ett artigt tonläge"
+        },
+        {
+         "id": "c",
+         "text": "Han går ut för att slippa svara på frågor"
+        },
+        {
+         "id": "d",
+         "text": "Han sätter sig närmare Kristin för att visa att han redan lovat henne nästa dans"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_JULIE_ENTERS",
+       "prompt": "Hur reagerar fröken Julie när Jean frågar om damerna kokar en ”trollsoppa” för att se den tillkommande?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon skrattar och berättar vad som är i grytan"
+        },
+        {
+         "id": "b",
+         "text": "Hon snäser av honom skarpt och ber honom sedan komma och dansa en scottish"
+        },
+        {
+         "id": "c",
+         "text": "Hon blir förlägen och ber genast Jean att lämna köket så att hon kan tala med Kristin"
+        },
+        {
+         "id": "d",
+         "text": "Hon blir arg på Kristin för att hon avslöjat allt"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_KRISTIN_RESPONSE",
+       "prompt": "Vad antyder Kristins svar (”Det beror inte på mig, det... Gå han, bara!”) när Julie ber att få låna Jean?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att Kristin är för trött för att dansa själv"
+        },
+        {
+         "id": "b",
+         "text": "Att varken hon eller Jean i praktiken har rätt att säga nej till fröken"
+        },
+        {
+         "id": "c",
+         "text": "Att Kristin tror att Jean kommer att tacka nej"
+        },
+        {
+         "id": "d",
+         "text": "Att Kristin uppskattar att fröken Julie umgås så familjärt med husets tjänstefolk"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "number_answer",
+       "part": "end",
+       "exclusionGroup": "F_KRISTIN_RESPONSE",
+       "prompt": "Hur många danser i följd med samma kavaljer talar Jean om när han varnar Julie för vad folk kan tänka? Svara med en siffra.",
+       "points": 1,
+       "acceptedAnswers": [
+        "2"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_POWER_CLASH",
+       "prompt": "Hur försvarar fröken Julie sitt val av danspartner när Jean varnar för folkets ”tydningar”?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon säger att hon som husets härskarinna hedrar dansen och vill ha en som kan föra"
+        },
+        {
+         "id": "b",
+         "text": "Hon lovar att bara dansa kort så ingen hinner märka något"
+        },
+        {
+         "id": "c",
+         "text": "Hon påstår att greven själv bett Jean hålla henne sällskap"
+        },
+        {
+         "id": "d",
+         "text": "Hon ber Kristin om ursäkt och väljer skogvaktaren i stället"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_POWER_CLASH",
+       "prompt": "Varför svarar Jean plötsligt med den korta frasen ”Som fröken befaller! Jag är till tjenst!”?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han tror inte längre att folket ska skvallra"
+        },
+        {
+         "id": "b",
+         "text": "Han backar in i tjänarrollen så snart Julie tydligt markerat sin ställning"
+        },
+        {
+         "id": "c",
+         "text": "Han går med på dansen för Kristins skull"
+        },
+        {
+         "id": "d",
+         "text": "Han hoppas att Julie ska glömma bort rödvinbuteljen som han nyss gömde undan"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vad i Julies sätt att tala gör hennes påstående om att de kan lägga bort rangskillnaderna tvetydigt?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon talar så tyst att han knappt hör henne"
+        },
+        {
+         "id": "b",
+         "text": "Hon säger att de lägger bort all rang men ger i nästa andetag order om armen"
+        },
+        {
+         "id": "c",
+         "text": "Hon låter Kristin avgöra om Jean får gå ut"
+        },
+        {
+         "id": "d",
+         "text": "Hon pekar uttryckligen på grevens ridstövlar samtidigt som hon ber Jean gå före ut"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "testId": "P003",
+   "title": "Varför är det fortfarande varmt på torget?",
+   "blocks": [
+    {
+     "textId": "T001",
+     "blockId": "Block_1",
+     "title": "Varför är det fortfarande varmt på torget?",
+     "instructions": "Läs artikeln och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna. På kortsvar skriver du ett ord ur texten eller en siffra.",
+     "textType": "Sakprosa / Populärvetenskaplig artikel",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Varför är det fortfarande varmt på torget?\" (originaltext för SVA 2; öppningsscenen är fingerad). Sakuppgifter och källor: SMHI, \"Högre temperaturer i staden\" (https://www.smhi.se/forskning/forskningsprojekt/vara-forskningsprojekt/hazardsupport---riskbaserat-beslutsstod-for-framtidens-naturolyckor/varme-och-luftmiljo-i-stader/hogre-temperaturer-i-staden); SMHI, projektet BRIGHT (https://www.smhi.se/nyheter/nyheter/2022-10-28-nu-analyserar-forskare-sommarens-svettiga-varme); Folkhälsomyndigheten, \"Värmestress i urbana utomhusmiljöer\" (https://www.folkhalsomyndigheten.se/contentassets/e5286456e91c442a923c6884d84f79be/varmestress-urbana-utomhusmiljoer-18061-webb-181112.pdf); Boverket, \"Reglering av lokalklimat\" (https://www.boverket.se/sv/PBL-kunskapsbanken/teman/ekosystemtjanster/verktyg/rakna/lokalklimat/).",
+     "content": "Klockan har passerat nio en julikväll och solen har för länge sedan försvunnit bakom husraderna. Ändå slår en tung, torr värme upp mot benen när man går över det öppna stenlagda torget i centrum. Bara ett kvarter längre bort, inne på en grön och trädkantad gård, känns kvällen genast betydligt svalare. Den kontrasten är lätt att känna med kroppen – men svårare att förklara om man inte först frågar sig vad man egentligen jämför.\n\nNär vi säger att en plats i staden är ”varmare” än en annan blandar vi ofta ihop tre olika saker: ytans temperatur, luftens temperatur och människans egen upplevelse av värme. En mörk stenplatta kan vara stekhet trots att luften två meter ovanför den är måttligt varm. Och två platser med nästan exakt samma lufttemperatur kan kännas helt olika för den som står där, beroende på hur mycket värme som strålar från omgivningen.\n\nUnder en solig eftermiddag är skillnaderna mellan sol och skugga som mest påtagliga, men det är ofta först på kvällen och natten som stadens uppbyggnad avslöjar sig på allvar. Meteorologer talar om den urbana värmeöeffekten – att tätt bebyggda områden håller sig varmare än det omgivande landskapet. I SMHI:s och Linköpings universitets mätkampanj BRIGHT, där temperatur och luftfuktighet mättes på omkring 50 platser i Norrköping och Linköping, sjönk temperaturen långsammare på kvällen i stadskärnan. Nattetid var det ungefär två grader varmare i centrala Norrköping än på landsbygden utanför staden. Mätningarna visade också att det var svalare i lummiga områden som Folkparken och skogsområdet Vrinnevi.\n\nFör att förstå varför torget fortfarande är varmt klockan nio på kvällen måste man börja mitt på dagen. Under den soliga eftermiddagen tar stadens hårdgjorda ytor – stenläggning, asfalt och betongfasader – upp stora mängder solenergi. Enligt både SMHI och Folkhälsomyndigheten har just material som sten, asfalt och betong en hög förmåga att ta upp och lagra värme. Medan solen ligger på under eftermiddagen stiger yttemperaturen på torget snabbt, och värmen tränger djupt ned i stenlagret och husväggarna runt omkring.\n\nNär solen sedan går ned bakom husen upphör den direkta solstrålningen, men den lagrade energin försvinner inte med en gång. I stället fortsätter stenläggningen och fasaderna att långsamt avge sin lagrade värme under hela kvällen och natten. Det är den här fördröjda avkylningen som gör att täta kvarter inte svalnar lika fort som öppna gräsytor.\n\nSamtidigt är det avgörande att skilja mellan hur het själva markytan är och hur varm luften är. Luft är i ständig rörelse och blandas om av vinden mellan gator och kvarter. Därför kan skillnaden i lufttemperatur mellan ett öppet torg och en grannpark, mätt på standardhöjden två meter över marken, ibland bara vara någon enstaka grad – även när själva markytorna skiljer sig åt med tiotals grader.\n\nDet här märks tydligt när man tittar på foton från en värmekamera, något som ofta används i nyhetsartiklar om sommarhetta. En värmekamera mäter inte lufttemperaturen direkt. I stället registrerar den infraröd värmestrålning från fasta ytor, som gatsten, tak och husväggar. En knallröd färgskala på en värmebild berättar alltså hur het själva stenläggningen är, inte hur varm luften är i hela kvarteret.\n\nVarför känns då den trädkantade gården så mycket svalare på kvällen, även om luften där inte är dramatiskt kallare än på torget? Här spelar det som hände tidigare under dagen en avgörande roll. Enligt Boverket och Folkhälsomyndigheten dämpar grönska stadsvärmen på flera sätt. Dels ger träd och buskar skugga som hindrar ytor från att värmas upp under dagen. Dels tar växter upp vatten genom rötterna och avger en del av det som vattenånga genom bladen, en process som kallas transpiration. Dessutom avdunstar vatten från fuktig mark, och båda processerna förbrukar värmeenergi.\n\nNär lövkronorna skuggade gården under den soliga eftermiddagen hindrade de solen från att ladda upp marken på djupet. Medan det öppna torget fungerade som ett stort värmeelement i eftermiddagssolen, hann den skuggade gårdsmarken aldrig lagra samma mängd energi. När kvällen kommer finns det därför mycket mindre lagrad värme som strålar tillbaka upp mot den som går över gården.\n\nTill det kommer människans upplevda värme. Kroppen påverkas inte bara av termometerns lufttemperatur, utan också av strålningstemperaturen – ett temperaturmått som beskriver hur kroppen påverkas av strålningen från solen och omgivningen. I SMHI:s modellberäkning för Eskilstuna den 26 juli 2014 var strålningstemperaturen upp till 30 grader lägre i områden som skuggades av träd och byggnader än på öppna solbelysta ytor.\n\nDen som lämnar det varma torget och kliver in på den svala gården en julikväll känner alltså resultatet av både eftermiddagens skugga och kvällens minskade värmestrålning. Nästa gång man ser en dramatisk värmebild i tidningen lönar det sig därför att ställa en enkel fråga: visar siffran egentligen markytan, luften eller hur det känns att stå där?",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_THREE_CONCEPTS",
+       "prompt": "Vilka tre saker blandar människor ofta ihop när de säger att en plats i staden är ”varmare” än en annan?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Luftfuktighet, vindstyrka och hur många timmar solen har lyst under dagen"
+        },
+        {
+         "id": "b",
+         "text": "Ytans temperatur, luftens temperatur och människans egen upplevelse"
+        },
+        {
+         "id": "c",
+         "text": "Årstidens medeltemperatur, husens byggår och avståndet till närmaste park"
+        },
+        {
+         "id": "d",
+         "text": "Markens djup, trädens höjd och hur tätt byggnaderna ligger i kvarteret"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q002",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_THREE_CONCEPTS",
+       "prompt": "Varför kan två platser med nästan samma lufttemperatur ändå kännas helt olika?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "För att lufttemperaturen ändras snabbare än en vanlig termometer hinner visa"
+        },
+        {
+         "id": "b",
+         "text": "För att det beror på hur mycket värme som strålar från omgivningen"
+        },
+        {
+         "id": "c",
+         "text": "För att stadens husväggar helt stänger ute all luft från grannkvarteren"
+        },
+        {
+         "id": "d",
+         "text": "För att människor alltid fryser snabbare när de går på gräs än på sten"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "När avslöjar sig stadens uppbyggnad ofta på allvar när det gäller värme, enligt inledningen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Tidigt på morgonen precis innan solen går upp bakom husraderna"
+        },
+        {
+         "id": "b",
+         "text": "Ofta först på kvällen och natten när staden svalnar långsammare"
+        },
+        {
+         "id": "c",
+         "text": "Enbart under molniga dagar när luftfuktigheten stiger över parkerna"
+        },
+        {
+         "id": "d",
+         "text": "Mitt på dagen då skillnaderna mellan sol och skugga helt försvinner"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "B_BRIGHT_STUDY",
+       "prompt": "På ungefär hur många platser i Norrköping och Linköping mättes temperatur och luftfuktighet i projektet BRIGHT? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "50"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_BRIGHT_STUDY",
+       "prompt": "Vad visade SMHI:s mätningar i projektet BRIGHT om nattemperaturen i centrala Norrköping?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att temperaturen i centrum föll snabbare än på landsbygden efter klockan nio"
+        },
+        {
+         "id": "b",
+         "text": "Att det på natten var ungefär två grader varmare i centrum än på landet"
+        },
+        {
+         "id": "c",
+         "text": "Att Folkparken var lika varm som det stenlagda centrumet under hela natten"
+        },
+        {
+         "id": "d",
+         "text": "Att skogsområdet Vrinnevi hade högre nattemperatur än tätbebyggda kvarter"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_HEAT_STORAGE",
+       "prompt": "Hur hänger den soliga eftermiddagen ihop med att torget känns varmt efter klockan nio på kvällen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Kvällssolen studsar mot fönsterrutorna och fortsätter att värma upp stenarna"
+        },
+        {
+         "id": "b",
+         "text": "Hårdgjorda ytor lagrar solenergi på dagen och avger den långsamt på kvällen"
+        },
+        {
+         "id": "c",
+         "text": "Den varma eftermiddagsluften stängs in under stenplattorna tills nästa morgon"
+        },
+        {
+         "id": "d",
+         "text": "Marken under torget värms upp underifrån av stadens vattenledningar efter solnedgången"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_HEAT_STORAGE",
+       "prompt": "Komplettera med ett ord ur mellandelen: Enligt SMHI och Folkhälsomyndigheten har material som sten, ___ och betong hög förmåga att lagra värme.",
+       "points": 1,
+       "acceptedAnswers": [
+        "asfalt"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_AIR_MIXING",
+       "prompt": "Varför kan lufttemperaturen mellan ett öppet torg och en grannpark skilja sig ganska lite, trots stora skillnader på markytan?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Luft är i ständig rörelse och blandas om mellan gator och kvarter"
+        },
+        {
+         "id": "b",
+         "text": "Termometrar två meter upp i luften påverkas bara av värme från husfasader"
+        },
+        {
+         "id": "c",
+         "text": "Gräsytor i parker värms upp lika snabbt i solen som mörka stenplattor"
+        },
+        {
+         "id": "d",
+         "text": "Luftströmmar kyler bara ned gatstenen men flyttar aldrig varm luft"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q009",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_AIR_MIXING",
+       "prompt": "Komplettera med ett ord ur mellandelen: Luft är i ständig rörelse och blandas om av ___ mellan gator och kvarter.",
+       "points": 1,
+       "acceptedAnswers": [
+        "vinden"
+       ]
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_THERMAL_CAMERA",
+       "prompt": "Varför säger ett foto från en värmekamera mer om stenläggningen på torget än om lufttemperaturen i hela kvarteret?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Kamerans färgskala visar temperaturen i luften precis ovanför stenarna men inte högre upp"
+        },
+        {
+         "id": "b",
+         "text": "Värmekameran registrerar infraröd strålning från fasta ytor och mäter inte luften direkt"
+        },
+        {
+         "id": "c",
+         "text": "Kameran mäter bara den värme som finns kvar i luften när det är helt stilla utomhus"
+        },
+        {
+         "id": "d",
+         "text": "Värmebilden visar ett medelvärde för både markytan och luften inne på närmaste gård"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_THERMAL_CAMERA",
+       "prompt": "Vad visar ett knallrött fält på en värmebild i en nyhetsartikel, enligt mellandelen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Var den genomsnittliga lufttemperaturen i stadsdelen är som allra högst"
+        },
+        {
+         "id": "b",
+         "text": "Hur het själva ytan, som gatsten eller fasad, är just där bilden togs"
+        },
+        {
+         "id": "c",
+         "text": "Hur hög luftfuktigheten är på en plats där luften står helt stilla"
+        },
+        {
+         "id": "d",
+         "text": "Hur många grader kallare marken blir så fort solen har gått ned"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_COURTYARD_SHADE",
+       "prompt": "Komplettera med ett ord ur avslutningen: Processen där växter tar upp vatten genom rötterna och avger en del av det som vattenånga genom bladen kallas ___.",
+       "points": 1,
+       "acceptedAnswers": [
+        "transpiration"
+       ]
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_COURTYARD_SHADE",
+       "prompt": "Varför spelar eftermiddagens skugga på gården fortfarande roll efter att solen har gått ned på kvällen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Träden stänger in den svala luften från grannparkerna så att den stannar kvar där"
+        },
+        {
+         "id": "b",
+         "text": "Den skuggade marken hann aldrig lagra lika mycket värme och strålar därför mindre på kvällen"
+        },
+        {
+         "id": "c",
+         "text": "Lövkronorna fångar in den svala morgonluften och håller kvar den ända till sen kväll"
+        },
+        {
+         "id": "d",
+         "text": "Skuggan gör att luften rör sig snabbare över gården än över det öppna stenlagda torget"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_RADIATION_TEMP",
+       "prompt": "Vad avses med begreppet strålningstemperatur i avslutningen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Den temperatur som en termometer visar inne i skuggan av ett enskilt lövträd"
+        },
+        {
+         "id": "b",
+         "text": "Ett temperaturmått som beskriver hur kroppen påverkas av strålningen från solen och omgivningen"
+        },
+        {
+         "id": "c",
+         "text": "Skillnaden i lufttemperatur mellan stadskärnan och landsbygden under en värmebölja"
+        },
+        {
+         "id": "d",
+         "text": "Den mängd vatten som hinner avdunsta från fuktig jord under en solig eftermiddag"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "number_answer",
+       "part": "end",
+       "exclusionGroup": "G_RADIATION_TEMP",
+       "prompt": "Hur stor var den största skillnaden i grader mellan strålningstemperaturen i skugga och på öppna solbelysta ytor i SMHI:s modellberäkning för Eskilstuna den 26 juli 2014? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "30"
+       ]
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "En läsare vill undersöka om eftermiddagens skugga har betydelse när hon går över gården på kvällen. Vilken jämförelse hjälper henne bäst?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Två likadana stenytor samma kväll, där bara den ena låg i skugga under eftermiddagen"
+        },
+        {
+         "id": "b",
+         "text": "Samma stenplatta vid lunch och på kvällen, efter en hel dag i solen"
+        },
+        {
+         "id": "c",
+         "text": "En stenplatta i eftermiddagssol och en gräsyta i skugga följande morgon"
+        },
+        {
+         "id": "d",
+         "text": "Två likadana stenytor samma kväll, som båda låg i skugga hela eftermiddagen"
+        }
+       ],
+       "correctOptionId": "a"
+      }
+     ]
+    },
+    {
+     "textId": "T002",
+     "blockId": "Block_2",
+     "title": "Målet i den åttioandra minuten (Text A & Text B)",
+     "instructions": "Läs matchreferatet (Text A) och spelarens meddelande (Text B) och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna. På kortsvar skriver du ett ord ur texten eller en siffra.",
+     "textType": "Sakprosa / Parvisa texter (matchreferat & meddelande)",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Målet i den åttioandra minuten\" (originaltext för SVA 2; fiktiv fotbollsmatch, klubbar och spelare).",
+     "content": "Målet i den åttioandra minuten\n\nText A – Lokaltidningens matchreferat: Sent byte gav Bergvik kvitteringen\nAv Henrik Lind, lokalredaktionen\n\nBergviks IF fick med sig en poäng i lördagens täta hemmamatch mot Sjöstadens BK efter en sen kvittering till 1–1. Gästerna hade tagit ledningen tidigt i andra halvlek efter en hörna och drog därefter ned hela laget närmare det egna straffområdet för att försvara sitt övertag. Under drygt tjugo minuter hade Bergvik mycket boll på mittplan men körde gång på gång fast mot Sjöstadens samlade försvarslinje utan att skapa något rent avslut.\n\nI den sjuttiofjärde minuten valde Bergviks tränare Lotta Holm att byta in den snabba yttern Sara Nyman i stället för en trött mittfältare. Bytet ändrade genast matchbilden i hemmalagets anfall, eftersom Sjöstaden inte längre kunde stå lika högt med backlinjen utan risk för snabba löpningar bakom ryggen.\n\nKvitteringen kom åtta minuter senare. Högerbacken Linn Ek bröt ett uppspel vid mittlinjen och drev bollen snabbt framåt längs högerkanten. Samtidigt tog inhopparen Sara Nyman en lång, rak löpning tvärs över mot den vänstra delen av straffområdet. Två av Sjöstadens försvarare följde hennes löpning ut mot vänster. I samma ögonblick öppnades en helt fri lucka centralt framför mål. Linn slog en hård, låg passning in i den tomma ytan, där mittfältaren Elin Berg kom springande i full fart och placerade bollen lågt förbi målvakten till 1–1. Nyman rörde aldrig bollen i anfallet. Matchen slutade oavgjort inför 210 åskådare på IP.\n\nText B – Meddelande från Sara till lagkamraten Tove (som missade matchen)\nAv Sara Nyman\n\nHej Tove! Hoppas febern har släppt lite nu och att du orkar kolla på mobilen. Vi fick i alla fall med oss 1–1 mot Sjöstaden, och det var så nära att vi tappade alltihop! Första sjuttio minuterna var helt låsta. De stod som en kompakt mur framför sitt mål och vi kom knappt till ett enda ordentligt skott.\n\nJag satt på avbytarbänken med den gula överdragströjan på och trodde knappt att jag skulle få hoppa in i dag. Men med drygt en kvart kvar vinkade Lotta fram mig till sidlinjen. Jag trodde först att hon skulle säga åt mig att möta bollen nere vid mittlinjen och försöka dribbla på kanten. I stället sa hon något helt annat: så fort vi vinner bollen på högersidan ska du inte vänta på passning – du ska sprinta rakt in mot bortre stolpen till vänster och ta med dig deras försvarare.\n\nHon sa till och med två gånger att det inte spelade någon roll om jag fick bollen eller inte. Huvudsaken var att jag startade tidigt och drog isär deras försvarslinje. Jag hann knappt nicka innan fjärdedomaren höll upp skylten och jag sprang in på planen.\n\nDe första minuterna efter bytet hände nästan ingenting ute på min kant. Jag tog två långa löpningar utan att någon passade och började nästan undra om jag såg fånig ut som bara rusade rakt fram i tomma luften utan boll.\n\nMen när klockan närmade sig slutet såg jag att Linn snodde åt sig bollen ute till höger och tittade upp längs kanten. Då tänkte jag inte ens efter – jag bara satte full fart snett in mot den vänstra stolpen precis som Lotta hade sagt. Halvvägs in i löpningen hörde jag två försvarare flåsa alldeles bakom mig. En av dem ropade högt till sin lagkamrat att följa med ut mot min sida.\n\nJag sträckte ut armen och hoppades faktiskt ändå på en lång passning över deras huvuden, så jag blev först lite besviken när bollen aldrig kom till mig. Sekunden senare hörde jag hela långsidan vråla bakom ryggen. När jag vände mig om låg bollen i nät och Elin sprang mot hörnflaggan med armarna i luften.\n\nI matchprotokollet står det förstås bara mål av Elin och framspelning av Linn. Men när vi gick av planen log Lotta bara mot mig och sa att löpningen satt precis där den skulle. Krya på dig nu så ses vi på träningen på tisdag!",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_MATCH_STATE",
+       "prompt": "Hur förändrades matchbilden sedan Sjöstaden tagit ledningen tidigt i andra halvlek, enligt Text A?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Sjöstaden fortsatte pressa högt och skapade flera nya chanser på kontringar"
+        },
+        {
+         "id": "b",
+         "text": "Sjöstaden drog ned laget mot eget straffområde så att Bergvik körde fast"
+        },
+        {
+         "id": "c",
+         "text": "Bergvik drog sig tillbaka för att inte släppa in fler mål efter hörnan"
+        },
+        {
+         "id": "d",
+         "text": "Båda lagen slutade anfalla och väntade på de sena spelarbytena i slutet"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q002",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_MATCH_STATE",
+       "prompt": "I vilken matchminut bytte Bergviks tränare Lotta Holm in Sara Nyman? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "74"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_SUBSTITUTION_EFFECT",
+       "prompt": "Varför påverkade bytet av Sara Nyman direkt hur Sjöstaden kunde försvara sig, enligt reportern?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Sjöstaden tvingades byta målvakt eftersom Bergvik började skjuta långskott"
+        },
+        {
+         "id": "b",
+         "text": "Sjöstaden kunde inte längre stå lika högt med backlinjen utan risk bakom ryggen"
+        },
+        {
+         "id": "c",
+         "text": "Sara Nyman vann direkt flera dueller vid mittlinjen och bröt gästernas uppspel"
+        },
+        {
+         "id": "d",
+         "text": "Bergvik flyttade upp sin målvakt och spelade med en extra spelare i anfallet"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken spelare slog den låga passningen in i straffområdet före kvitteringen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Inhopparen Sara Nyman från vänsterkanten"
+        },
+        {
+         "id": "b",
+         "text": "Högerbacken Linn Ek efter att hon brutit ett uppspel"
+        },
+        {
+         "id": "c",
+         "text": "Mittfältaren Elin Berg som vände om vid mittlinjen"
+        },
+        {
+         "id": "d",
+         "text": "En av Sjöstadens försvarare som råkade styra bollen in mot eget mål"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q005",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "B_SUBSTITUTION_EFFECT",
+       "prompt": "Hur många åskådare såg matchen på IP enligt Text A? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "210"
+       ]
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_TOVE_BENCH",
+       "prompt": "Varför missade lagkamraten Tove matchen mot Sjöstaden, enligt Saras meddelande?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon var bortrest med sin familj över helgen"
+        },
+        {
+         "id": "b",
+         "text": "Hon låg hemma sjuk med feber"
+        },
+        {
+         "id": "c",
+         "text": "Hon hade skadat knät under tisdagsträningen"
+        },
+        {
+         "id": "d",
+         "text": "Hon satt avstängd på läktaren efter förra matchen"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "C_TOVE_BENCH",
+       "prompt": "Komplettera med ett ord ur mellandelen: På avbytarbänken hade Sara den gula ___ på sig.",
+       "points": 1,
+       "acceptedAnswers": [
+        "överdragströjan"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_SARA_EXPECTATION",
+       "prompt": "Hur såg Sara på sina chanser att få spela medan hon satt på avbytarbänken?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon var säker på att få börja på planen redan direkt efter halvtidspausen"
+        },
+        {
+         "id": "b",
+         "text": "Hon trodde knappt att hon skulle få hoppa in i matchen den dagen"
+        },
+        {
+         "id": "c",
+         "text": "Hon hoppades att Lotta skulle låta henne vila inför tisdagens träning"
+        },
+        {
+         "id": "d",
+         "text": "Hon räknade med att bytas in bara om laget redan ledde i slutet"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_SARA_EXPECTATION",
+       "prompt": "Vad väntar sig Sara för uppgift när Lotta vinkar fram henne?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att vänta framför mål och ta emot ett inlägg"
+        },
+        {
+         "id": "b",
+         "text": "Att möta bollen vid mittlinjen och dribbla på kanten"
+        },
+        {
+         "id": "c",
+         "text": "Att hjälpa Linn att försvara den egna planhalvan"
+        },
+        {
+         "id": "d",
+         "text": "Att gå in centralt och ta över Elins position"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_LOTTA_STRESS",
+       "prompt": "Vad betonade tränaren Lotta två gånger för Sara vid sidlinjen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att Sara bara skulle börja springa när hon fick ögonkontakt med målvakten"
+        },
+        {
+         "id": "b",
+         "text": "Att det inte spelade någon roll om Sara själv fick bollen eller inte"
+        },
+        {
+         "id": "c",
+         "text": "Att Sara skulle stanna kvar på högerkanten och vänta på en kort passning"
+        },
+        {
+         "id": "d",
+         "text": "Att Sara skulle byta plats med Elin så fort Bergvik vann en hörna"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "E_LOTTA_STRESS",
+       "prompt": "Komplettera med ett ord ur mellandelen: Sara hann knappt nicka innan ___ höll upp skylten och hon sprang in på planen.",
+       "points": 1,
+       "acceptedAnswers": [
+        "fjärdedomaren"
+       ]
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_FIRST_RUNS",
+       "prompt": "Hur kände sig Sara under de allra första minuterna efter att hon kommit in på planen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon kände sig säker på att målet skulle komma redan på första anfallet"
+        },
+        {
+         "id": "b",
+         "text": "Hon började undra om hon såg fånig ut när hon sprang utan att få passning"
+        },
+        {
+         "id": "c",
+         "text": "Hon blev irriterad på Linn för att bollen hela tiden spelades åt vänster"
+        },
+        {
+         "id": "d",
+         "text": "Hon ångrade att hon inte stannat kvar på bänken med den varma tröjan"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_FIRST_RUNS",
+       "prompt": "Vad hörde Sara halvvägs in i sin avgörande löpning mot den vänstra stolpen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att Lotta skrek från sidlinjen åt henne att sakta ned och vända tillbaka"
+        },
+        {
+         "id": "b",
+         "text": "Att försvarare flåsade bakom henne och ropade åt en lagkamrat att följa med"
+        },
+        {
+         "id": "c",
+         "text": "Att domaren blåste i pipan precis när Linn vann bollen ute till höger"
+        },
+        {
+         "id": "d",
+         "text": "Att Elin ropade åt henne att kliva åt sidan inför ett långskott"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_GOAL_REACTION",
+       "prompt": "Varför kände Sara en kort besvikelse precis innan publiken på långsidan började vråla?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon trodde att hennes löpning hade varit för sen för att hinna ikapp bollen"
+        },
+        {
+         "id": "b",
+         "text": "Hon hade ändå sträckt ut armen och hoppats på en lång passning över huvudet"
+        },
+        {
+         "id": "c",
+         "text": "Hon trodde att målvakten hade fångat Linns inlägg rakt framför mållinjen"
+        },
+        {
+         "id": "d",
+         "text": "Hon märkte att hon hade halkat i gräset precis utanför straffområdet"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "G_GOAL_REACTION",
+       "prompt": "Komplettera med ett ord ur avslutningen: När Sara vände sig om låg bollen i nät och Elin sprang mot ___ med armarna i luften.",
+       "points": 1,
+       "acceptedAnswers": [
+        "hörnflaggan"
+       ]
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Vilken signal skulle Sara starta på enligt Lotta, och var öppnades luckan för Elin enligt reportern?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "När Bergvik vann bollen till höger. Luckan öppnades vid vänstra stolpen."
+        },
+        {
+         "id": "b",
+         "text": "När Bergvik vann bollen till höger. Luckan öppnades centralt framför mål."
+        },
+        {
+         "id": "c",
+         "text": "När Linn ropade på Sara från högerkanten. Luckan öppnades vid vänstra stolpen."
+        },
+        {
+         "id": "d",
+         "text": "När Linn ropade på Sara från högerkanten. Luckan öppnades centralt framför mål."
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    },
+    {
+     "textId": "T003",
+     "blockId": "Block_3",
+     "title": "Fyra slag för tidigt",
+     "instructions": "Läs novellen och besvara frågorna. Endast ett alternativ är rätt på flervalsfrågorna. På kortsvar skriver du ett ord ur texten eller en siffra.",
+     "textType": "Skönlitteratur / Humoristisk realistisk novell",
+     "sourceCitation": "Pluggix Textarkiv (2026). \"Fyra slag för tidigt\" (originalnovell för SVA 2).",
+     "content": "Klockan var sju minuter över sex en onsdagskväll i församlingshemmet, och körledaren Staffan saknades fortfarande vid pianot. Nora satt på andra raden i amatörkören Klang & Kaffe med sitt hopvikta texthäfte i knät och hörde hur regnet knattrade mot fönsterblecken. Precis när någon började fråga om de skulle ta kaffepausen först plingade det i flera mobiler samtidigt. Staffan hade skrivit i gruppchatten att hans buss satt fast bakom en stillastående lastbil vid rondellen och att han skulle bli en kvart sen. ”Värm gärna upp med refrängen på Vintergatan så länge”, stod det längst ned.\n\nDet dröjde inte tre sekunder innan Rolf på första raden var på benen. Rolf hade sjungit i kör i arton år, kunde alla stämmor utantill och avskydde dödtid. Nora hade ofta hört honom säga att gruppen tappade energi av att vänta.\n\n– Det fixar vi! sa Rolf glatt, klev fram framför pianot och vände sig mot de sexton sångarna. Vi tar det lugnt och tydligt från början av refrängen. Jag räknar in en hel takt först.\n\nRunt omkring började stolar skrapa mot parketten när alla rätade på ryggen och bläddrade fram rätt sida. Bredvid Nora satt Amina, som sällan tog ordet i gruppen men alltid kom väl förberedd. Hon tittade ned på en liten röd blyertsmarkering högst upp på sitt papper och sa tyst, mest mot Nora:\n\n– Fast efter inräkningen har vi ju fyra tysta slag innan första ordet, som en liten paus där vi bara väntar.\n\nNora hann bara nicka innan någon bakom dem hostade högt och Rolf klappade ihop händerna för att få tystnad. Ingen annan än Nora tycktes ha hört Aminas kommentar.\n\n– Alla med? frågade Rolf och lyfte högerhanden med samma självklara auktoritet som om han hade en orkester framför sig. Då kör vi. Ett, två, tre, fyr!\n\nRolfs inräkning var helt jämn och lagom snabb. Det var absolut inget fel på takten. Ändå hände något olyckligt sekunden efter ”fyr”.\n\nDe åtta sångarna närmast Rolf, som hade ögonen stadigt fästa på hans energiska handrörelse, tog hans avslutande nick som tecken på att börja sjunga direkt. De fyllde lungorna och klämde i med refrängens första ord – exakt fyra slag för tidigt. Samtidigt satt Nora, Amina och resten av den bakre halvan knäpptysta och räknade de fyra tysta slagen i huvudet, precis som Staffan hade övat med dem veckan innan.\n\nNär den bakre halvan sedan satte in i rätt ögonblick hade första raden redan hunnit fram till andra meningen. Två olika delar av samma melodi krockade mitt i rummet. Några på kanten försökte rädda situationen genom att sjunga ännu starkare, medan basarna längst ut tvärstannade mitt i ett ord och såg förvirrade ut.\n\nRolf skrattade gott och viftade avvärjande med båda händerna.\n\n– Stopp, stopp! Ingen fara alls, sa han uppmuntrande. Vi är bara lite ringrostiga utan Staffan vid tangenterna. Nu gör jag inräkningen ännu tydligare så att ingen tvekar. Titta bara på mig!\n\nNora såg hur Amina försiktigt öppnade munnen för att säga något om de fyra tysta slagen, men Rolf hade redan rätat på ryggen och höjt armen på nytt. Den här gången räknade han in ännu tydligare, med stora, svepande rörelser och ett bestämt leende vid ”fyr”.\n\nResultatet blev exakt likadant – bara starkare. Första raden kastade sig in på första ordet direkt efter inräkningen, medan den bakre halvan lydigt väntade ut sina fyra tysta slag och brakade in som ett sent eko. Det lät som två olika körer i samma rum. En fnissning bröt ut vid fönstret och spred sig snabbt genom hela gruppen.\n\n– Märkligt, sa Rolf och kliade sig i nacken medan han kisade mot sitt eget papper. Jag räknade ju precis rätt tempo. Varför hamnar halva gänget efter?\n\nStämningen var vänlig men lätt uppgiven. Då mindes Nora vad Amina hade mumlat innan första försöket. Hon lutade sig lite åt sidan och sa högt nog för att hela rummet skulle höra:\n\n– Amina, vad var det du sa nyss om den där röda markeringen på ditt papper?\n\nAlla vände sig mot andra raden. Amina rodnade lätt men höll upp sitt texthäfte så att raden framför kunde se.\n\n– Det är inget märkvärdigt, sa hon lugnt. Det är bara att efter Rolfs ”ett, två, tre, fyr” kommer det fyra tysta slag till innan vi ska börja. Jag har ritat fyra små kryss före första ordet för att komma ihåg dem.\n\nEtt förlösande ”aha!” gick genom första raden.\n\n– Just det! utbrast en av sopranerna och slog sig för pannan. Staffan brukar ju alltid räkna tyst på fingrarna och sedan dra efter andan precis före första ordet!\n\nRolf tittade ned på sitt eget papper, där inga kryss fanns, och nickade sportsligt.\n\n– Ja, men då testar vi en gång till då! sa han och höjde handen igen. Jag räknar in som förut.\n\nAmina satt kvar på sin plats, men Nora såg hur hon höll upp sitt papper en aning högre och sa lågmält till raden framför:\n\n– Jag lyfter hakan lite precis innan det är dags, så hinner vi andas in tillsammans.\n\nInför det tredje försöket sa ingen emot Rolf. Han ställde sig framför pianot precis som tidigare och räknade in klart och jämnt: ”Ett, två, tre, fyr!” Men den här gången stannade inte blickarna kvar på hans hand. Först vände Nora huvudet mot Amina. Sedan sneglade kvinnan framför henne över axeln, och inom två sekunder satt nästan hela första raden halvt vänd mot andra raden medan de räknade de fyra tysta slagen i huvudet.\n\nPrecis före det fjärde tysta slaget lyfte Amina mjukt hakan och drog in ett tydligt, lugnt andetag. Hela kören andades in i exakt samma sekund och satte efter det sista tysta slaget in på första ordet med en ren, samstämmig klang som fyllde församlingshemmet.\n\nMitt i den första frasen gled ytterdörren upp. Staffan klev andfådd in med regnjackan i handen, stannade direkt innanför tröskeln och lyste upp när han hörde hur tätt stämmorna satt. Han såg Rolf stå vänd mot kören framför pianot med handen i luften och gav honom en uppskattande nick.\n\n– Lysande jobbat, Rolf! sa Staffan så fort refrängen klingat ut. Vilken perfekt tajming ni fick till!\n\nRolf sträckte nöjt på sig och bugade lätt. På andra raden mötte Nora Aminas blick. Amina sa ingenting, men i mungipan syntes ett litet, stilla leende innan hon lugnt lade ner blyertspennan i knät.",
+     "questions": [
+      {
+       "id": "Q001",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "A_STAFFAN_DELAY",
+       "prompt": "Varför blir körledaren Staffan försenad till onsdagens repetition?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han har glömt körens texthäften hemma och måste vända om i regnet"
+        },
+        {
+         "id": "b",
+         "text": "Hans buss sitter fast bakom en stillastående lastbil vid rondellen"
+        },
+        {
+         "id": "c",
+         "text": "Han fastnade på ett längre möte på sitt ordinarie arbete i centrum"
+        },
+        {
+         "id": "d",
+         "text": "Han tog fel busslinje från stationen och måste promenera sista biten"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q002",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "A_STAFFAN_DELAY",
+       "prompt": "Hur många år har Rolf sjungit i kör enligt inledningen? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "18"
+       ]
+      },
+      {
+       "id": "Q003",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "B_ROLF_MOTIVE",
+       "prompt": "Varför reser sig Rolf så snabbt upp för att leda uppvärmningen?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Staffan har skrivit i gruppchatten att just Rolf ska leda kören i kväll"
+        },
+        {
+         "id": "b",
+         "text": "Han avskyr dödtid och vill inte att gruppen ska tappa energi medan de väntar"
+        },
+        {
+         "id": "c",
+         "text": "Han vill hindra att de andra röstar igenom att avsluta repetitionen i förtid"
+        },
+        {
+         "id": "d",
+         "text": "Han vill öva på att dirigera eftersom han hoppas bli körens nya ledare"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q004",
+       "type": "number_answer",
+       "part": "intro",
+       "exclusionGroup": "B_ROLF_MOTIVE",
+       "prompt": "Hur många sångare vänder sig Rolf mot när han kliver fram framför pianot? Svara med siffror.",
+       "points": 1,
+       "acceptedAnswers": [
+        "16"
+       ]
+      },
+      {
+       "id": "Q005",
+       "type": "multiple_choice",
+       "part": "intro",
+       "exclusionGroup": "NONE",
+       "prompt": "Varför tycks ingen annan än Nora ha uppfattat Aminas kommentar före det första försöket?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Amina talar tyst mot Nora, och direkt efteråt hörs en hostning och Rolfs handklapp"
+        },
+        {
+         "id": "b",
+         "text": "Rolf avbryter henne mitt i meningen och säger att pausen ska strykas i kväll"
+        },
+        {
+         "id": "c",
+         "text": "Nora ber Amina vänta med kommentaren tills körledaren Staffan har kommit"
+        },
+        {
+         "id": "d",
+         "text": "De andra sångarna står fortfarande kvar vid kaffebordet längst bak i rummet"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q006",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "C_FIRST_CRASH",
+       "prompt": "Varför börjar första raden sjunga direkt efter Rolfs ”fyr”, trots att hans inräkning håller helt rätt tempo?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De hör inte att Rolf räknar till fyra eftersom regnet knattrar så högt mot fönsterblecken"
+        },
+        {
+         "id": "b",
+         "text": "De tar hans nick som startsignal och missar pausen efter inräkningen"
+        },
+        {
+         "id": "c",
+         "text": "De tror att de ska sjunga en helt annan sång ur häftet än den bakre raden"
+        },
+        {
+         "id": "d",
+         "text": "De försöker med flit skynda på tempot så att de ska hinna fika före Staffans ankomst"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q007",
+       "type": "number_answer",
+       "part": "middle",
+       "exclusionGroup": "C_FIRST_CRASH",
+       "prompt": "Hur många sångare närmast Rolf börjar sjunga direkt efter hans avslutande nick? Svara med en siffra.",
+       "points": 1,
+       "acceptedAnswers": [
+        "8"
+       ]
+      },
+      {
+       "id": "Q008",
+       "type": "fill_in_blank",
+       "part": "middle",
+       "exclusionGroup": "D_CHOIR_REACTION",
+       "prompt": "Komplettera med ett ord ur mellandelen: När de två delarna av melodin krockar mitt i rummet tvärstannar ___ längst ut mitt i ett ord.",
+       "points": 1,
+       "acceptedAnswers": [
+        "basarna"
+       ]
+      },
+      {
+       "id": "Q009",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "D_CHOIR_REACTION",
+       "prompt": "Vad tror Rolf är orsaken till misslyckandet efter det första försöket?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att kören bara är lite ringrostig utan Staffan och behöver en tydligare inräkning"
+        },
+        {
+         "id": "b",
+         "text": "Att han själv räknade för fort och glömde markera den tysta takten"
+        },
+        {
+         "id": "c",
+         "text": "Att andra raden inte har övat på refrängen sedan förra veckans repetition"
+        },
+        {
+         "id": "d",
+         "text": "Att det saknas pianoackompanjemang och att de därför borde vänta på Staffan"
+        }
+       ],
+       "correctOptionId": "a"
+      },
+      {
+       "id": "Q010",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_SECOND_CRASH",
+       "prompt": "Varför lyckas Amina inte berätta om pausen före det andra försöket?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Nora skakar på huvudet för att inte göra Rolf generad inför gruppen"
+        },
+        {
+         "id": "b",
+         "text": "Rolf har redan rätat på ryggen och höjt armen för att räkna in på nytt"
+        },
+        {
+         "id": "c",
+         "text": "Amina har tappat bort sidan i sitt texthäfte och hittar inte markeringen"
+        },
+        {
+         "id": "d",
+         "text": "Någon vid fönstret börjar skratta så högt att ingen hör henne"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q011",
+       "type": "multiple_choice",
+       "part": "middle",
+       "exclusionGroup": "E_SECOND_CRASH",
+       "prompt": "Vad visar Rolfs fråga efter det andra försöket (”Varför hamnar halva gänget efter?”)?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Att han misstänker att den bakre raden driver med honom på skoj under Staffans frånvaro"
+        },
+        {
+         "id": "b",
+         "text": "Att han tror att de sena gör fel, utan att se att första raden började för tidigt"
+        },
+        {
+         "id": "c",
+         "text": "Att han har glömt vilken melodi Staffan bad dem sjunga i gruppchatten"
+        },
+        {
+         "id": "d",
+         "text": "Att han äntligen har upptäckt sin egen miss och skäms inför de andra"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q012",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "F_AMINA_SIGNAL",
+       "prompt": "Varför frågar Nora Amina om den röda markeringen så högt att hela kören hör efter det andra försöket?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Hon vill visa för Rolf att Amina har skrivit fel i sitt eget texthäfte"
+        },
+        {
+         "id": "b",
+         "text": "Hon minns Aminas tidigare kommentar och vill att resten av kören ska höra förklaringen"
+        },
+        {
+         "id": "c",
+         "text": "Hon hoppas att frågan ska få gruppen att ta kaffepaus tills Staffan kommer"
+        },
+        {
+         "id": "d",
+         "text": "Hon har själv glömt vad Amina sa och tror att det gäller en annan sång"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q013",
+       "type": "fill_in_blank",
+       "part": "end",
+       "exclusionGroup": "F_AMINA_SIGNAL",
+       "prompt": "Vad har Amina ritat före första ordet på sitt papper för att komma ihåg pausen? Komplettera med ett ord ur avslutningen: fyra små ___.",
+       "points": 1,
+       "acceptedAnswers": [
+        "kryss"
+       ]
+      },
+      {
+       "id": "Q014",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_GROUP_SHIFT",
+       "prompt": "Hur tar Rolf emot Aminas förklaring när hon visar sitt häfte?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Han antar att hennes exemplar har tryckts fel."
+        },
+        {
+         "id": "b",
+         "text": "Han ser efter i sitt häfte och är villig att göra ett nytt försök."
+        },
+        {
+         "id": "c",
+         "text": "Han ber Nora avgöra vem av dem som minns rätt."
+        },
+        {
+         "id": "d",
+         "text": "Han överlåter inräkningen åt Amina och återtar sin plats i raden."
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q015",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "G_GROUP_SHIFT",
+       "prompt": "Hur syns det under det tredje försöket att kören nu lyssnar på Amina i stället för på Rolf?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "De ber Rolf sätta sig ned på första raden så att Amina får ta över platsen vid pianot"
+        },
+        {
+         "id": "b",
+         "text": "Ingen säger emot Rolf, men nästan hela första raden vänder sig halvt mot andra raden"
+        },
+        {
+         "id": "c",
+         "text": "Nora avbryter Rolf mitt i inräkningen och ber alla titta enbart på andra raden i stället"
+        },
+        {
+         "id": "d",
+         "text": "Hela kören reser sig upp, ställer sig kring Amina och vänder ryggen mot pianot"
+        }
+       ],
+       "correctOptionId": "b"
+      },
+      {
+       "id": "Q016",
+       "type": "multiple_choice",
+       "part": "end",
+       "exclusionGroup": "NONE",
+       "prompt": "Varför är det begripligt att Staffan berömmer just Rolf, och vad har läsaren sett som Staffan missade?",
+       "points": 1,
+       "options": [
+        {
+         "id": "a",
+         "text": "Staffan tror att Rolf skrev om pausen i häftet, men läsaren vet att Nora ändrade hela texten innan de började"
+        },
+        {
+         "id": "b",
+         "text": "Staffan ser bara Rolf med handen i luften när det låter bra, men missade att Amina styrde starten"
+        },
+        {
+         "id": "c",
+         "text": "Staffan hör att första raden sjunger starkast, men missade att de började en takt före de andra"
+        },
+        {
+         "id": "d",
+         "text": "Staffan tror att Rolf spelade piano under refrängen, men läsaren vet att de sjöng utan komp"
+        }
+       ],
+       "correctOptionId": "b"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Level2_Reading_P001-P003.xlsx"
+}

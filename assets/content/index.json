@@ -1,0 +1,86 @@
+[
+ {
+  "subject": "sva",
+  "level": "gy25_level_1",
+  "skill": "reading",
+  "file": "sva_gy25_level_1_reading.json",
+  "provsets": 3
+ },
+ {
+  "subject": "sva",
+  "level": "gy25_level_1",
+  "skill": "speaking",
+  "file": "sva_gy25_level_1_speaking.json",
+  "provsets": 3
+ },
+ {
+  "subject": "sva",
+  "level": "gy25_level_1",
+  "skill": "writing",
+  "file": "sva_gy25_level_1_writing.json",
+  "provsets": 3
+ },
+ {
+  "subject": "sva",
+  "level": "gy25_level_2",
+  "skill": "reading",
+  "file": "sva_gy25_level_2_reading.json",
+  "provsets": 3
+ },
+ {
+  "subject": "sva",
+  "level": "gy25_level_2",
+  "skill": "speaking",
+  "file": "sva_gy25_level_2_speaking.json",
+  "provsets": 3
+ },
+ {
+  "subject": "sva",
+  "level": "gy25_level_2",
+  "skill": "writing",
+  "file": "sva_gy25_level_2_writing.json",
+  "provsets": 3
+ },
+ {
+  "subject": "sva",
+  "level": "gy25_level_3",
+  "skill": "reading",
+  "file": "sva_gy25_level_3_reading.json",
+  "provsets": 3
+ },
+ {
+  "subject": "sva",
+  "level": "gy25_level_3",
+  "skill": "speaking",
+  "file": "sva_gy25_level_3_speaking.json",
+  "provsets": 3
+ },
+ {
+  "subject": "sva",
+  "level": "gy25_level_3",
+  "skill": "writing",
+  "file": "sva_gy25_level_3_writing.json",
+  "provsets": 3
+ },
+ {
+  "subject": "sva",
+  "level": "lgr22_year_9",
+  "skill": "speaking",
+  "file": "sva_lgr22_year_9_speaking.json",
+  "provsets": 3
+ },
+ {
+  "subject": "sva",
+  "level": "lgr22_year_9",
+  "skill": "writing",
+  "file": "sva_lgr22_year_9_writing.json",
+  "provsets": 3
+ },
+ {
+  "subject": "spanska",
+  "level": "lgr22_year_9",
+  "skill": "reading",
+  "file": "spanska_lgr22_year_9_reading.json",
+  "provsets": 3
+ }
+]

@@ -1,0 +1,352 @@
+{
+ "subject": "sva",
+ "level": "gy25_level_2",
+ "skill": "writing",
+ "schemaVersion": "v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "När tal blir text – vad händer i undertexten?",
+   "taskType": "article",
+   "instruction": {
+    "title": "När tal blir text – vad händer i undertexten?",
+    "content": "Uppgift\nSkriv en källbaserad, utredande artikel till en elevtidning om svensktextning – alltså när svenskt tal textas på svenska i tv-program och filmer.\n\nFrågeställning\nVad kan förändras i hur vi uppfattar en replik när tal blir undertext?\n\nMottagare och syfte\nDin artikel riktar sig till läsare av en elevtidning som brukar se textade program, men som inte har några förkunskaper om undertextning. Ditt syfte är att på ett begripligt och sakligt sätt förklara hur undertextning fungerar, visa vad som händer med en replik när den redigeras om till undertext och resonera kring vad förändringen kan betyda för tittaren.\n\nInstruktioner\n• Skriv en tydlig inledning som väcker intresse och presenterar din frågeställning.\n• Använd både Källa A och Material B.\n• Förklara en relevant princip för svensktextning utifrån Källa A och ange källan tydligt.\n• Utgå från den talade dialogen i Material B och jämför de två undertextversionerna. Välj ett par skillnader som du tycker är betydelsefulla. Förklara med exempel hur de kan påverka tittarens uppfattning av samtalet.\n• Avsluta med en egen slutsats som bygger på det du har visat i scenen.\n• Rekommenderat omfång: 450–650 ord."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Källa A: Svensktextning och komprimering (Pluggix-syntes)",
+     "content": "Pluggix-syntes baserad på Medietextarna, ”Riktlinjer för undertextning i Sverige”, version 2 (2024).\n\nNär ett svenskspråkigt tv-program eller en svensk film förses med svenska undertexter kallas det svensktextning. Enligt Medietextarnas ”Riktlinjer för undertextning i Sverige” (version 2, 2024) är utgångspunkten att svensktextning ska följa det talade språket så mycket det går. Samtidigt kan en undertext sällan återge varje enskilt ord som sägs i bild.\n\nSkälet är att människor talar betydligt snabbare än en tittare hinner läsa. Dessutom behöver tittaren hinna se vad som händer på skärmen, inte bara läsa textrader. Därför slår Medietextarna fast att undertextaren behöver komprimera och redigera replikerna även vid svensktextning. När tal återges i undertext visas högst två rader åt gången. En rad rymmer vanligtvis 36–45 tecken. Riktlinjerna ger också en tumregel för lästiden. En full rad behöver minst tre sekunder i bild och två fulla rader omkring fem till sex sekunder.\n\nÄven när en replik kortas kan den behålla en del av talets rytm. Repetitioner och utfyllnadsord stryks ofta för att texten ska bli snabbare att ta in. När inte allt får plats måste undertextaren välja ut det som är mest relevant i sammanhanget. Det betyder att varje undertext bygger på aktiva avvägningar mellan läsbarhet, utrymme och hur nära talets egen ton texten kan ligga.",
+     "mediaRef": "",
+     "citation": "Pluggix synthesis based on Medietextarna (Svenska Journalistförbundet), \"Riktlinjer för undertextning i Sverige\", version 2 (December 2024), https://www.medietextarna.se/wp-content/uploads/2024/12/Riktlinjer-for-undertextning-i-Sverige-v2.pdf."
+    },
+    {
+     "id": "S002",
+     "mediaType": "text",
+     "title": "Material B: En scen i hallen – dialog och två undertextversioner (Pluggix-exempel)",
+     "content": "Scenen och de två undertextversionerna är skrivna av Pluggix. Här står varje replik på en egen rad så att du kan jämföra ordvalen.\n\nSammanhang\nSyskonen Lina och Sam ska ordna en överraskningsmiddag för sin pappa. Gästerna kommer om en timme. Sam har lovat att hämta pappas tårta på bageriet efter jobbet, men kliver just in i hallen utan kartong.\n\nTalad dialog (Pluggix-exempel)\nLina: Men… var är tårtan? Du sade ju att du skulle åka direkt efter jobbet.\nSam: Jo, alltså, jag åkte ju dit, eller jag kom dit kvart i fem, men… ja, de hade redan låst dörren.\nLina: Kvart i fem? Men jag skickade ju ett sms i morse om att de stänger halv fem på lördagar.\nSam: Jag vet, förlåt, jag… jag såg det inte förrän jag satt på bussen, okej? Det var helt kaos på jobbet i dag.\nLina: Okej, okej, strunt samma då. Vi får väl fixa något annat snabbt, bara.\n\nUndertextversion 1 (Pluggix-exempel)\n– Var är tårtan? Du skulle ju åka direkt efter jobbet.\n– Jag kom dit kvart i fem, men de hade redan låst.\n– Jag skrev i morse att de stänger halv fem på lördagar.\n– Förlåt, jag såg det först på bussen. Det var kaos på jobbet.\n– Strunt samma. Vi får fixa något annat snabbt.\n\nUndertextversion 2 (Pluggix-exempel)\n– Men… var är tårtan? Du sade ju att du skulle åka direkt.\n– Alltså, jag kom dit kvart i fem, men… de hade redan låst.\n– Kvart i fem? Men jag skickade ju sms om att de stänger halv fem.\n– Jag vet, förlåt… Jag såg det inte förrän på bussen, okej? Det var kaos i dag.\n– Okej, strunt samma då. Vi får väl fixa nåt annat snabbt, bara.",
+     "mediaRef": "",
+     "citation": "Original Pluggix example (dialogue scene and two subtitle versions) written for SVA Gy25 Level 2 Writing P001 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta din artikel.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs din inledning. Förstår en läsare av elevtidningen som inte kan något om undertextning vilken fråga artikeln ska utreda?"
+     },
+     {
+      "id": "C002",
+      "label": "Kolla stycket om Källa A. Har du förklarat en tydlig princip för svensktextning (till exempel komprimering) och angett Medietextarna (2024) som källa?"
+     },
+     {
+      "id": "C003",
+      "label": "Kontrollera att det framgår att artikeln gäller svenskt tal textat på svenska, inte översättning från ett annat språk."
+     },
+     {
+      "id": "C004",
+      "label": "Hitta dina exempel ur Material B. Har du valt ut ett par tydliga skillnader mellan Undertextversion 1 och Undertextversion 2 och citerat korta ord eller fraser?"
+     },
+     {
+      "id": "C005",
+      "label": "Granska hur du tolkar exemplen. Förklarar du hur de valda skillnaderna kan påverka hur en tittare uppfattar Lina, Sam eller stämningen i hallen?"
+     },
+     {
+      "id": "C006",
+      "label": "Leta efter påståenden om röstläge, tempo eller ansiktsuttryck. Eftersom scenen bara finns i skrift: har du uttryckt sådana tankar försiktigt (till exempel med ”kan” eller ”om scenen spelas upp”)?"
+     },
+     {
+      "id": "C007",
+      "label": "Läs din avslutning. Besvarar din slutsats frågeställningen och bygger den tydligt på det du har visat i jämförelsen av scenen?"
+     },
+     {
+      "id": "C008",
+      "label": "Läs artikeln en sista gång. Är den lätt att följa för elevtidningens läsare, och ligger den inom det rekommenderade omfånget på 450–650 ord?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterad exempelartikel: När tal blir text – vad händer i undertexten?",
+    "content": "När tal blir text – vad händer i undertexten?\n\nMånga som ser en svensk serie med svenska undertexter märker förr eller senare att texten längst ner i rutan inte alltid stämmer ord för ord med det som sägs. Ibland försvinner småord, och ibland kortas en hel mening ner. För den som följer handlingen kan det verka som en obetydlig detalj, men ordvalen i en undertext styr mer än bara fakta. Frågan är därför vad som kan förändras i hur vi uppfattar en replik när tal blir undertext.\n\nEn viktig förklaring till varför undertexter ser ut som de gör finns i Medietextarnas ”Riktlinjer för undertextning i Sverige” (version 2, 2024). Där framhålls att svensktextning bör följa talet så nära som möjligt, men samtidigt måste texten komprimeras. Vi talar helt enkelt snabbare än vi läser, och en tittare behöver även hinna följa bilden. Eftersom en textskylt rymmer högst två rader och bara visas några sekunder stryker undertextare ofta repetitioner och utfyllnadsord för att göra talet till ett lättfattligt skriftspråk. Det skapar en ständig avvägning mellan att göra texten lättläst och att behålla samtalets ton.\n\nDen avvägningen märks i Pluggix exempelscen, där syskonen Lina och Sam ska ordna en överraskningsmiddag och Sam kommer hem utan tårtan. En första tydlig skillnad mellan Undertextversion 1 och Undertextversion 2 gäller Linas svar när Sam säger att han kom till bageriet kvart i fem. I version 1 har hennes upprepning strukits helt: ”Jag skrev i morse att de stänger halv fem på lördagar.” Det ger den viktigaste sakinformationen kort och tydligt. I version 2 finns däremot frågan ”Kvart i fem?” kvar. Den lilla upprepningen tillför inga nya fakta, men den kan få Lina att låta mer förvånad eller förebrående, eftersom hon stannar upp vid just klockslaget.\n\nEn annan betydelsefull skillnad märks i Sams ursäkt och i Linas sista replik. När Sam berättar om bageriet börjar han om mitt i meningen. Lite senare avslutar han sin förklaring med ett ”okej?”. I version 1 stryks dessa markörer: ”Förlåt, jag såg det först på bussen. Det var kaos på jobbet.” Formuleringen blir ren och lätt att hinna läsa, men Sam kan samtidigt uppfattas som lugnare och mer samlad än i version 2, där de tre punkterna efter ”förlåt” antyder tvekan och frågan ”okej?” kan låta som en vädjan om förståelse. Samma mönster syns i slutet av scenen. I version 1 går Lina direkt från ”Strunt samma” till en plan. I version 2 kan orden ”då” och ”väl” få samma plan att låta som något hon motvilligt går med på.\n\nOm scenen visades på tv skulle den kortare texten i version 1 kunna ge tittaren mer tid att se hur syskonen reagerar medan de pratar. För den som ser programmet utan ljud kan däremot ett ”okej?” i undertexten vara en viktig ledtråd till hur Sam vill att systern ska ta emot hans ursäkt. Samtidigt kan den längre texten i version 2 bli mer krävande att hinna läsa om replikerna sägs i högt tempo.\n\nJämförelsen visar att även en sakligt riktig undertext kan förskjuta hur vi tolkar både stämning och relationer i ett samtal. När utfyllnadsord och upprepningar tas bort försvinner inte handlingen, men tvekan, förebråelser och mjukare övergångar kan tonas ner. Hur väl en undertext fungerar beror därför inte bara på att rätt fakta kommer med, utan också på vad som krävs för att tittaren ska uppfatta både innehållet och tonen i scenen.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Frågan är därför vad som kan förändras i hur vi uppfattar en replik när tal blir undertext.",
+      "label": "Tydlig frågeställning efter vardaglig ingång",
+      "explanation": "Artikeln börjar i något läsaren känner igen från tv-tittande och leder naturligt fram till frågeställningen i slutet av inledningen."
+     },
+     {
+      "id": "A002",
+      "anchor": "En viktig förklaring till varför undertexter ser ut som de gör finns i Medietextarnas ”Riktlinjer för undertextning i Sverige” (version 2, 2024).",
+      "label": "Tydlig källhänvisning till Källa A",
+      "explanation": "Skribenten anger direkt vilken källa principen kommer ifrån, vilket gör faktabakgrunden trovärdig och lätt att skilja från de egna resonemangen."
+     },
+     {
+      "id": "A003",
+      "anchor": "Eftersom en textskylt rymmer högst två rader och bara visas några sekunder stryker undertextare ofta repetitioner och utfyllnadsord för att göra talet till ett lättfattligt skriftspråk.",
+      "label": "Förklarar principen för en oinsatt läsare",
+      "explanation": "Här översätts Medietextarnas riktlinjer till enkel, begriplig svenska som förklarar varför textare inte bara skriver av allt som sägs."
+     },
+     {
+      "id": "A004",
+      "anchor": "I version 2 finns däremot frågan ”Kvart i fem?” kvar. Den lilla upprepningen tillför inga nya fakta, men den kan få Lina att låta mer förvånad eller förebrående, eftersom hon stannar upp vid just klockslaget.",
+      "label": "Kort citat kopplat till tolkning",
+      "explanation": "Skribenten lyfter fram ett kort citat från Material B och förklarar exakt vilken effekt upprepningen kan ha på hur läsaren uppfattar Linas reaktion."
+     },
+     {
+      "id": "A005",
+      "anchor": "I version 1 går Lina direkt från ”Strunt samma” till en plan. I version 2 kan orden ”då” och ”väl” få samma plan att låta som något hon motvilligt går med på.",
+      "label": "Konkret jämförelse av småord och ton",
+      "explanation": "Genom att ställa de två versionerna bredvid varandra visar skribenten hur små talspråksord kan förändra uppfattningen av relationen, samtidigt som ”kan” håller tolkningen öppen."
+     },
+     {
+      "id": "A006",
+      "anchor": "Om scenen visades på tv skulle den kortare texten i version 1 kunna ge tittaren mer tid att se hur syskonen reagerar medan de pratar.",
+      "label": "Resonerar om en möjlig effekt i bild",
+      "explanation": "Orden ”om scenen visades” och ”skulle … kunna” visar att skribenten resonerar om en tänkbar filmatisering. Läsaren får själv föreställa sig syskonens ansiktsuttryck."
+     },
+     {
+      "id": "A007",
+      "anchor": "För den som ser programmet utan ljud kan däremot ett ”okej?” i undertexten vara en viktig ledtråd till hur Sam vill att systern ska ta emot hans ursäkt.",
+      "label": "Växlar tittarperspektiv",
+      "explanation": "Här nyanserar skribenten resonemanget genom att visa att samma undertextval kan fungera olika väl beroende på hur mycket tittaren behöver texten."
+     },
+     {
+      "id": "A008",
+      "anchor": "Jämförelsen visar att även en sakligt riktig undertext kan förskjuta hur vi tolkar både stämning och relationer i ett samtal.",
+      "label": "Slutsats förankrad i scenen",
+      "explanation": "Slutsatsen besvarar frågeställningen direkt och bygger vidare på de konkreta exempel ur scenen som artikeln nyss har analyserat."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P002",
+   "title": "Ska man få lämna sin festivalbiljett vidare?",
+   "taskType": "debate_article",
+   "instruction": {
+    "title": "Ska man få lämna sin festivalbiljett vidare?",
+    "content": "Uppgift\nSkriv en debattartikel till lokaltidningen med anledning av Sjöviksfestivalens förslag om personliga biljetter inför nästa sommar. Du får gärna välja en egen rubrik till din artikel.\n\nMottagare och syfte\nLokaltidningen har bjudit in läsare att tycka till innan festivalarrangören fattar sitt slutliga beslut. Din artikel riktar sig till tidningens läsare i kommunen – både dem som håller med dig och dem som kan ha en annan uppfattning. Ditt syfte är att ta tydlig ställning till förslaget och övertyga läsarna med sakliga och välutvecklade argument.\n\nInstruktioner\n• Ta tydlig ställning: du kan stödja förslaget, argumentera emot det eller föreslå en konkret förändring av regeln.\n• Använd relevanta uppgifter från både Material A och Material B i din text.\n• Utveckla dina egna argument med tydliga exempel eller motiveringar.\n• Bemöt en viktig invändning mot din ståndpunkt. Återge invändningen rättvist och förklara hur du svarar på den.\n• Du väljer själv rubrik, styckeindelning och vilka argument du lyfter fram.\n• Rekommenderat omfång: 450–650 ord."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Meddelande från Sjöviksfestivalen – förslag om personliga biljetter (Fiktivt Pluggix-exempel)",
+     "content": "Inför nästa sommar föreslår Sjöviksfestivalens arrangörsgrupp en ny biljettregel.\n\nEnligt förslaget ska alla festivalbiljetter vara personliga. Det skulle innebära att namnet på biljetten måste stämma överens med besökarens legitimation vid insläppet, och att köparen inte ska kunna byta namn på biljetten efter köpet.\n\nBiljetterna till tidigare års festivaler har snabbt sålt slut. Därefter har biljetter annonserats ut i olika köp- och säljforum till betydligt högre priser än ordinarie pris. Arrangören vill motverka att personer köper upp biljetter enbart för att sälja dem vidare med vinst, eftersom det gör det svårare för vanliga besökare att komma in till rimligt pris.\n\nArrangörsgruppen betonar att regeln ännu bara är ett förslag. Man kan inte garantera att all oönskad andrahandsförsäljning försvinner helt, men förhoppningen är att personliga biljetter utan namnbyte ska göra det mycket mindre lönsamt att spekulera i biljetter. Beslut fattas senare i vår efter att synpunkter från allmänheten har kommit in.",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix material (festival organiser notice) written for SVA Gy25 Level 2 Writing P002 (2026)."
+    },
+    {
+     "id": "S002",
+     "mediaType": "text",
+     "title": "Material B: Läsarinlägg i lokaltidningen – ”Tänk på oss som blir sjuka” (Fiktivt Pluggix-exempel)",
+     "content": "Jag förstår att festivalen vill stoppa biljetthajar, men förslaget om personliga biljetter utan möjlighet att ändra namn slår fel.\n\nInför förra sommarens festival köpte jag min biljett så fort programmet släpptes på våren. Kvällen före festivalen fick jag hög feber och ont i halsen och insåg att jag omöjligt skulle orka gå. Som tur var kunde jag sälja biljetten vidare till en vän som hade missat biljettsläppet – för exakt samma pris som jag själv betalade. Hon fick en fin helg och jag slapp förlora pengarna.\n\nMed arrangörens förslag skulle den möjligheten försvinna helt. Den som blir sjuk eller får förhinder i sista stund skulle varken kunna ge bort biljetten till en kompis eller sälja den vidare till inköpspris. Det känns orimligt att vanliga besökare ska drabbas av en regel som egentligen är tänkt att stoppa andra.\n\n/Nora, lokal läsare",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix material (local newspaper reader contribution) written for SVA Gy25 Level 2 Writing P002 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta din debattartikel.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs din rubrik och inledning. Märker en läsare i lokaltidningen direkt vad förslaget handlar om och vilken ståndpunkt du tar?"
+     },
+     {
+      "id": "C002",
+      "label": "Kontrollera hur du beskriver biljettregeln. Framgår det genom hela texten att personliga biljetter ännu är ett förslag inför nästa sommar, inte ett färdigt beslut?"
+     },
+     {
+      "id": "C003",
+      "label": "Kolla hur du använder Material A. Har du återgett arrangörens skäl korrekt – och skilt på vad arrangören hoppas uppnå och vad som kan garanteras?"
+     },
+     {
+      "id": "C004",
+      "label": "Kolla hur du använder Material B. Har du skilt tydligt på vad som hände Nora förra sommaren och vad den föreslagna regeln skulle innebära för henne i framtiden?"
+     },
+     {
+      "id": "C005",
+      "label": "Granska dina egna argument. Har du utvecklat dem med förklaringar eller konkreta exempel i stället för att bara rada upp korta påståenden?"
+     },
+     {
+      "id": "C006",
+      "label": "Läs den invändning du bemöter. Skulle en läsare som tvekar inför din ståndpunkt känna igen sin oro? Framgår det hur du svarar på den?"
+     },
+     {
+      "id": "C007",
+      "label": "Läs din avslutning. Knyter du ihop artikeln med en tydlig uppmaning eller slutsats inför festivalens beslut i vår?"
+     },
+     {
+      "id": "C008",
+      "label": "Kontrollera ton, samband och omfång. Ligger artikeln runt 450–650 ord med en saklig, engagerad debattstil som passar en lokaltidning?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterad exempelartikel: Stoppa överpriserna – inte den som blir sjuk",
+    "content": "Stoppa överpriserna – inte den som blir sjuk\n\nInför nästa sommar föreslår Sjöviksfestivalens arrangörer att alla biljetter ska bli personliga och att köparen inte ska kunna byta namn efter köpet. Tanken är god: ingen vill se lokala musikälskare utestängda av spekulanter. Ändå hoppas jag att arrangörerna ändrar förslaget innan beslutet fattas i vår. En så stel regel riskerar att drabba helt vanliga besökare i onödan, när det finns smartare sätt att komma åt själva problemet.\n\nArrangörernas oro är lätt att förstå. I sitt meddelande berättar arrangörerna att biljetterna har tagit slut snabbt flera år i rad. När slutsålda biljetter sedan annonseras ut till överpris kan den som missade biljettsläppet känna sig pressad att betala mer. För den som har sparat precis så mycket som en biljett kostar spelar det liten roll att det fortfarande finns biljetter att hitta om priset nu ligger utanför budgeten. Arrangörerna säger själva att personliga biljetter knappast skulle få all oönskad vidareförsäljning att upphöra. Däremot hoppas de att det ska bli mindre lönsamt att köpa biljetter för att sälja dem vidare.\n\nProblemet är att förslaget samtidigt stänger dörren för helt rimliga situationer. I lokaltidningen berättar läsaren Nora att hon köpte sin biljett till förra sommarens festival redan på våren men fick hög feber och ont i halsen kvällen före festivalen. Då kunde hon låta en vän som hade missat biljettsläppet köpa biljetten för exakt samma pris. Med det nya förslaget skulle den lösningen inte längre vara möjlig. Om namnet på biljetten aldrig får ändras skulle en sjuk köpare varken kunna ge bort biljetten eller sälja den vidare till inköpspris, även om det fanns någon som gärna ville gå. Då riskerar en plats att stå tom trots att festivalen är slutsåld.\n\nEn viktig invändning mot att tillåta namnbyten är förstås att det öppnar en bakdörr för oseriösa säljare. Om köpare fritt får skriva över biljetter på vem som helst kan någon fortfarande sälja sin biljett till högstbjudande i ett privat meddelande och bara ändra namnet efteråt. Det är en befogad invändning som visar varför ett helt fritt namnbyte inte löser problemet. Samtidigt innebär det inte att enda alternativet är ett totalförbud.\n\nMitt förslag är att Sjöviksfestivalen behåller personliga biljetter men inför en egen, officiell återlämningstjänst. Den som får förhinder skulle kunna lämna tillbaka biljetten via festivalens webbplats. Nästa person i kön skulle då få köpa den till ordinarie pris. För Nora skulle det innebära att hon fick tillbaka pengarna när någon i kön köpte biljetten. Hennes vän skulle däremot behöva vänta på sin tur. Det kan verka onödigt krångligt mellan två vänner, men just den begränsningen är viktig. När säljaren inte kan välja vem som får biljetten blir det också svårare att ta extra betalt vid sidan av.\n\nEn lokal festival mår bäst av regler som både skyddar mot spekulation och tar hänsyn till att livet är oförutsägbart. När arrangörerna tar ställning i vår hoppas jag att de också tänker på besökaren som står där med feber och en biljett till morgondagens konsert. Behåll namnkontrollen vid entrén och låt nästa person i kön köpa den biljett som annars skulle gå till spillo.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Ändå hoppas jag att arrangörerna ändrar förslaget innan beslutet fattas i vår. En så stel regel riskerar att drabba helt vanliga besökare i onödan, när det finns smartare sätt att komma åt själva problemet.",
+      "label": "Tydlig tes redan i inledningen",
+      "explanation": "Skribenten tar klar ställning i första stycket och visar direkt att texten siktar på en förändring av förslaget innan beslutet tas."
+     },
+     {
+      "id": "A002",
+      "anchor": "När slutsålda biljetter sedan annonseras ut till överpris kan den som missade biljettsläppet känna sig pressad att betala mer.",
+      "label": "Precis återgivning av problemet i Material A",
+      "explanation": "Genom att skriva ”annonseras ut till överpris” håller sig skribenten exakt till vad Material A faktiskt rapporterar utan att hitta på statistik."
+     },
+     {
+      "id": "A003",
+      "anchor": "Arrangörerna säger själva att personliga biljetter knappast skulle få all oönskad vidareförsäljning att upphöra. Däremot hoppas de att det ska bli mindre lönsamt att köpa biljetter för att sälja dem vidare.",
+      "label": "Skiljer på syfte och garanti",
+      "explanation": "Skribenten visar saklighet genom att både återge arrangörens reservation från Material A och ge motpartens grundläggande oro rättvisa."
+     },
+     {
+      "id": "A004",
+      "anchor": "Då kunde hon låta en vän som hade missat biljettsläppet köpa biljetten för exakt samma pris. Med det nya förslaget skulle den lösningen inte längre vara möjlig.",
+      "label": "Håller isär dåtid och förslagets följd",
+      "explanation": "Här skiljer skribenten tydligt mellan det som faktiskt hände Nora förra sommaren och vad den föreslagna regeln skulle innebära framöver."
+     },
+     {
+      "id": "A005",
+      "anchor": "Om köpare fritt får skriva över biljetter på vem som helst kan någon fortfarande sälja sin biljett till högstbjudande i ett privat meddelande och bara ändra namnet efteråt.",
+      "label": "Rättvist återgiven invändning",
+      "explanation": "I stället för att hitta på en svag invändning lyfter skribenten det starkaste skälet mot fria namnbyten, vilket gör debattartikeln mer trovärdig."
+     },
+     {
+      "id": "A006",
+      "anchor": "Mitt förslag är att Sjöviksfestivalen behåller personliga biljetter men inför en egen, officiell återlämningstjänst. Den som får förhinder skulle kunna lämna tillbaka biljetten via festivalens webbplats. Nästa person i kön skulle då få köpa den till ordinarie pris.",
+      "label": "Eget, konkret kompromissförslag",
+      "explanation": "Skribenten markerar tydligt med ”Mitt förslag” att lösningen är egen och förklarar konkret hur en officiell kö via webbplatsen skulle fungera."
+     },
+     {
+      "id": "A007",
+      "anchor": "För Nora skulle det innebära att hon fick tillbaka pengarna när någon i kön köpte biljetten. Hennes vän skulle däremot behöva vänta på sin tur. Det kan verka onödigt krångligt mellan två vänner, men just den begränsningen är viktig. När säljaren inte kan välja vem som får biljetten blir det också svårare att ta extra betalt vid sidan av.",
+      "label": "Väger en nackdel mot syftet med förslaget",
+      "explanation": "Genom att öppet erkänna en begränsning i sitt eget förslag (vännen får vänta på sin tur) framstår argumentationen som mogen och genomtänkt."
+     },
+     {
+      "id": "A008",
+      "anchor": "När arrangörerna tar ställning i vår hoppas jag att de också tänker på besökaren som står där med feber och en biljett till morgondagens konsert. Behåll namnkontrollen vid entrén och låt nästa person i kön köpa den biljett som annars skulle gå till spillo.",
+      "label": "Tydlig avslutande uppmaning",
+      "explanation": "Avslutningen knyter tillbaka till beslutet i vår och ger läsaren en konkret slutsats i en ledig men saklig lokaltidningston."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P003",
+   "title": "Någon har redan skrivit i marginalen",
+   "taskType": "short_story",
+   "instruction": {
+    "title": "Någon har redan skrivit i marginalen",
+    "content": "Uppgift\nSkriv en novell till en digital novellsamling för unga och vuxna läsare. Din huvudperson lånar en bok och upptäcker att någon har skrivit något i marginalen. Först uppfattar huvudpersonen anteckningen på ett sätt. Längre fram händer något som får orden att betyda något annat för huvudpersonen. Låt läsaren upptäcka vad som förändras.\n\nInstruktioner\n• Du kan använda rubriken ovan eller välja en egen. Du väljer själv vad som står i marginalen, vem som hittar orden och hur berättelsen slutar.\n• Du väljer också själv bok, miljö, berättarperspektiv och ton.\n• Förändringen behöver inte vara dramatisk – en stillsam förskjutning i hur huvudpersonen förstår orden fungerar lika bra som en oväntad vändning.\n• Rekommenderat omfång: 450–650 ord."
+   },
+   "materials": [],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta din novell.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs inledningen. Vad får läsaren veta om huvudpersonen och situationen? Finns det något du vill att läsaren ska undra över?"
+     },
+     {
+      "id": "C002",
+      "label": "Kolla själva anteckningen i marginalen. Framgår det tydligt vad som står skrivet och vad orden verkar syfta på första gången huvudpersonen ser dem?"
+     },
+     {
+      "id": "C003",
+      "label": "Granska huvudpersonens första tolkning. Visar du genom handling, tankar eller repliker hur huvudpersonen först förstår anteckningen?"
+     },
+     {
+      "id": "C004",
+      "label": "Var i novellen kan läsaren först ana att anteckningen betyder något annat för huvudpersonen? Läs det stycket igen. Finns den ledtråd du vill ge där?"
+     },
+     {
+      "id": "C005",
+      "label": "Titta på händelsen som förändrar förståelsen. Känns vändpunkten begriplig utifrån det som hänt tidigare i berättelsen?"
+     },
+     {
+      "id": "C006",
+      "label": "Läs de sista styckena. Får läsaren själv lägga märke till skiftet i betydelse utan att du överförklarar hela poängen rakt ut?"
+     },
+     {
+      "id": "C007",
+      "label": "Läs ett stycke där något förändras. Genom vems blick upplever läsaren det som händer? Om perspektivet eller tonen skiftar, går skiftet att följa?"
+     },
+     {
+      "id": "C008",
+      "label": "Läs novellen med rubriken i åtanke. Passar den också när du har läst slutet? Kontrollera styckeindelningen och det rekommenderade omfånget på 450–650 ord."
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterad exempelnovell: Blyerts vid F-dur",
+    "content": "Blyerts vid F-dur\n\nRegnet smattrade mot köksfönstret när Emil slog upp den nötta biblioteksboken Gitarr från början på bordet. I morgon fyllde hans lillasyster Maja år, och han hade fått för sig att överraska henne med låten de brukade sjunga i baksätet på väg till stugan när de var små. Gitarren hade han lånat av en kollega, men händerna kändes ovana och stela.\n\nDe första tre ackorden gick skapligt. När han kom till F-dur slog han upp sidan fjorton. Bilden visade hur pekfingret skulle ligga platt över alla sex strängar samtidigt. Bredvid bilden stod det med tunn blyerts: ”Strunta i den här i början.” Från det sista ordet gick en liten pil till barrégreppet.\n\nEmil lade pekfingret över strängarna igen och tryckte hårdare. Det skar i knogen, och när han slog an med högerhanden lät de översta strängarna bara som ett dämpat klick. Han fnös tyst åt klottret i marginalen. Någon hade väl tröttnat på att öva. Måste man klottra i boken för det? Ska man lära sig spela får man väl göra det rätt från början, tänkte han. Tidigare i boken, på sidan nio, hade han sett ett förenklat F-grepp över bara de fyra tunnaste strängarna, men han hade bläddrat förbi det som något halvfärdigt.\n\nHan hann bara fram till refrängen tre gånger – och fastnade på exakt samma ställe varje gång – innan porttelefonen ringde. Det var Maja, som bara skulle låna en kakform inför morgondagen. När hon klev in i köket och såg gitarren sken hon upp.\n\n– Får jag höra? sa hon och drog ut en stol.\n\nEmil tvekade, men tog ett andetag och började. De första takterna rullade på, och Maja lutade sig mot diskbänken och började nynna med på melodin. Sedan kom övergången till F-dur. Emil försökte tvinga ner pekfingret över hela greppbrädan, tappade takten och fick stanna helt. Majas nynnande bröts av mitt i en ton. Hon väntade ett ögonblick med ett uppmuntrande leende.\n\n– Ta det lugnt, sade hon. Det gör inget om det inte låter perfekt, bara vi håller igång.\n\nHan såg på hennes förväntansfulla min, och sedan ner på fingrarna. Den här gången lät han bli barrégreppet. När det var dags för F-dur tog han det enklare greppet från sidan nio och slog an de fyra tunnaste strängarna. Ackordet var tunnare, men det klingade rent – och framför allt stannade han inte. Maja nynnade vidare genom ackordbytet. När nästa rad började sjöng hon orden högt, precis som hon hade gjort i baksätet.\n\nNär Maja hade gått med kakformen under armen blev det tyst i köket igen. Emil ställde gitarren mot stolsryggen och gick fram till köksbordet, där boken fortfarande låg uppslagen på sidan fjorton. Han läste blyertsorden vid F-dur en gång till: ”Strunta i den här i början.” Han följde pilen med fingret och bläddrade sedan tillbaka till det lilla diagrammet. Emil lade ett gammalt kvitto som bokmärke på sidan nio och slog försiktigt igen boken.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "I morgon fyllde hans lillasyster Maja år, och han hade fått för sig att överraska henne med låten de brukade sjunga i baksätet på väg till stugan när de var små.",
+      "label": "Skapar sammanhang och motivation",
+      "explanation": "Redan i första stycket får läsaren veta varför låten spelar roll för Emil, vilket gör hans kamp med ackordet mer meningsfull än en vanlig musikövning."
+     },
+     {
+      "id": "A002",
+      "anchor": "Bredvid bilden stod det med tunn blyerts: ”Strunta i den här i början.” Från det sista ordet gick en liten pil till barrégreppet.",
+      "label": "Förankrar anteckningen tydligt i boken",
+      "explanation": "Pilen mot diagrammet gör det helt klart för läsaren vad ”den här” syftar på, samtidigt som formuleringen blir naturlig i just en lärobok för nybörjare."
+     },
+     {
+      "id": "A003",
+      "anchor": "Emil lade pekfingret över strängarna igen och tryckte hårdare.",
+      "label": "Visar envishet genom en liten handling",
+      "explanation": "Ordet ”igen” och det hårdare greppet visar Emils envishet och motstånd mot rådet utan att berättaren behöver räkna upp hans egenskaper."
+     },
+     {
+      "id": "A004",
+      "anchor": "Tidigare i boken, på sidan nio, hade han sett ett förenklat F-grepp över bara de fyra tunnaste strängarna, men han hade bläddrat förbi det som något halvfärdigt.",
+      "label": "Planterar en trovärdig utväg",
+      "explanation": "Genom att nämna sidan nio redan i början ger skribenten Emil en naturlig anledning att känna till det enklare greppet när vändpunkten kommer senare."
+     },
+     {
+      "id": "A005",
+      "anchor": "Emil försökte tvinga ner pekfingret över hela greppbrädan, tappade takten och fick stanna helt. Majas nynnande bröts av mitt i en ton.",
+      "label": "Låter musiken visa problemet",
+      "explanation": "Att Majas nynnande bryts av gör konsekvensen konkret och hörbar: Emils jakt på det ”rätta” greppet stoppar själva samvaron i låten."
+     },
+     {
+      "id": "A006",
+      "anchor": "Maja nynnade vidare genom ackordbytet. När nästa rad började sjöng hon orden högt, precis som hon hade gjort i baksätet.",
+      "label": "Vändpunkten bärs av spelet",
+      "explanation": "I stället för en lång förklaring visar skribenten skiftet genom att låten nu bär ända in i nästa textrad när Emil väljer det enklare greppet."
+     },
+     {
+      "id": "A007",
+      "anchor": "Han följde pilen med fingret och bläddrade sedan tillbaka till det lilla diagrammet.",
+      "label": "Visar hur Emil läser rådet på nytt",
+      "explanation": "Förra gången fick pilen Emil att trycka hårdare. Nu får den honom att leta upp det grepp han nyss lyckades spela med. Den som skrev i boken får förbli okänd."
+     },
+     {
+      "id": "A008",
+      "anchor": "Emil lade ett gammalt kvitto som bokmärke på sidan nio och slog försiktigt igen boken.",
+      "label": "Stillsam sluthandling som knyter ihop",
+      "explanation": "Bokmärket på sidan nio visar i en enda konkret gest att Emil nu accepterar det enklare greppet och har tagit till sig den nya innebörden av marginalanteckningen."
+     }
+    ]
+   }
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Level2_Writing_P001-P003.xlsx"
+}

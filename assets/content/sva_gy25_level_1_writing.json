@@ -1,0 +1,327 @@
+{
+ "subject": "sva",
+ "level": "gy25_level_1",
+ "skill": "writing",
+ "schemaVersion": "v1",
+ "provsets": [
+  {
+   "testId": "P001",
+   "title": "När blev det här en regel?",
+   "taskType": "column",
+   "instruction": {
+    "title": "När blev det här en regel?",
+    "content": "Uppgift\nSkriv en krönika för lokaltidningens helgsida. Utgå från en vardaglig situation där du lade märke till en oskriven regel. Vad hände, och vad fick det dig att fundera på? Låt läsaren följa både händelsen och dina tankar kring den.\n\nInstruktioner\n• Du kan använda rubriken ovan eller välja en egen.\n• Händelsen kan vara något du har sett, varit med om eller hittat på. Du behöver inte skriva om något privat.\n• Du väljer själv miljö, ton och avslutning – du kan runda av med en fråga, ett skämt, en iakttagelse eller en tydlig slutsats.\n• Rekommenderat omfång: 350–500 ord."
+   },
+   "materials": [],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta din krönika.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs inledningen. Hamnar läsaren snabbt i en tydlig vardagssituation som väcker nyfikenhet?"
+     },
+     {
+      "id": "C002",
+      "label": "Tänk på någon som inte var där. Vilken detalj hjälper den läsaren att förstå varför du fastnade för just den här händelsen?"
+     },
+     {
+      "id": "C003",
+      "label": "Kontrollera hur du beskriver den oskrivna regeln. Framgår det tydligt vad som hände och vad regeln verkar gå ut på?"
+     },
+     {
+      "id": "C004",
+      "label": "Läs övergången från händelsen till dina tankar. Vilket ord eller vilken detalj hjälper läsaren att följa med i ditt resonemang?"
+     },
+     {
+      "id": "C005",
+      "label": "Pröva ett annat perspektiv. Har du stannat upp och funderat på om någon annan i situationen kan ha uppfattat händelsen på ett annat sätt?"
+     },
+     {
+      "id": "C006",
+      "label": "Kolla din berättarröst. Känns språket personligt och ledigt för en helgsida i lokaltidningen, samtidigt som det är lätt att följa?"
+     },
+     {
+      "id": "C007",
+      "label": "Läs din avslutning. Avrundar du krönikan på ett sätt som passar din ton – till exempel med en fråga, ett skämt, en iakttagelse eller en tydlig slutsats?"
+     },
+     {
+      "id": "C008",
+      "label": "Kontrollera rubrik, styckeindelning och omfång. Passar rubriken din text, och ligger krönikan runt 350–500 ord?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterad exempelkrönika: Plastpinnen på rullbandet",
+    "content": "Plastpinnen på rullbandet\n\nDet är märkligt hur mycket social dramatik som ryms i en trekantig plastpinne vid en matkassa. Det slog mig en fredagseftermiddag när jag hade sju minuter till bussen och kände hur korgen drog i armen. Kön rörde sig långsamt, och jag stod precis bakom en kvinna med en välfylld korg.\n\nNär kvinnan framför mig ställde ner mjölkpaketet trodde jag att hon var klar. Jag sträckte mig fram för att få upp mina egna varor i tid. Det klack till när jag lade pinnen på bandet. Just då tog hon upp en påse äpplen ur korgen. Påsen blev hängande i luften medan hon sneglade på mig. Jag drog genast tillbaka handen, mumlade ett ursäktande ”oj” och flyttade pinnen en decimeter bakåt.\n\nIngen av oss sade något mer, men jag kände hur öronen blev varma medan jag betalade. Själv hade jag bara tänkt vara praktisk och hålla flödet igång i fredagsrusningen. Ändå började jag undra hur samma lilla rörelse hade sett ut från hennes håll. Kanske hade den verkat otålig – som en tyst knuff i ryggen och ett sätt att säga att hon borde skynda sig. Eller så betydde hennes blick egentligen något helt annat. Hon kan helt enkelt ha blivit överraskad av ljudet, eller bara varit trött efter en lång arbetsvecka och glömt äpplena i korgen.\n\nPå bussen hem hann jag fundera vidare. Vem är det egentligen som ska lägga pinnen mellan hennes varor och mina? Jag har aldrig sett en skylt om saken. Ändå brukar jag vänta på att personen framför mig ska lägga pinnen bakom sina varor. Jag tar det som ett litet ”nu är jag klar, varsågod”. I fredags hade jag så bråttom att jag sträckte mig efter pinnen innan jag hade fått mitt varsågod.\n\nVid nästa hållplats kom jag att tänka på de gånger någon lagt dit pinnen åt mig. Då har jag ju blivit glad. Jag har kunnat börja tömma min korg utan att först behöva fråga om det är min tur. Kanske var det just det jag missade vid kassan. Den lilla gesten fungerar för att den som står först får välja ögonblicket. Fast jag vet fortfarande inte vad kvinnan vid kassan faktiskt tänkte – och jag är inte helt säker på om jag sträcker mig efter plastpinnen nästa fredag, eller om jag väntar tre sekunder extra.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Det är märkligt hur mycket social dramatik som ryms i en trekantig plastpinne vid en matkassa.",
+      "label": "Vardaglig och nyfiken ingång",
+      "explanation": "Första meningen sätter direkt en lättsam kröniketon och får läsaren att undra vad som kan bli dramatiskt med ett så vanligt föremål."
+     },
+     {
+      "id": "A002",
+      "anchor": "När kvinnan framför mig ställde ner mjölkpaketet trodde jag att hon var klar.",
+      "label": "Håller sig till vad berättaren kan observera",
+      "explanation": "Berättaren beskriver tydligt sin egen tolkning i stunden utan att påstå sig veta vad kvinnan tänker, vilket gör missförståndet begripligt."
+     },
+     {
+      "id": "A003",
+      "anchor": "Det klack till när jag lade pinnen på bandet. Just då tog hon upp en påse äpplen ur korgen. Påsen blev hängande i luften medan hon sneglade på mig.",
+      "label": "Konkret ljud och handling avslöjar misstaget",
+      "explanation": "Ljudet av pinnen och påsen med äpplen visar direkt vad som går snett. Läsaren ser scenen framför sig och känner spänningen utan långa förklaringar."
+     },
+     {
+      "id": "A004",
+      "anchor": "Själv hade jag bara tänkt vara praktisk och hålla flödet igång i fredagsrusningen. Ändå började jag undra hur samma lilla rörelse hade sett ut från hennes håll.",
+      "label": "Övergång från händelse till reflektion",
+      "explanation": "Här lyfter skribenten blicken från själva pinsamheten vid kassan och ställer sin egen avsikt mot hur gesten kan ha uppfattats av någon annan."
+     },
+     {
+      "id": "A005",
+      "anchor": "Eller så betydde hennes blick egentligen något helt annat. Hon kan helt enkelt ha blivit överraskad av ljudet, eller bara varit trött efter en lång arbetsvecka och glömt äpplena i korgen.",
+      "label": "Ger utrymme för osäkerhet och andra tolkningar",
+      "explanation": "Genom att låta kvinnans blick förbli öppen undviker skribenten att gissa säkert om hennes motiv, vilket gör reflektionen mer trovärdig och mänsklig."
+     },
+     {
+      "id": "A006",
+      "anchor": "Vem är det egentligen som ska lägga pinnen mellan hennes varor och mina?",
+      "label": "Lyfter den lilla händelsen till en större fråga",
+      "explanation": "Frågan kopplar den enskilda situationen i matbutiken till temat oskrivna regler och bjuder in läsaren att känna igen sig."
+     },
+     {
+      "id": "A007",
+      "anchor": "Vid nästa hållplats kom jag att tänka på de gånger någon lagt dit pinnen åt mig. Då har jag ju blivit glad. Jag har kunnat börja tömma min korg utan att först behöva fråga om det är min tur.",
+      "label": "Tanken fördjupas och ändrar riktning",
+      "explanation": "Minnet av hur det brukar kännas att själv få plats på bandet ger berättaren en ny tanke om vad gesten kan betyda."
+     },
+     {
+      "id": "A008",
+      "anchor": "Fast jag vet fortfarande inte vad kvinnan vid kassan faktiskt tänkte – och jag är inte helt säker på om jag sträcker mig efter plastpinnen nästa fredag, eller om jag väntar tre sekunder extra.",
+      "label": "Självironiskt och öppet slut",
+      "explanation": "Avslutningen bär med sig osäkerheten från scenen och knyter tillbaka till plastpinnen med glimten i ögat, vilket passar helgsidan i en lokaltidning."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P002",
+   "title": "Vad behöver omklädningsrummet?",
+   "taskType": "letter_to_editor",
+   "instruction": {
+    "title": "Vad behöver omklädningsrummet?",
+    "content": "Uppgift\nSkriv en insändare till lokaltidningen om den planerade renoveringen av ett omklädningsrum i Sjöviks simhall. Innan planen blir klar har tidningen bjudit in kommuninvånare att tycka till om vilken förbättring som bör komma först och varför.\n\nInstruktioner\n• Du kan använda rubriken ovan eller skriva en egen rubrik som visar din åsikt.\n• Föreslå en konkret förändring som du tycker att kommunen ska börja med.\n• Använd minst en relevant detalj från simhallens meddelande (Material A) i din text.\n• Förklara med ett tydligt exempel vem som skulle ha nytta av ditt förslag och på vilket sätt.\n• Du kan skriva som kommuninvånare utan att berätta om egna privata upplevelser.\n• Du väljer själv ton, upplägg och hur du vänder dig till tidningens läsare.\n• Rekommenderat omfång: 250–400 ord."
+   },
+   "materials": [
+    {
+     "id": "S001",
+     "mediaType": "text",
+     "title": "Material A: Meddelande från Sjöviks simhall – renovering av omklädningsrummet (Fiktivt Pluggix-exempel)",
+     "content": "Inför hösten planerar kommunen att renovera ett av omklädningsrummen i Sjöviks simhall. Innan ritningarna blir klara vill vi veta vad besökarna tycker är viktigast att börja med.\n\nI dag har rummet en enda lång träbänk i mitten, där det ofta blir trångt när många besökare byter om samtidigt. Samtliga skåp sitter i två rader ovanpå varandra, och de övre skåpen är svåra att nå för kortare besökare. Det finns heller inga avskilda bås för den som vill byta om i fred, utan bara en öppen yta framför skåpen.\n\nBudgeten räcker inte till allt på en gång, så vi behöver prioritera. Skicka gärna in dina synpunkter via lokaltidningens insändarsida senast fredag.",
+     "mediaRef": "",
+     "citation": "Original fictional Pluggix material (municipal swimming pool renovation notice) written for SVA Gy25 Level 1 Writing P002 (2026)."
+    }
+   ],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta din insändare.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs din rubrik och inledning. Märker läsaren av lokaltidningen direkt att du skriver om renoveringen i Sjöviks simhall och vad du tycker bör komma först?"
+     },
+     {
+      "id": "C002",
+      "label": "Läs meningen där du föreslår en förändring. Kan en läsare som aldrig har varit i simhallen förstå vad du vill ska bli annorlunda?"
+     },
+     {
+      "id": "C003",
+      "label": "Kontrollera din koppling till Material A. Har du använt minst en konkret detalj från simhallens meddelande för att visa vilket problem du vill lösa?"
+     },
+     {
+      "id": "C004",
+      "label": "Granska ditt exempel. Visar du tydligt vem som skulle ha nytta av ditt förslag och vad som konkret skulle bli bättre för den personen?"
+     },
+     {
+      "id": "C005",
+      "label": "Kolla varför just ditt förslag bör prioriteras. Förklarar du varför kommunen borde börja med din förändring när budgeten inte räcker till allt på en gång?"
+     },
+     {
+      "id": "C006",
+      "label": "Läs slutet. Vilken tanke eller uppmaning vill du att läsaren ska ta med sig? Om du använder en signatur, passar den din insändare?"
+     },
+     {
+      "id": "C007",
+      "label": "Läs din insändare högt. Passar tonen det du vill säga och de läsare du vill övertyga?"
+     },
+     {
+      "id": "C008",
+      "label": "Kolla styckeindelning och omfång. Hänger styckena ihop i en tydlig ordning, och ligger insändaren runt 250–400 ord?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterad exempelinsändare: Börja renoveringen med några avskilda bås",
+    "content": "Börja renoveringen med några avskilda bås\n\nDet är mycket bra att kommunen ska renovera omklädningsrummet i Sjöviks simhall och frågar oss kommuninvånare om råd. Eftersom budgeten inte räcker till allt på en gång tycker jag att kommunen bör börja med att bygga några enkla, avskilda bås med dörr eller draperi.\n\nI simhallens meddelande står det att omklädningsrummet i dag helt saknar avskilda bås och bara har en öppen yta framför skåpen. För många besökare fungerar det säkert bra, men för andra kan den öppna ytan bli ett verkligt hinder. Tänk dig en besökare som väntar tills de andra har gått innan hon börjar byta om. Med ett draperi att dra för skulle hon kunna göra sig klar samtidigt som resten av gruppen. Den som följer med en vän till simhallen ska kunna välja att byta om enskilt och sedan gå ut till bassängen tillsammans med sin vän. För någon som tvekar att följa med kan det göra skillnad att redan i förväg veta att det finns en dörr att stänga eller ett draperi att dra för.\n\nEn extra bänk skulle också göra nytta när det är trångt. Jag tycker ändå att båsen ska komma först, eftersom den som behöver avskildhet i dag saknar en plats att välja. Den som behöver sitta ner för att byta om är beroende av bänken. När kommunen ritar in båsen är det därför viktigt att sittplatserna får vara kvar. Annars riskerar vi att lösa ett problem genom att göra ett annat större.\n\nEn kommunal simhall ska kännas välkomnande för så många invånare som möjligt. Ta med båsen redan på den första ritningen. Då kan den som vill byta om i fred göra det även när resten av gruppen är kvar i rummet.\n\n/Sara, kommuninvånare",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Börja renoveringen med några avskilda bås",
+      "label": "Rubrik som visar ståndpunkten direkt",
+      "explanation": "Rubriken sammanfattar skribentens förslag i en kort uppmaning, vilket gör att tidningsläsaren direkt ser vad insändaren handlar om."
+     },
+     {
+      "id": "A002",
+      "anchor": "Eftersom budgeten inte räcker till allt på en gång tycker jag att kommunen bör börja med att bygga några enkla, avskilda bås med dörr eller draperi.",
+      "label": "Konkret förslag kopplat till budgetramen",
+      "explanation": "Skribenten tar fasta på förutsättningen i Material A (att allt inte kan göras samtidigt) och beskriver tydligt vad som bör byggas först."
+     },
+     {
+      "id": "A003",
+      "anchor": "I simhallens meddelande står det att omklädningsrummet i dag helt saknar avskilda bås och bara har en öppen yta framför skåpen.",
+      "label": "Tydlig hänvisning till en detalj i Material A",
+      "explanation": "Genom att återge hur rummet ser ut i dag ger skribenten en läsare som aldrig har varit i simhallen en klar bild av utgångsläget."
+     },
+     {
+      "id": "A004",
+      "anchor": "Tänk dig en besökare som väntar tills de andra har gått innan hon börjar byta om. Med ett draperi att dra för skulle hon kunna göra sig klar samtidigt som resten av gruppen.",
+      "label": "Tydligt och konkret exempel",
+      "explanation": "Med ”Tänk dig” blir det tydligt att exemplet är ett sätt att illustrera problemet. Läsaren ser genast skillnaden i vardagen utan att skribenten behöver lämna ut något privat."
+     },
+     {
+      "id": "A005",
+      "anchor": "För någon som tvekar att följa med kan det göra skillnad att redan i förväg veta att det finns en dörr att stänga eller ett draperi att dra för.",
+      "label": "Lyfter fram varför frågan är viktig",
+      "explanation": "Här förstärker skribenten argumentet genom att visa att bristen på bås inte bara är obekväm, utan kan avgöra om vissa invånare besöker simhallen över huvud taget."
+     },
+     {
+      "id": "A006",
+      "anchor": "En extra bänk skulle också göra nytta när det är trångt. Jag tycker ändå att båsen ska komma först, eftersom den som behöver avskildhet i dag saknar en plats att välja.",
+      "label": "Motiverar prioriteringen mot ett annat behov",
+      "explanation": "Skribenten visar att andra förbättringar också har värde, men väger behoven mot varandra och förklarar varför just båsen bör få förtur."
+     },
+     {
+      "id": "A007",
+      "anchor": "Ta med båsen redan på den första ritningen. Då kan den som vill byta om i fred göra det även när resten av gruppen är kvar i rummet.",
+      "label": "Sammanfattande avslutning som pekar framåt",
+      "explanation": "Uppmaningen handlar om ett beslut som kommunen fortfarande kan påverka. Den sista meningen visar vad beslutet skulle betyda för besökaren i exemplet."
+     },
+     {
+      "id": "A008",
+      "anchor": "/Sara, kommuninvånare",
+      "label": "Genretypisk signatur för en insändare",
+      "explanation": "En enkel signatur visar att texten är skriven av en lokal invånare och följer formen för en insändare i lokaltidningen."
+     }
+    ]
+   }
+  },
+  {
+   "testId": "P003",
+   "title": "Det jag önskar att någon hade förklarat första gången",
+   "taskType": "guide",
+   "instruction": {
+    "title": "Det jag önskar att någon hade förklarat första gången",
+    "content": "Uppgift\nSkriv en kort guide till en digital samling med nybörjarguider. Välj något du kan – en vardagsaktivitet, en hobby eller en praktisk situation – och föreställ dig en läsare som ska prova det för första gången. Vad behöver läsaren förstå för att komma i gång? Välj en detalj som är lätt att missförstå och använd ett konkret exempel för att förklara den.\n\nInstruktioner\n• Du kan använda rubriken ovan eller välja en egen, informativ rubrik.\n• Om läsaren behöver kunna något i förväg, berätta det i början.\n• Du väljer själv ämne och upplägg – använd sammanhängande text och lägg gärna till korta underrubriker eller steg om det gör guiden lättare att följa.\n• Uppgiften kräver inga externa källor – utgå från det du själv kan förklara tydligt.\n• Rekommenderat omfång: 300–450 ord."
+   },
+   "materials": [],
+   "checklist": {
+    "title": "Självgranskning före inlämning",
+    "intro": "Gå igenom punkterna nedan när du har skrivit ett första utkast. Bocka av varje punkt först när du har kontrollerat den i din egen text. När du har gjort ett första försök kan du öppna det kommenterade exemplet för att jämföra och bearbeta din guide.",
+    "items": [
+     {
+      "id": "C001",
+      "label": "Läs din inledning. Framgår det direkt vad guiden handlar om och vad du räknar med att läsaren redan kan?"
+     },
+     {
+      "id": "C002",
+      "label": "Läs ditt exempel som om du provade för första gången. Förstår du vad nästa steg är och varför?"
+     },
+     {
+      "id": "C003",
+      "label": "Leta upp det första ordet eller steget som en nybörjare skulle kunna fastna på. Har du förklarat det innan läsaren behöver använda det?"
+     },
+     {
+      "id": "C004",
+      "label": "Kontrollera detaljen som är lätt att missförstå. Syns det tydligt vad missförståndet brukar vara och hur läsaren undviker det?"
+     },
+     {
+      "id": "C005",
+      "label": "Granska ordningen i din guide. Kommer stegen och förklaringarna i en logisk följd utan att något viktigt hoppas över?"
+     },
+     {
+      "id": "C006",
+      "label": "Titta på dina stycken och eventuella steg eller underrubriker. Är texten lätt att skumma och följa på en mobilskärm?"
+     },
+     {
+      "id": "C007",
+      "label": "Läs avslutningen. Hjälper slutet läsaren att våga fortsätta själv eller använda kunskapen nästa gång?"
+     },
+     {
+      "id": "C008",
+      "label": "Kontrollera rubrik, ton och omfång. Är rubriken informativ, tonen hjälpsam och texten runt 300–450 ord?"
+     }
+    ]
+   },
+   "model": {
+    "title": "Kommenterad exempelguide: Så läser du din första stickbeskrivning",
+    "content": "Så läser du din första stickbeskrivning\n\nAtt öppna sin första stickbeskrivning kan kännas som att läsa en hemlig kod. Den här guiden är skriven för dig som redan kan lägga upp maskor och sticka räta och aviga maskor, men som aldrig har följt en skriven beskrivning förut.\n\nInnan vi tittar på exemplet behöver du känna till två vanliga förkortningar: rm betyder rät maska och am betyder avig maska. Provlappen nedan stickas fram och tillbaka på två stickor, vilket betyder att du vänder arbetet efter varje varv.\n\nUtdrag ur en stickbeskrivning\nLägg upp 20 maskor.\nVarv 1 (rätsidan): Sticka 20 rm.\nVarv 2 (avigsidan): Sticka 20 am.\nUpprepa varv 1 och 2 tills arbetet mäter 10 cm.\n\nNär du har följt de två numrerade raderna återstår en instruktion: ”Upprepa varv 1 och 2”. Det är lätt att undra om man ska börja om från början med nya maskor, eller om varvnumren tar slut efter varv 2. Behåll maskorna på stickan. Det är instruktionerna du ska läsa en gång till. På själva provlappen fortsätter du där du slutade.\n\nEfter varv 2 har du fortfarande 20 maskor på stickan. Vänd arbetet. På varv 3 följer du instruktionen för varv 1 och stickar alla maskor räta. På varv 4 följer du instruktionen för varv 2 och stickar alla maskor aviga.\n\nTesta själv: vilken instruktion ska du använda på varv 5? Eftersom varv 4 nyss avslutade en omgång av de två raderna börjar du om på den första raden i upprepningen – alltså varv 1, med bara räta maskor. I just det här tvåvarvsmönstret blir alltså alla udda varv (1, 3, 5 …) räta och alla jämna varv (2, 4, 6 …) aviga.\n\nNär du väl ser hur upprepningen fungerar blir andra beskrivningar mycket lättare att förstå. Det viktigaste knepet att ta med sig är att alltid se exakt vilka varv en beskrivning ber dig upprepa. Samma tankesätt fungerar nämligen lika bra när ett senare mönster ber dig upprepa fyra varv i stället för två.",
+    "audioRef": "",
+    "annotations": [
+     {
+      "id": "A001",
+      "anchor": "Den här guiden är skriven för dig som redan kan lägga upp maskor och sticka räta och aviga maskor, men som aldrig har följt en skriven beskrivning förut.",
+      "label": "Talar om vilka förkunskaper som krävs",
+      "explanation": "Redan i första stycket avgränsar skribenten målgruppen, så att läsaren direkt vet vad guiden utgår från och vad den kommer att förklara."
+     },
+     {
+      "id": "A002",
+      "anchor": "Innan vi tittar på exemplet behöver du känna till två vanliga förkortningar: rm betyder rät maska och am betyder avig maska.",
+      "label": "Förklarar fackord innan de används",
+      "explanation": "Skribenten definierar förkortningarna rm och am innan de dyker upp i stickbeskrivningen, så att nybörjaren slipper stanna upp och gissa."
+     },
+     {
+      "id": "A003",
+      "anchor": "Provlappen nedan stickas fram och tillbaka på två stickor, vilket betyder att du vänder arbetet efter varje varv.",
+      "label": "Ger förutsättningen för hela exemplet",
+      "explanation": "Genom att tala om att arbetet vänds efter varje varv förklarar skribenten varför varv 1 och varv 2 har olika sidor (rätsida och avigsida)."
+     },
+     {
+      "id": "A004",
+      "anchor": "Det är lätt att undra om man ska börja om från början med nya maskor, eller om varvnumren tar slut efter varv 2.",
+      "label": "Sätter ord på det vanliga missförståndet",
+      "explanation": "Skribenten sätter ord på två frågor som kan uppstå när de numrerade raderna tar slut. Läsaren får sedan se hur arbetet fortsätter."
+     },
+     {
+      "id": "A005",
+      "anchor": "På varv 3 följer du instruktionen för varv 1 och stickar alla maskor räta.",
+      "label": "Skiljer på ditt varvnummer och raden i beskrivningen",
+      "explanation": "Den här meningen gör en avgörande sak tydlig: varvnumret på ditt eget arbete fortsätter att öka, även när du går tillbaka till en tidigare rad i instruktionen."
+     },
+     {
+      "id": "A006",
+      "anchor": "Testa själv: vilken instruktion ska du använda på varv 5?",
+      "label": "Låter läsaren pröva regeln själv",
+      "explanation": "Frågan ger läsaren tillfälle att själv välja rad i beskrivningen och sedan jämföra sitt svar med förklaringen."
+     },
+     {
+      "id": "A007",
+      "anchor": "I just det här tvåvarvsmönstret blir alltså alla udda varv (1, 3, 5 …) räta och alla jämna varv (2, 4, 6 …) aviga.",
+      "label": "Avgränsar tumregeln till det här exemplet",
+      "explanation": "Med orden ”I just det här tvåvarvsmönstret” ser skribenten till att nybörjaren inte tror att udda och jämna varv alltid fungerar likadant i alla mönster."
+     },
+     {
+      "id": "A008",
+      "anchor": "Samma tankesätt fungerar nämligen lika bra när ett senare mönster ber dig upprepa fyra varv i stället för två.",
+      "label": "Lyfter fram en kunskap som går att använda igen",
+      "explanation": "Avslutningen visar vad läsaren kan ta med sig bortom provlappen: förmågan att läsa vilka rader som ska upprepas fungerar även i mer avancerade beskrivningar."
+     }
+    ]
+   }
+  }
+ ],
+ "sourceFile": "Pluggix_SVA_Level1_Writing_P001-P003.xlsx"
+}
